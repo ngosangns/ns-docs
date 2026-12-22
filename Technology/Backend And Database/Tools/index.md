@@ -5,6 +5,7 @@
 
 # Concepts
 
+- [Halogen](Technology/Backend%20And%20Database/Tools/Halogen.md) - Halogen (halogenhq.dev, halogenhq/halogen, MIT) is an open-source admin panel framework for Laravel Rust and Laravel Go. Resources bind to models and policies, and an embedded React renderer draws the panel through Inertia. Official plugins are listed on the author page.
 - [MongoDB](Technology/Backend%20And%20Database/Tools/MongoDB.md) - Guide to MongoDB, the document-oriented NoSQL database, covering its data model, CRUD operations, indexing, aggregation, replication, sharding, and best practices.
 - [MySQL](Technology/Backend%20And%20Database/Tools/MySQL.md) - Guide to MySQL, the popular open-source RDBMS, covering storage engines, data types, CRUD, indexing, views, procedures, triggers, replication, and best practices.
 - [PGX](Technology/Backend%20And%20Database/Tools/PGX.md) - PGX (pgrundev/pgx, AGPL-3.0) is a Rust runtime that serves hundreds to thousands of isolated Postgres 18.6-compatible databases from one process via mint-on-connect and ZFS copy-on-write branches, built for CI, previews and agent sandboxes rather than production.
