@@ -1,3 +1,6 @@
+## 2026-12-22
+**Creation** Technology/Frontend/Tools/{Animation And Tweening Engines, Canvas And 3D Graphics Libraries, Loaders Spinners And Skeletons, Agent UI And Chart Components} + Technology/AI/Tools/Speech And Content Extraction Tools + hai index: đưa 19 link GitHub đã lưu vào bundle (6 animation, 3 canvas và 3D, 5 loader, 3 UI cho agent và biểu đồ, 2 giọng nói và trích nội dung). Chỉ ghi lại tên repo và mô tả từ danh sách gốc. Không clone, không mở repo, không đo sao hay bản phát hành. Nguồn là README của repo ngosangns/documents, tạo nhầm.
+
 ## 2026-11-12
 **Creation** Technology/Backend And Database/Practices/Zero-Downtime Database Migration + Practices/index: note expand/contract của Michiel Rook (deck 14/05/2019). Đối chiếu slide Speaker Deck, Parallel Change 13/05/2014, ALTER TABLE của PostgreSQL 16 và 18, online DDL của MySQL, và pt-online-schema-change. Sửa các chỗ bài tiếng Việt nói quá về khóa bảng, Liquibase, và rollback. Không commit. Repo ns-docs chưa có project Multica.
 
