@@ -1,6 +1,8 @@
 ## 2026-12-22
 **Creation** Technology/Frontend/Tools/{Animation And Tweening Engines, Canvas And 3D Graphics Libraries, Loaders Spinners And Skeletons, Agent UI And Chart Components} + Technology/AI/Tools/Speech And Content Extraction Tools + hai index: đưa 19 link GitHub đã lưu vào bundle (6 animation, 3 canvas và 3D, 5 loader, 3 UI cho agent và biểu đồ, 2 giọng nói và trích nội dung). Chỉ ghi lại tên repo và mô tả từ danh sách gốc. Không clone, không mở repo, không đo sao hay bản phát hành. Nguồn là README của repo ngosangns/documents, tạo nhầm.
 
+**Creation** Technology/Frontend/Tools/{Motion Animation Libraries, Motion UI Component Libraries, SVG And CSS Spinner Collections} + Technology/AI/Tools/Agents/Remotion Agent Skills + Technology/AI/Tools/GenAI/Oathburn + ba index: đưa 11 link GitHub đã lưu vào bundle (4 animation và GIF, 2 thư viện UI có motion, 3 spinner, 1 skill cho agent, 1 công cụ bỏ từ chối cho LLM). Số liệu lấy từ GitHub API và README ngày 22/12/2026, không clone, không chạy code. transitions.dev dùng giấy phép riêng (GitHub báo NOASSERTION), oathburn dùng AGPL-3.0, remotion-dev/skills không có giấy phép trên GitHub. Không có số phát hành hay đo lường nào ngoài số sao.
+
 ## 2026-11-12
 **Creation** Technology/Backend And Database/Practices/Zero-Downtime Database Migration + Practices/index: note expand/contract của Michiel Rook (deck 14/05/2019). Đối chiếu slide Speaker Deck, Parallel Change 13/05/2014, ALTER TABLE của PostgreSQL 16 và 18, online DDL của MySQL, và pt-online-schema-change. Sửa các chỗ bài tiếng Việt nói quá về khóa bảng, Liquibase, và rollback. Không commit. Repo ns-docs chưa có project Multica.
 
