@@ -1,4 +1,6 @@
 ## 2026-12-23
+**Creation** Technology/AI/Tools/Agents/DeskDive + Agents/index + một dòng trong Agent Infrastructure And Platforms: note DeskDive (lymvista/DeskDive, MIT OR Apache-2.0, Rust), công cụ điều khiển desktop gồm CLI, MCP và skill. Đọc README, skill, SECURITY.md, docs/macos.md, Cargo.toml và GitHub API ngày 23/12/2026, không cài, không chạy. Release mới nhất v0.4.2, main đã là 0.5.0. GitHub API chỉ báo Apache-2.0. Binary macOS chưa notarize.
+
 **Creation** Technology/Frontend/Tools/{RustJX, SurfacePHP, SmoothEditor} + Technology/IoT/Tools/OpenHaystack + Technology/AI/Tools/MLOps/Hawk + Technology/Cloud And DevOps/Tools/Hookflare + Technology/Tools And Utilities/Tools/Vela Maps + Technology/AI/Tools/Agents/Stickman Video Director + các index: note 8 repo GitHub. Đọc README, vài file docs và GitHub API ngày 23/12/2026, không clone, không cài, không chạy code. OpenHaystack yêu cầu tắt Gatekeeper và bản mới nhất chỉ ghi hỗ trợ macOS 13. Stickman Video Director có nội dung tài trợ và link giới thiệu.
 
 ## 2026-12-22
