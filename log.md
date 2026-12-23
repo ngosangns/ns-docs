@@ -12,6 +12,13 @@
 
 **Creation** Technology/Frontend/Tools/{Panelo UI, Recordmee} + Technology/AI/Tools/Agents/Uizze + Technology/Backend And Database/Tools/Halogen + ba index: đưa thêm 4 link website đã lưu vào bundle (bộ dashboard shadcn, kho video thiết kế kèm skill trả phí, skill UI cho agent, framework admin panel cho Laravel Rust và Go). Số liệu lấy từ trang chủ, llms.txt, trang pháp lý và GitHub API ngày 22/12/2026, không cài đặt, không mua, không chạy code. Panelo UI (MIT cho phần miễn phí), Uizze (MIT, skill) và Halogen (MIT) có repo. Recordmee không có repo, các câu trả lời FAQ nằm trong mục thu gọn nên chưa đọc được. Panelo UI /pricing trả 404, giá lấy từ trang chủ và llms.txt, và đang có đợt giảm giá Giáng sinh. Số 800.000 màn hình của Uizze chưa kiểm chứng.
 
+## 2026-11-13
+**Creation** Technology/Frontend/Tools/Zgui + Tools/index + một dòng trong Web And Desktop Frameworks: note zgui (zxvnme/zgui, MIT, C++17). Kiểm 13/11/2026, không clone, không build. Nhánh mặc định legacy, push cuối 09/09/2019, HEAD 4bb9bbc. API 430 sao, 53 fork, 14 issue, không release. Header ZGUI_VER 1.4.9, có windows.h. zgui-2.0 là prototype 2.0.0 P-0.13. Wiki API trả 404. Không phải zig-gamedev/zgui hay zortax/zgui. Không ghi bước gắn menu vào process khác. Không commit. Repo ns-docs chưa có project Multica.
+
+**Creation** Technology/Frontend/Tools/Wgpu + Tools/index + một dòng trong Web And Desktop Frameworks: note wgpu (gfx-rs/wgpu, MIT OR Apache-2.0). Kiểm 13/11/2026, không clone, không cargo. API 18.529 sao, 1.647 fork, open_issues_count 1.344 (kể cả PR). crates.io và release GitHub v30.0.2 ngày 12/11/2026, MSRV crate 1.87. Trunk c92258f vẫn ghi workspace 30.0.0, rust-version 1.95, toolchain 1.96.1. So với tag, trunk lệch 737 commit và tag lệch 16 commit. Không commit. Repo ns-docs chưa có project Multica.
+
+**Creation** Technology/Frontend/Tools/Egui + Tools/index + một dòng trong Web And Desktop Frameworks: note egui (emilk/egui, MIT OR Apache-2.0). Kiểm 13/11/2026 trên main c61b45f, không clone, không cargo. API 32.260 sao, 2.371 fork, open_issues_count 1.155 (kể cả PR). crates.io egui và eframe 0.37.0 ngày 15/10/2026, Rust 1.95. Workspace vẫn 0.37.0, edition 2024. eframe mặc định bật wgpu, không bật glow. Cargo.toml giữ wgpu 30.0.0 trong lock. Không commit. Repo ns-docs chưa có project Multica.
+
 ## 2026-11-12
 **Creation** Technology/Backend And Database/Practices/Zero-Downtime Database Migration + Practices/index: note expand/contract của Michiel Rook (deck 14/05/2019). Đối chiếu slide Speaker Deck, Parallel Change 13/05/2014, ALTER TABLE của PostgreSQL 16 và 18, online DDL của MySQL, và pt-online-schema-change. Sửa các chỗ bài tiếng Việt nói quá về khóa bảng, Liquibase, và rollback. Không commit. Repo ns-docs chưa có project Multica.
 
