@@ -16,7 +16,7 @@ resource: https://github.com/tobiasahlin/SpinKit
 
 # SVG And CSS Spinner Collections
 
-Saved GitHub references for loading indicators you copy or link, with no framework needed. Checked with the GitHub API and each README on 22 December 2026. For React spinners and skeleton screens, see [Loaders Spinners And Skeletons](/Technology/Frontend/Tools/Loaders Spinners And Skeletons).
+Saved GitHub references for loading indicators you copy or link, with no framework needed. Checked with the GitHub API and each README on 22 December 2026. For a comparison of these with ldrs, loaders.css, css-loaders and the React libraries, including accessibility and Solid, see [Loaders Spinners And Skeletons](/Technology/Frontend/Tools/Loaders Spinners And Skeletons).
 
 | Repo                                                                  | Language | License | Stars  | Last push  | Description                                                     |
 | --------------------------------------------------------------------- | -------- | ------- | ------ | ---------- | --------------------------------------------------------------- |
