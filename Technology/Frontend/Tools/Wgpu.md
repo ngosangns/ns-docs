@@ -22,18 +22,20 @@ The default branch is `trunk`, not `main`. Trunk HEAD was `c92258fcae03572ced056
 
 ## Snapshot
 
-| | |
-| --- | --- |
-| Repo | [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu), created 13 September 2018 |
-| Published crate | crates.io `wgpu` 30.0.2, created 12 November 2026, `rust_version` 1.87.0, license `MIT OR Apache-2.0` |
-| GitHub release | `v30.0.2`, published 12 November 2026, not a prerelease. The tag commit is `2b38d994b38d` with message `Release v30.0.2`. That tag's workspace version is 30.0.2 and its workspace `rust-version` is 1.93 |
-| Trunk manifest | Workspace version `30.0.0`, edition 2021, workspace `rust-version` 1.95. `wgpu/Cargo.toml` overrides the crate MSRV to 1.87.0 |
-| Toolchain | `rust-toolchain.toml` on trunk pins channel 1.96.1. That pin is for people building the repo. It is not the crate MSRV |
-| License files | `LICENSE.MIT` and `LICENSE.APACHE`. GitHub's license API returns only `Apache-2.0` |
-| Counts | 18,529 stars, 1,647 forks. `open_issues_count` is 1,344, and that GitHub field counts pull requests too |
-| Docs | Release docs at <https://docs.rs/wgpu/>. Trunk docs linked from the README at <https://wgpu.rs/doc/wgpu/> |
+|                 |                                                                                                                                                                                                           |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Repo            | [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu), created 13 September 2018                                                                                                                                  |
+| Published crate | crates.io `wgpu` 30.0.2, created 12 November 2026, `rust_version` 1.87.0, license `MIT OR Apache-2.0`                                                                                                     |
+| GitHub release  | `v30.0.2`, published 12 November 2026, not a prerelease. The tag commit is `2b38d994b38d` with message `Release v30.0.2`. That tag's workspace version is 30.0.2 and its workspace `rust-version` is 1.93 |
+| Trunk manifest  | Workspace version `30.0.0`, edition 2021, workspace `rust-version` 1.95. `wgpu/Cargo.toml` overrides the crate MSRV to 1.87.0                                                                             |
+| Toolchain       | `rust-toolchain.toml` on trunk pins channel 1.96.1. That pin is for people building the repo. It is not the crate MSRV                                                                                    |
+| License files   | `LICENSE.MIT` and `LICENSE.APACHE`. GitHub's license API returns only `Apache-2.0`                                                                                                                        |
+| Counts          | 18,529 stars, 1,647 forks. `open_issues_count` is 1,344, and that GitHub field counts pull requests too                                                                                                   |
+| Docs            | Release docs at <https://docs.rs/wgpu/>. Trunk docs linked from the README at <https://wgpu.rs/doc/wgpu/>                                                                                                 |
 
 `gh api repos/gfx-rs/wgpu/compare/v30.0.2...trunk` returned status `diverged`, with trunk 737 commits ahead of the tag and the tag 16 commits ahead of trunk. Trunk's `30.0.0` version string is the development checkout. It is not the published crate.
+
+Update, 24 December 2026: crates.io `wgpu` is now [31.0.1](https://github.com/gfx-rs/wgpu/releases/tag/v31.0.1), published 5 December 2026. Its crate MSRV is still 1.87. 31.0.0 is a breaking release. For example, it removes the `parking_lot` feature. The rest of this note describes 30.0.2 and the trunk commit above.
 
 ## How a program uses it
 
@@ -45,7 +47,7 @@ The README splits shader translation into three paths.
 - Wasm without the `webgl` feature passes WGSL through to the browser's WebGPU implementation.
 - Wasm with the `webgl` feature uses Naga to emit GLSL.
 
-WebGPU and WGSL are still W3C Working Drafts. The README says wgpu and the WGSL it accepts can lag the specification while the implementation catches up. There is no single list of those differences in the README.
+The README calls WebGPU and WGSL working drafts. On 24 December 2026 the W3C pages for both said Candidate Recommendation Draft. The README also says wgpu and the WGSL it accepts can lag the specification while the implementation catches up. There is no single list of those differences in the README.
 
 On trunk, `wgpu/Cargo.toml` default features are `std`, `dx12`, `metal`, `gles`, `vulkan`, `wgsl`, and `webgpu`. `webgl` is not a default. The README's platform table treats Vulkan, Metal, D3D12, and browser WebGPU as first-class on the platforms where they exist. OpenGL is best effort. Windows wants GL 3.3+ or ANGLE. Linux and Android want GL ES 3.0+. macOS and iOS need the `angle` feature. Vulkan on macOS needs MoltenVK.
 

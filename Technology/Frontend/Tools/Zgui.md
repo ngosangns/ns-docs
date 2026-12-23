@@ -22,15 +22,15 @@ This repository is not [egui](/Technology/Frontend/Tools/Egui). egui is a Rust l
 
 ## Snapshot
 
-| | |
-| --- | --- |
-| Repo | Created 22 February 2019. Not a fork. Not archived. Homepage field is empty |
-| Default branch | `legacy` at `4bb9bbc5ede959195c950a00dd06dae3dd2191ae`, commit date 8 August 2019 |
-| Other branch | `zgui-2.0` at `fb899713`, commit date 9 September 2019. `zgui.json` on that branch says version `2.0.0 P-0.13` and `version_type` `PROTOTYPE` |
-| License | MIT, `Copyright (c) 2019, zxvnme`. GitHub SPDX id `MIT` |
-| Counts | 430 stars, 53 forks, 14 open issues. A search for open pull requests returned 0. No GitHub releases |
-| Topics | `cpp`, `game-hacking`, `gui`, `immediate-gui`, `lightweight`, `menu`, `msvc`, `windows`, `zgui` |
-| Language | C++. The tree has no `build.zig` and no Dear ImGui sources |
+|                |                                                                                                                                               |
+| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Repo           | Created 22 February 2019. Not a fork. Not archived. Homepage field is empty                                                                   |
+| Default branch | `legacy` at `4bb9bbc5ede959195c950a00dd06dae3dd2191ae`, commit date 8 August 2019                                                             |
+| Other branch   | `zgui-2.0` at `fb899713`, commit date 9 September 2019. `zgui.json` on that branch says version `2.0.0 P-0.13` and `version_type` `PROTOTYPE` |
+| License        | MIT, `Copyright (c) 2019, zxvnme`. GitHub SPDX id `MIT`                                                                                       |
+| Counts         | 430 stars, 53 forks, 14 open issues. A search for open pull requests returned 0. No GitHub releases                                           |
+| Topics         | `cpp`, `game-hacking`, `gui`, `immediate-gui`, `lightweight`, `menu`, `msvc`, `windows`, `zgui`                                               |
+| Language       | C++. The tree has no `build.zig` and no Dear ImGui sources                                                                                    |
 
 `updated_at` on 10 November 2026 is metadata activity. It is not a new commit. The newer of the two branch tips is `zgui-2.0`, which is why `pushed_at` is 9 September 2019 while `legacy` HEAD is a month older.
 
@@ -44,7 +44,7 @@ The public header is `src/zgui.hh`, 385 lines. It defines `ZGUI_VER` as `"1.4.9"
 
 `zgui_packer.py` is the thing that produces the two files the README talks about. It asks for a yes or no, then writes `dist/zgui.cc` and copies `src/zgui.hh` to `dist/zgui.hh`. The generated `.cc` defines `zgui::functions` and `zgui::globals::window_ctx`, then appends every `src/**/*.cc` except `dllmain.cc`. A CMake build of the committed tree does not run that packer, so it is not the two-file library the README describes.
 
-The README links a wiki. `has_wiki` is true, and `gh api repos/zxvnme/zgui/wiki` returned HTTP 404 on this date.
+The README links a [wiki](https://github.com/zxvnme/zgui/wiki). On 24 December 2026 it was up, with a home page and links to First steps, Embedding guide, and Example implementation. This check did not read those pages.
 
 ## The other branch
 
@@ -54,10 +54,10 @@ The README links a wiki. `has_wiki` is true, and `gh api repos/zxvnme/zgui/wiki`
 
 These showed up in a GitHub name search on 13 November 2026. They are separate repositories.
 
-| Repo | What it is | Snapshot |
-| --- | --- | --- |
-| [zig-gamedev/zgui](https://github.com/zig-gamedev/zgui) | Zig build package and bindings for Dear ImGui | 173 stars, MIT, created 3 November 2024, pushed 26 September 2026 |
-| [zortax/zgui](https://github.com/zortax/zgui) | Reactive retained-mode UI in Rust, site zgui.zortax.de | 350 stars, Apache-2.0, created 2 August 2026, pushed 12 November 2026 |
+| Repo                                                    | What it is                                             | Snapshot                                                              |
+| ------------------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------------------------- |
+| [zig-gamedev/zgui](https://github.com/zig-gamedev/zgui) | Zig build package and bindings for Dear ImGui          | 173 stars, MIT, created 3 November 2024, pushed 26 September 2026     |
+| [zortax/zgui](https://github.com/zortax/zgui)           | Reactive retained-mode UI in Rust, site zgui.zortax.de | 350 stars, Apache-2.0, created 2 August 2026, pushed 12 November 2026 |
 
 `booksbyus/zguide` also matches a substring search. It is a ZeroMQ guide, not a GUI library.
 

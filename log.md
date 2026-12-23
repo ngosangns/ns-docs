@@ -1,3 +1,6 @@
+## 2026-12-24
+**Update** Technology/Frontend/Tools/{Egui, Wgpu, Zgui} + một dòng mỗi note egui và wgpu trong Web And Desktop Frameworks: kiểm lại trước khi mở pull request. Bản mới trên crates.io: egui và eframe 0.38.1 (15/12/2026), wgpu 31.0.1 (05/12/2026). Sửa ba chỗ: workspace egui đặt lint unsafe_code = deny; trang WebGPU và WGSL của W3C ghi Candidate Recommendation Draft; wiki của zxvnme/zgui có tồn tại. Không clone, không build.
+
 ## 2026-12-23
 **Creation** Technology/AI/Tools/Agents/DeskDive + Agents/index + một dòng trong Agent Infrastructure And Platforms: note DeskDive (lymvista/DeskDive, MIT OR Apache-2.0, Rust), công cụ điều khiển desktop gồm CLI, MCP và skill. Đọc README, skill, SECURITY.md, docs/macos.md, Cargo.toml và GitHub API ngày 23/12/2026, không cài, không chạy. Release mới nhất v0.4.2, main đã là 0.5.0. GitHub API chỉ báo Apache-2.0. Binary macOS chưa notarize.
 

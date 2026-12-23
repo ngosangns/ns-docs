@@ -22,16 +22,18 @@ The library was named Emigui and was renamed egui in 2020. The README says to pr
 
 ## Snapshot
 
-| | |
-| --- | --- |
-| Repo | [emilk/egui](https://github.com/emilk/egui), created 13 January 2019, default branch `main` |
-| Release | GitHub `0.37.0` on 15 October 2026. crates.io `egui` 0.37.0 and `eframe` 0.37.0 the same day. Both report Rust 1.95 and `MIT OR Apache-2.0` |
-| Tree | Workspace `Cargo.toml` on this commit still says version 0.37.0, edition 2024, `rust-version` 1.95. `rust-toolchain` pins channel 1.95.0 and target `wasm32-unknown-unknown` |
-| License files | `LICENSE-MIT` and `LICENSE-APACHE`. GitHub's license API returns only `Apache-2.0` |
-| Counts | 32,260 stars, 2,371 forks. `open_issues_count` is 1,155, and that GitHub field counts pull requests too |
-| Docs | <https://docs.rs/egui>. Web demo at <https://www.egui.rs/#demo> |
+|               |                                                                                                                                                                              |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Repo          | [emilk/egui](https://github.com/emilk/egui), created 13 January 2019, default branch `main`                                                                                  |
+| Release       | GitHub `0.37.0` on 15 October 2026. crates.io `egui` 0.37.0 and `eframe` 0.37.0 the same day. Both report Rust 1.95 and `MIT OR Apache-2.0`                                  |
+| Tree          | Workspace `Cargo.toml` on this commit still says version 0.37.0, edition 2024, `rust-version` 1.95. `rust-toolchain` pins channel 1.95.0 and target `wasm32-unknown-unknown` |
+| License files | `LICENSE-MIT` and `LICENSE-APACHE`. GitHub's license API returns only `Apache-2.0`                                                                                           |
+| Counts        | 32,260 stars, 2,371 forks. `open_issues_count` is 1,155, and that GitHub field counts pull requests too                                                                      |
+| Docs          | <https://docs.rs/egui>. Web demo at <https://www.egui.rs/#demo>                                                                                                              |
 
-`crates/egui/src/lib.rs` says you need Rust 1.95.0 or later. That file has no `forbid(unsafe_code)` attribute. The README lists "no unsafe code in egui" as a goal, and the same section says the project has not met every goal yet.
+`crates/egui/src/lib.rs` says you need Rust 1.95.0 or later. That file has no `forbid(unsafe_code)` attribute of its own, but the workspace `Cargo.toml` sets the lint `unsafe_code = "deny"` and the `egui` crate inherits the workspace lints. The README lists "no unsafe code in egui" as a goal, and the same section says the project has not met every goal yet.
+
+Update, 24 December 2026: crates.io `egui` and `eframe` are now 0.38.1, published 15 December 2026. `eframe` 0.38.1 still turns on `wgpu` and not `glow` by default, and still depends on `wgpu` 30. The rest of this note describes the 13 November commit.
 
 ## What you call each frame
 
