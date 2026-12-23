@@ -1,3 +1,6 @@
+## 2026-12-23
+**Creation** Technology/Frontend/Tools/{RustJX, SurfacePHP, SmoothEditor} + Technology/IoT/Tools/OpenHaystack + Technology/AI/Tools/MLOps/Hawk + Technology/Cloud And DevOps/Tools/Hookflare + Technology/Tools And Utilities/Tools/Vela Maps + Technology/AI/Tools/Agents/Stickman Video Director + các index: note 8 repo GitHub. Đọc README, vài file docs và GitHub API ngày 23/12/2026, không clone, không cài, không chạy code. OpenHaystack yêu cầu tắt Gatekeeper và bản mới nhất chỉ ghi hỗ trợ macOS 13. Stickman Video Director có nội dung tài trợ và link giới thiệu.
+
 ## 2026-12-22
 **Creation** Technology/Frontend/Tools/{Animation And Tweening Engines, Canvas And 3D Graphics Libraries, Loaders Spinners And Skeletons, Agent UI And Chart Components} + Technology/AI/Tools/Speech And Content Extraction Tools + hai index: đưa 19 link GitHub đã lưu vào bundle (6 animation, 3 canvas và 3D, 5 loader, 3 UI cho agent và biểu đồ, 2 giọng nói và trích nội dung). Chỉ ghi lại tên repo và mô tả từ danh sách gốc. Không clone, không mở repo, không đo sao hay bản phát hành. Nguồn là README của repo ngosangns/documents, tạo nhầm.
 
