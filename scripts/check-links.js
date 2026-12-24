@@ -5,7 +5,9 @@
 // See .kiro/specs/okf-redesign/requirements.md Requirements 11.6 and 11.7.
 // The script resolves links THROUGH okf-core (no bespoke parsing), supporting
 // both historical wikilinks `[[target]]` and Bundle_Relative_Link / relative
-// `.md` markdown links `[label](target)` via `resolveTarget`. A link that does
+// `.md` markdown links `[label](target)` via `resolveTarget`. Percent-encoded
+// targets (`%20`) are decoded first, as the site does. Concepts and `index.md`
+// files are scanned. A link that does
 // not resolve to exactly one Concept is reported as a `warning`; the process
 // always exits 0 — broken links never fail the check (Requirement 11.7).
 //
@@ -15,9 +17,11 @@
 // The link regexes and `isInternalMarkdownTarget` classifier are shared with
 // okf-migrate via okf-core/links.
 
+const fs = require("fs")
 const path = require("path")
 
 const { loadBundle, resolveTarget } = require("./okf-core")
+const { walkBundleTolerant } = require("./okf-core/walk")
 const {
   isInternalMarkdownTarget,
   wikilinkRegex,
@@ -74,6 +78,28 @@ function collectLinks(body) {
   return links
 }
 
+// decodeTarget(target) -> string
+// decodeURI that leaves a malformed `%` sequence as written.
+function decodeTarget(target) {
+  try {
+    return decodeURI(target)
+  } catch {
+    return target
+  }
+}
+
+// `index.md` is not a Concept, so a link to one is valid when the file exists,
+// either from the bundle root or relative to the linking file.
+function isIndexLink(target, sourceRelPath) {
+  let clean = target.split("#")[0].split("|")[0].trim()
+  if (path.basename(clean).toLowerCase() === "index") clean += ".md"
+  if (path.basename(clean).toLowerCase() !== "index.md") return false
+  const bases = clean.startsWith("/")
+    ? [WORKSPACE_ROOT]
+    : [WORKSPACE_ROOT, path.join(WORKSPACE_ROOT, path.dirname(sourceRelPath))]
+  return bases.some((base) => fs.existsSync(path.join(base, clean)))
+}
+
 function checkLinks() {
   console.log("🔍 Checking links via okf-core...\n")
 
@@ -96,15 +122,22 @@ function checkLinks() {
   let totalLinks = 0
   let validLinks = 0
 
-  for (const concept of concepts) {
-    const links = collectLinks(concept.body)
-    for (const target of links) {
+  const indexFiles = walkBundleTolerant(WORKSPACE_ROOT)
+    .reservedFiles.filter((file) => file.name === "index.md")
+    .map((file) => ({ ...file, id: file.relPath.replace(/\.md$/i, "") }))
+
+  for (const source of [...concepts, ...indexFiles]) {
+    for (const target of collectLinks(source.body)) {
       totalLinks++
-      const resolved = resolveTarget(target, concept.id, index) || isAttachmentLink(target)
+      const decoded = decodeTarget(target)
+      const resolved =
+        resolveTarget(decoded, source.id, index) ||
+        isAttachmentLink(decoded) ||
+        isIndexLink(decoded, source.relPath)
       if (resolved) {
         validLinks++
       } else {
-        brokenLinks.push({ file: concept.relPath, link: target })
+        brokenLinks.push({ file: source.relPath, link: target })
       }
     }
   }
@@ -126,6 +159,7 @@ function checkLinks() {
     console.log("=".repeat(60))
     console.log(`\n📊 Summary:`)
     console.log(`   Concepts scanned: ${concepts.length}`)
+    console.log(`   Index files scanned: ${indexFiles.length}`)
     console.log(`   Total links: ${totalLinks}`)
     console.log(`   Valid links: ${validLinks}`)
     console.log(`   Broken links: ${brokenLinks.length}`)

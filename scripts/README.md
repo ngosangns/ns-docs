@@ -124,7 +124,7 @@ All read through `okf-core`, so they share one parse/link model.
 
 | Script                       | npm alias                                     | Purpose                                                                                                                           |
 | ---------------------------- | --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| `check-links.js`             | `links:check`, `links:broken`                 | Report unresolved internal links as warnings. Always exits 0. `--broken` lists only broken links.                                 |
+| `check-links.js`             | `links:check`, `links:broken`                 | Report unresolved internal links in Concepts and `index.md` files. Exits 0. `--broken` lists only broken links.                                 |
 | `validate-frontmatter.js`    | `frontmatter:validate`, `frontmatter:missing` | Delegates to conformance. Missing `type` → error; missing `tags` → warning. `--missing` lists files missing required frontmatter. |
 | `generate-index.js`          | `index:generate`                              | Delegates to `okf-index` (dry-run by default; `--apply` to write).                                                                |
 | `find-orphaned.js`           | `notes:orphaned`                              | List Concepts not linked from anywhere.                                                                                           |
