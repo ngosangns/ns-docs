@@ -29,10 +29,10 @@ Nếu mới bắt đầu skincare cho da dầu, đọc theo thứ tự:
 
 ## 📌 Nguyên tắc vàng cho da dầu
 
-- ✅ **Double cleanse** mỗi tối (tẩy trang + sữa rửa mặt)
+- ✅ **Double cleanse** (dầu tẩy trang + sữa rửa mặt) khi dùng kem chống nắng kháng nước hoặc makeup; không bắt buộc mỗi ngày, xem [[Cleansing Products]]
 - ✅ **Luôn dùng kem chống nắng** ban ngày
 - ✅ Chọn sản phẩm **non-comedogenic**, dạng **gel/water-based**
-- ✅ Có **Niacinamide** trong routine = bonus kiểm soát dầu
+- ✅ Có **Niacinamide** (dạng bôi lưu) trong routine = bonus kiểm soát dầu; trong sản phẩm rửa trôi thì không tính
 - ❌ Không dùng **scrub vật lý** hạt to
 - ❌ Không **layer Vitamin C + BHA** cùng giờ
 - ❌ Không skip **dưỡng ẩm** vì sợ nhờn — da thiếu ẩm sẽ tiết dầu bù

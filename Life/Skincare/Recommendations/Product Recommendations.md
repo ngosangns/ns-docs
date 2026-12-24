@@ -23,6 +23,8 @@ Gợi ý sản phẩm **đầy đủ và chi tiết** từng bước trong routi
 
 ## 1. Tẩy trang (Cleanser Step 1)
 
+> Chỉ cần khi dùng kem chống nắng kháng nước hoặc makeup; với kem kháng nước thì dùng dạng dầu. Số ⭐ ở phần 1 và 3 là đánh giá cũ, không dựa trên bảng thành phần: đối chiếu ở [[Cleansing Products]] và [[Face Cleanser Comparison]].
+
 ### Dạng dầu (Cleansing Oil/Balm)
 
 | Sản phẩm                             | Loại da phù hợp         | Đánh giá   |
@@ -263,7 +265,7 @@ Khi chọn sản phẩm cho da dầu, **luôn kiểm tra**:
 
 - ✅ Thành phần **non-comedogenic**
 - ✅ Dạng **gel/water-based**, finish nhẹ
-- ✅ Không chứa **cồn khô, sulfate mạnh, dầu khoáng**
+- ✅ Không chứa **cồn khô**; sữa rửa mặt tránh **SLS** và nền xà phòng (SLES không cần kiêng nếu da không kích ứng). **Dầu khoáng** một mình không phải lý do để loại, xem [[Cleanser Ingredients]]
 - ✅ Có chứng nhận **dược mỹ phẩm** (Bioderma, La Roche-Posay, Vichy…)
 - ✅ Review từ người dùng da dầu thực tế
 - ✅ Thương hiệu có **nguồn gốc rõ ràng**

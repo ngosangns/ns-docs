@@ -1,4 +1,6 @@
 ## 2026-12-25
+**Update** Life/Skincare: sửa Cleansing Products, Daily Routine, Office Worker Routine, index, Oily Skin Combo và Product Recommendations cho khớp các note làm sạch mới (SLS/SLES, niacinamide và ceramide trong sản phẩm rửa trôi, khi nào cần double cleanse). Đánh giá sao cũ giữ nguyên, thêm cột đối chiếu trong Cleansing Products; sản phẩm chưa đọc bảng thành phần ghi là chưa kiểm.
+
 **Creation** Life/Skincare/Concepts/{Cleanser Ingredients, Dandruff Actives} + Products/{Face Cleanser Comparison, Body Wash Comparison, Shampoo Comparison} + Routine/Washing Routine + các index Skincare + một link trong Cleansing Products: ghi chú chọn và dùng sữa rửa mặt, sữa tắm, dầu gội (cả trị gàu) cho da dầu trong khí hậu nóng ẩm. Tra cứu tài liệu ngày 23–24/12/2026, giá ngày 24/12/2026, không thử sản phẩm. Phần lớn nghiên cứu chỉ đọc tóm tắt; điểm số suy từ bảng thành phần, không có thử nghiệm so trực tiếp.
 
 ## 2026-12-24

@@ -39,7 +39,7 @@ Quy trình skincare thiết kế riêng cho **dân văn phòng**, thiên cho **d
 | **6:30** (trước khi đi) | Rửa mặt → Toner → Serum → Dưỡng ẩm → **Kem chống nắng** |
 | **Trong văn phòng**     | Xịt khoáng (mist) 2–3 lần/ngày                          |
 | **12:00** (trưa)        | (Optional) Reapply sunscreen nếu ra nắng                |
-| **18:00** (về nhà)      | Tẩy trang → Rửa mặt                                     |
+| **18:00** (về nhà)      | (Tẩy trang) → Rửa mặt                                   |
 | **22:30** (tối)         | Rửa mặt lại → Toner → Serum → Dưỡng ẩm → Ngủ            |
 
 ---
@@ -142,12 +142,14 @@ Nếu có ra ngoài giữa trưa (ăn trưa, công ty dưới nắng):
 
 Mục tiêu: loại bỏ sunscreen + bụi + dầu tích tụ trong ngày.
 
+Chỉ cần tẩy trang khi dùng kem chống nắng kháng nước hoặc makeup ([[Cleansing Products]]). Rửa mặt 2 lần/ngày là đủ ([[Washing Routine]]).
+
 ### Lựa chọn A — Nhanh (3 phút)
 
-| STT | Bước                    | Sản phẩm                |
-| --- | ----------------------- | ----------------------- |
-| 1   | Micellar water lau sạch | Bioderma Sébium H2O     |
-| 2   | Rửa mặt                 | CeraVe Foaming Cleanser |
+| STT | Bước                | Sản phẩm                                         |
+| --- | ------------------- | ------------------------------------------------ |
+| 1   | Tẩy trang (khi cần) | Dầu tẩy trang; micellar nếu kem không kháng nước |
+| 2   | Rửa mặt             | CeraVe Foaming Cleanser                          |
 
 ### Lựa chọn B — Nâng cao (7 phút)
 
@@ -277,7 +279,7 @@ Khi deadline, OT, không có thời gian:
 
 ### Tối (3 phút)
 
-1. Micellar water lau
+1. Dầu tẩy trang (nếu dùng kem chống nắng kháng nước)
 2. Rửa mặt
 3. **Chỉ cần dưỡng ẩm** + đi ngủ
 
@@ -291,7 +293,7 @@ Khi deadline, OT, không có thời gian:
 | -------------------------------------------------- | ----------------------------------- | ---------------------------------------------------- |
 | **Không dùng kem chống nắng** (vì trong văn phòng) | Da lão hoá nhanh, đốm nâu           | Dùng SPF 30+ mỗi sáng, kể cả ngày làm việc trong nhà |
 | **Skip dưỡng ẩm vì da đã dầu**                     | Da tiết dầu bù nhiều hơn            | Dùng gel HA nhẹ — da đủ ẩm sẽ giảm tiết dầu          |
-| **Không tẩy trang khi về nhà**                     | Bít lỗ chân lông → mụn ẩn           | Micellar water là giải pháp 30 giây                  |
+| **Không tẩy kem chống nắng kháng nước**            | Kem còn sót nhiều trên da           | Dầu tẩy trang rồi rửa mặt                            |
 | **Bỏ routine tối vì mệt**                          | Da không phục hồi → xỉn             | Rửa mặt + dưỡng ẩm tối thiểu 3 phút                  |
 | **Dùng điện thoại trên giường**                    | Blue light + vi khuẩn + mất ngủ     | Để xa giường, tắt screen 1h trước ngủ                |
 | **Uống cà phê quá nhiều**                          | Mất nước, cortisol tăng → da xỉn    | Tối đa 2–3 ly/ngày, thêm nước lọc                    |

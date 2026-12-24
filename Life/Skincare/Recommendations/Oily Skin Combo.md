@@ -21,23 +21,25 @@ Combo sản phẩm đầy đủ cho da dầu, gồm **3 mức giá** để lựa
 >
 > - **Non-comedogenic** (không gây tắc lỗ chân lông)
 > - Dạng **gel/water-based**, finish nhẹ không nhờn
-> - Chứa **Niacinamide, BHA, trà xanh, L-Carnitine** = lý tưởng cho da dầu
+> - Sản phẩm **bôi lưu** chứa **Niacinamide, BHA, trà xanh, L-Carnitine** = lý tưởng cho da dầu (trong sản phẩm rửa trôi đừng trả thêm tiền vì chúng)
 > - Tránh cream đặc, oil-based, có chứa comedogenic ingredients
 
 ---
+
+> ⚠️ Phần tẩy trang và sữa rửa mặt chưa được chọn lại theo bảng thành phần. Đối chiếu ở [[Cleansing Products]] và [[Face Cleanser Comparison]].
 
 ## 🅰️ Combo 1 — Essentials (Tối thiểu, hiệu quả)
 
 **6 sản phẩm cốt lõi**, đủ dùng cho routine sáng + tối + hàng tuần.
 
-| Bước                | Sản phẩm                                                   | Tác dụng                               | Tần suất           |
-| ------------------- | ---------------------------------------------------------- | -------------------------------------- | ------------------ |
-| **Nước tẩy trang**  | **Bioderma Sébium H2O**                                    | Làm sạch bã nhờn + sunscreen           | Mỗi tối            |
-| **Sữa rửa mặt**     | **CeraVe Foaming Facial Cleanser**                         | Làm sạch nhẹ, giữ ẩm                   | Sáng + tối         |
-| **Toner**           | **Some By Mi AHA-BHA-PHA 30 Days Miracle Toner**           | Tẩy tế bào chết nhẹ, cân bằng pH       | Mỗi tối            |
-| **Tẩy tế bào chết** | **Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant** | Thông lỗ chân lông, giảm mụn đầu đen   | 2–3 lần/tuần (tối) |
-| **Serum**           | **The Ordinary Lactic Acid 10% + HA**                      | Tẩy tế bào chết nhẹ, sáng da, dưỡng ẩm | Cách ngày (tối)    |
-| **Kem chống nắng**  | **La Roche-Posay Anthelios Anti-Shine SPF 50+**            | Bảo vệ UV, kiểm soát dầu               | Mỗi sáng           |
+| Bước                | Sản phẩm                                                   | Tác dụng                                                   | Tần suất           |
+| ------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- | ------------------ |
+| **Nước tẩy trang**  | **Bioderma Sébium H2O**                                    | Lau kem không kháng nước; kem kháng nước cần dầu tẩy trang | Khi cần            |
+| **Sữa rửa mặt**     | **CeraVe Foaming Facial Cleanser**                         | Làm sạch nhẹ, giữ ẩm                                       | Sáng + tối         |
+| **Toner**           | **Some By Mi AHA-BHA-PHA 30 Days Miracle Toner**           | Tẩy tế bào chết nhẹ, cân bằng pH                           | Mỗi tối            |
+| **Tẩy tế bào chết** | **Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant** | Thông lỗ chân lông, giảm mụn đầu đen                       | 2–3 lần/tuần (tối) |
+| **Serum**           | **The Ordinary Lactic Acid 10% + HA**                      | Tẩy tế bào chết nhẹ, sáng da, dưỡng ẩm                     | Cách ngày (tối)    |
+| **Kem chống nắng**  | **La Roche-Posay Anthelios Anti-Shine SPF 50+**            | Bảo vệ UV, kiểm soát dầu                                   | Mỗi sáng           |
 
 > 💰 **Ngân sách ước tính:** ~80–120 USD cho bộ 6 sản phẩm dùng được 3–4 tháng.
 
@@ -158,7 +160,7 @@ Ngoài combo trên, có thể kết hợp các sản phẩm chứa:
 ## ❌ Không nên dùng cho da dầu
 
 - Cream dưỡng ẩm đặc, oil-based moisturizer
-- Sản phẩm chứa **coconut oil, isopropyl myristate, lanolin** (comedogenic)
+- Sản phẩm bôi lưu chứa **coconut oil, isopropyl myristate, lanolin** (hay bị cho là comedogenic, bằng chứng yếu)
 - Toner chứa **cồn (alcohol denat.)** — chỉ làm khô bề mặt, kích thích tiết dầu bù
 - Scrub vật lý hạt to — gây tổn thương da, viêm
 - Layer quá nhiều serum → bí da, breakout
