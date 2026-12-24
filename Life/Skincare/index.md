@@ -4,9 +4,9 @@
 
 ## Sections
 
-- [[Life/Skincare/Routine/index|Routine]] — Quy trình skincare (Daily + Weekly + **Office Worker**)
-- [[Life/Skincare/Concepts/index|Concepts]] — Khái niệm skincare (Vitamin C, Copper Peptide)
-- [[Life/Skincare/Products/index|Products]] — Sản phẩm làm sạch
+- [[Life/Skincare/Routine/index|Routine]] — Quy trình skincare (Daily + Weekly + **Office Worker** + rửa mặt, gội, tắm)
+- [[Life/Skincare/Concepts/index|Concepts]] — Khái niệm skincare (Vitamin C, Copper Peptide, thành phần sản phẩm rửa, hoạt chất trị gàu)
+- [[Life/Skincare/Products/index|Products]] — Sản phẩm làm sạch: tẩy trang, so sánh sữa rửa mặt, sữa tắm, dầu gội
 - [[Life/Skincare/Recommendations/index|Recommendations]] — Combo + gợi ý sản phẩm
 
 ## 🚀 Bắt đầu nhanh

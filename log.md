@@ -1,3 +1,6 @@
+## 2026-12-25
+**Creation** Life/Skincare/Concepts/{Cleanser Ingredients, Dandruff Actives} + Products/{Face Cleanser Comparison, Body Wash Comparison, Shampoo Comparison} + Routine/Washing Routine + các index Skincare + một link trong Cleansing Products: ghi chú chọn và dùng sữa rửa mặt, sữa tắm, dầu gội (cả trị gàu) cho da dầu trong khí hậu nóng ẩm. Tra cứu tài liệu ngày 23–24/12/2026, giá ngày 24/12/2026, không thử sản phẩm. Phần lớn nghiên cứu chỉ đọc tóm tắt; điểm số suy từ bảng thành phần, không có thử nghiệm so trực tiếp.
+
 ## 2026-12-24
 **Update** Dọn tài liệu: sửa link hỏng trong OEKO-TEX, Gokino, Data Tools, Nemotron Parse 2.0, Graphify, MemU; sinh lại 9 index.md; bỏ đường dẫn .kiro/specs không tồn tại trong README; ghi đúng danh sách thư mục bị bỏ qua trong scripts/README.
 **Update** Technology/Frontend/Tools/Loaders Spinners And Skeletons + Tools/index + một link trong SVG And CSS Spinner Collections: viết lại thành note so sánh 8 thư viện loading (SpinKit, loaders.css, css-loaders, svg-spinners, SVG-Loaders, ldrs, react-spinners, react-loading-skeleton): dạng, cài đặt, giấy phép, bảo trì, kích thước, reduced motion, dùng được với Solid hay không. Đọc mã nguồn, GitHub API và npm ngày 24/12/2026, không chạy trong trình duyệt. Chỉ react-loading-skeleton tự xử lý reduced motion. Gói npm svg-spinners thuộc repo khác.

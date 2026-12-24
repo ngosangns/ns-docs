@@ -117,6 +117,7 @@ Buổi sáng rửa bằng CeraVe Foaming hoặc COSRX Low pH. Buổi chiều lau
 
 ## 🔗 Liên kết liên quan
 
+- [[Face Cleanser Comparison]] — So sánh sữa rửa mặt theo thành phần và nghiên cứu (12/2026)
 - [[Daily Routine]] — Vị trí của cleanser trong routine
 - [[Oily Skin Combo]] — Combo sản phẩm đầy đủ cho da dầu
 - [[Product Recommendations]] — Gợi ý chi tiết từng bước
