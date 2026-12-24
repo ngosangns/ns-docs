@@ -13,7 +13,6 @@ A personal knowledge base organized as an **Open Knowledge Format (OKF) v0.1 Kno
 | `scripts/`                                                 | Node.js tooling — see [`scripts/README.md`](scripts/README.md).                                                                                                                                                     |
 | `scripts/okf-core/`                                        | Shared core library (parse, traverse, resolve links, index).                                                                                                                                                        |
 | `web/`                                                     | Custom SolidJS static site generator that publishes the vault (folder explorer, full-text search, backlinks, tags). Builds via `scripts/okf-core` directly, so link resolution stays consistent with `links:check`. |
-| `.kiro/specs/okf-redesign/`                                | Requirements, design and tasks for the OKF redesign.                                                                                                                                                                |
 
 ## Quick start
 
@@ -54,8 +53,10 @@ npm run notes:orphaned
 npm run web:setup          # one-time: install the site's build dependencies
 npm run web:build          # build static site into web/dist
 npm run web:serve          # serve locally, live-reload on note edits
-npm run web:deploy         # deploy web/dist to Cloudflare Pages
+npm run web:deploy         # build and deploy to Cloudflare Pages by hand
 ```
+
+Every push to `main` builds and deploys the site to <https://ngosangns-knowledge-base.pages.dev> through `.github/workflows/deploy.yml`.
 
 ## Conventions
 
@@ -64,4 +65,4 @@ npm run web:deploy         # deploy web/dist to Cloudflare Pages
 - Migration is non-destructive and idempotent; destructive actions require an explicit `--apply`, and `--backup` snapshots before writing.
 - Broken links are tolerated as warnings, never hard failures.
 
-See [`scripts/README.md`](scripts/README.md) for the full tooling reference and the `okf-core` API, and [`.kiro/specs/okf-redesign/`](.kiro/specs/okf-redesign/) for the design rationale.
+See [`scripts/README.md`](scripts/README.md) for the full tooling reference and the `okf-core` API.

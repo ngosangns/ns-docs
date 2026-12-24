@@ -502,6 +502,6 @@ Generates Wikipedia-style markdown articles per community and god node
 **References**:
 
 - [safishamsi/graphify](https://github.com/safishamsi/graphify)
-- [Examples](./worked)
+- [Examples](https://github.com/Graphify-Labs/graphify/tree/HEAD/worked)
 
 > **See also:** [Codebase Memory MCP](/Technology/AI/Tools/Memory/Codebase Memory MCP) · [GitNexus](/Technology/AI/Tools/Memory/GitNexus) · [Graph Comparison](/Technology/AI/Tools/Memory/Graph Comparison)

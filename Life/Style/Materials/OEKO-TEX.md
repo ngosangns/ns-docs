@@ -63,7 +63,7 @@ Use [Label Check](https://www.oeko-tex.com/en/label-check/). Type the label numb
 
 The [Buying Guide](https://www.oeko-tex.com/en/buying-guide/) is the directory of certified products, manufacturers, and brands. A separate [shopping directory](https://www.oeko-tex.com/en/oeko-tex-directory/) searches brands and stores.
 
-For summer cloth types, see [Các loại vải phù hợp cho mùa hè](Cac%20Loai%20Vai%20Phu%20Hop%20Cho%20Mua%20He.md). That note is about fibre and hand-feel. This note is about which claim the hangtag is allowed to make.
+For summer cloth types, see [Các loại vải phù hợp cho mùa hè](/Life/Style/Materials/Cac Loai Vai Phu Hop Cho Mua He). That note is about fibre and hand-feel. This note is about which claim the hangtag is allowed to make.
 
 ## Sources
 

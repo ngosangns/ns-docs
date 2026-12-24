@@ -42,7 +42,7 @@ Install with `npm install`.
 
 Internal modules: `constants.js` (`RESERVED_FILES`, `OKF_KEYS`, `IGNORED_PATHS`, `TYPE_RULES`), `paths.js`, `id.js`, `frontmatter.js`, `walk.js`, `links.js`.
 
-Traversal excludes `IGNORED_PATHS`: `.git`, `node_modules`, `.wrangler`, `web/dist`.
+Traversal excludes dot-directories and `IGNORED_PATHS`: `.git`, `node_modules`, `.wrangler`, `web`, `.kiro`, `graphify-out`, `docs`, `scripts`, `backups`, `export`, `README.md`, `AGENTS.md`.
 
 ```js
 const okf = require("./scripts/okf-core")

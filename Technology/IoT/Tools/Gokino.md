@@ -43,7 +43,7 @@ Both pages say they were last updated 15 September 2025. The privacy page says r
 
 ## Not the same as Learn Arduino
 
-[Learn Arduino](/Technology/IoT/Tools/Learn%20Arduino) is a free static 3D course that simulates an Uno in the browser and does not compile C++. Gokino is an account-backed IDE that says it compiles and flashes real boards. They solve different jobs.
+[Learn Arduino](/Technology/IoT/Tools/Learn Arduino) is a free static 3D course that simulates an Uno in the browser and does not compile C++. Gokino is an account-backed IDE that says it compiles and flashes real boards. They solve different jobs.
 
 ## Not checked
 

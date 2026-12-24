@@ -232,6 +232,5 @@ MemU keeps memory for agents that stay online all day. The memorize call stores 
 
 - [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU)
 - [Cloud API](https://api.memu.so)
-- [Examples](./examples/proactive/proactive.py)
 
 > **See also:** [Memory Tool Comparison](/Technology/AI/Tools/Memory/Memory Tool Comparison) · [Mem0](/Technology/AI/Tools/Memory/Mem0)

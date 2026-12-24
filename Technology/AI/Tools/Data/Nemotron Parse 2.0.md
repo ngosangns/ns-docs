@@ -113,4 +113,4 @@ The 3.5 card also says MOSCAR uses simple synthetic pages. It says those scores 
 
 The listed operating system is Linux. None of the scores or the page rate were measured for this note.
 
-> **See also:** [Data Tools](/Technology/AI/Tools/Data/Data%20Tools)
+> **See also:** [Data Tools](/Technology/AI/Tools/Data/Data Tools)
