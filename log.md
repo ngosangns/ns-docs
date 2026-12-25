@@ -1,3 +1,6 @@
+## 2026-12-26
+**Creation** Technology/Programming Languages/Tools/Forge + Tools/index: note Forge (0xtlt/forge, MIT hoặc Apache-2.0, v0.2.4 ngày 25/12/2026), bộ sinh mã thay LLVM cho rustc kèm CLI bọc Cargo và kho build dùng chung. Đọc README và GitHub API ngày 26/12/2026. Số đo riêng lấy từ lần chạy v0.2.3 ngày 24/12/2026 trên ba app desktop GPUI: build release sạch nhanh khoảng gấp đôi, sửa một dòng thì ngang Cargo. Chưa đo tốc độ chạy, debugger, Linux và Windows.
+
 ## 2026-12-25
 **Update** Life/Skincare: sửa Cleansing Products, Daily Routine, Office Worker Routine, index, Oily Skin Combo và Product Recommendations cho khớp các note làm sạch mới (SLS/SLES, niacinamide và ceramide trong sản phẩm rửa trôi, khi nào cần double cleanse). Đánh giá sao cũ giữ nguyên, thêm cột đối chiếu trong Cleansing Products; sản phẩm chưa đọc bảng thành phần ghi là chưa kiểm.
 
