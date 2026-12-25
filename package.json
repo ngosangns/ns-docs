@@ -34,7 +34,7 @@
   "devDependencies": {
     "fast-check": "^3.23.2",
     "prettier": "^3.2.5",
-    "wrangler": "^4.90.0"
+    "wrangler": "^4.176.2"
   },
   "dependencies": {
     "js-yaml": "^4.1.0"
