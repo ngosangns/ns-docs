@@ -1,3 +1,6 @@
+## 2026-12-27
+**Creation** Technology/Tools And Utilities/Tools/Atlas + Tools/index: note Atlas-OS/Atlas (GPL-3.0, 0.6.2), bộ chỉnh sửa Windows 11. Đọc README, tài liệu trên trang chủ, ghi chú phát hành và GitHub API ngày 27/12/2026, không cài, không đọc mã nguồn. Mặc định tắt VBS; muốn gỡ phải cài lại Windows.
+
 ## 2026-12-26
 **Creation** Technology/Tools And Utilities/Tools/Webxtract + Tools/index: note taehnkim/webxtract (MIT, npm 0.0.7), thư viện trích nội dung bài viết từ HTML. Đọc README, docs, ví dụ, một phần mã nguồn và dữ liệu benchmark, release, issue, GitHub API và npm ngày 26/12/2026, không cài, không chạy code. Số so sánh do tác giả đo; tiếng Việt chỉ có 32 trang từ 2 site.
 
