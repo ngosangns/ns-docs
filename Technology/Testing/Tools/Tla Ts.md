@@ -72,6 +72,10 @@ npm install tla             # exports compile, check, prove
 
 The root `LICENSE` forbids, without written permission, (1) using the software or derivatives as training or evaluation data or as input to an automated pipeline that trains or improves AI, and (2) selling it or offering it as a paid or hosted service. That makes it source-available rather than plain MIT. Running it on your own code is not restricted by those two clauses.
 
+## Used by
+
+[react-tla](React%20Tla.md) (another author) pins `tla-ts@0.0.22`, the same package under its other npm name. It uses it to generate some of its React models from TypeScript and to parse them, and checks them with everystate instead. Its comparison of the two checkers found matching verdicts on the profiles both finished, and six crashes in TLA-ts's default compiler on that older version. npm listed `tla` and `tla-ts` 0.0.26 as latest later on 2026-12-26; this note was read at 0.0.25.
+
 ## Fit
 
 Useful for TypeScript web apps and Workers logic that has concurrency (queues, retries, idempotency, Durable Object state), as a model of that logic beside property tests. Nothing in the docs targets Cloudflare, and Rust code needs a hand-written `.tla` spec. The repository ships an agent skill in `skills/tla`.
