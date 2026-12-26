@@ -35,7 +35,7 @@ Three tools compared on 2026-10-17: [ElevenLabs](/Technology/AI/Tools/Voice Clon
 ## Recommendations
 
 Vietnamese cloning, best quality and least risk
-: **ElevenLabs** on Creator or above. Use PVC on your own voice, and `eleven_v4` (or `eleven_v3`) for Vietnamese since Multilingual v2 does not support it. Normalize numbers in text if you use Flash v2.5. Do a blind listen against a Vietnamese-native option such as [VieNeu](https://www.vieneu.io/) or Vbee before committing (not covered here).
+: **ElevenLabs** on Creator or above. Use PVC on your own voice, and `eleven_v4` (or `eleven_v3`) for Vietnamese since Multilingual v2 does not support it. Normalize numbers in text if you use Flash v2.5. Do a blind listen against a Vietnamese-native option such as [VieNeu-TTS](/Technology/AI/Tools/Voice Cloning/VieNeu TTS) or Vbee before committing (neither is in the table).
 
 Self-hosting, privacy, experimenting for free
 : **VoiceStudio**. Local, free, 3–10 s samples, good fit for a Mac with Apple Silicon. Treat outputs from the default OmniVoice weights as non-commercial until the weight license is confirmed; for local Vietnamese-specific cloning, compare with [valtec-tts / v-tts](https://github.com/tronghieuit/valtec-tts) too.
