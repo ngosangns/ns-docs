@@ -1,5 +1,7 @@
 # Concepts
 
+- [Blood](Technology/Programming%20Languages/Tools/Blood.md) - Blood (anomalyco/blood) is Anomaly's pre-alpha systems language that compiles to native code and WebAssembly, with ownership checking, built-in property tests and a verify library. MIT, v0.0.23, two weeks old.
+- [Blood Native](Technology/Programming%20Languages/Tools/Blood%20Native.md) - Blood Native (erkamyaman/blood-native) is an independent library for writing iOS and Android apps in the Blood language, drawn with React Native's Fabric renderer through Expo. MIT, 0.2.1, early alpha, not tried on a real phone by its own table.
 - [C And Cpp](Technology/Programming%20Languages/Tools/C%20And%20Cpp.md) - Curated list of C and C++ libraries, currently featuring the Clay high-performance UI layout library.
 - [Dagger Koin](Technology/Programming%20Languages/Tools/Dagger%20Koin.md) - Notes on dependency injection for Android with Dagger (components, modules, scopes) and a Koin pitfall with generic types.
 - [ESLint Config Inspector](Technology/Programming%20Languages/Tools/ESLint%20Config%20Inspector.md) - ESLint Config Inspector (eslint/config-inspector, Apache-2.0, npm @eslint/config-inspector 3.5.0) is a local page that shows an ESLint flat config. Checked 4 November 2026 on main 03bc97da, a README sponsor edit after the 16 September 2026 release. The README starts it with pnpx at http://localhost:7777. src/cli.ts defaults the host to 127.0.0.1, the port to 7777, and opens a browser. Peer ESLint is ^8.50.0 or ^9.0.0 or ^10.0.0. This check did not run the inspector.
