@@ -162,7 +162,7 @@ export function Layout(props: LayoutProps) {
               </h1>
               <Show when={props.frontmatter}>
                 {frontmatter => (
-                  <div class="mt-3 flex flex-col gap-1 text-sm text-muted">
+                  <div class="mt-3 mb-6 flex flex-col gap-1 text-sm text-muted">
                     <TagList tags={frontmatter().tags} />
                     <Show when={frontmatter().timestamp}>
                       <p>Updated: {frontmatter().timestamp!.slice(0, 10)}</p>

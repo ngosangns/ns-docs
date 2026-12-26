@@ -20,7 +20,10 @@ export function Breadcrumbs(props: { crumbs: Crumb[] }) {
       <For each={props.crumbs}>
         {(crumb, i) => (
           <>
-            <span class="breadcrumbs__separator text-muted" aria-hidden="true">
+            <span
+              class="breadcrumbs__separator size-auto leading-5 text-muted"
+              aria-hidden="true"
+            >
               /
             </span>
             <span class="breadcrumbs__item">
