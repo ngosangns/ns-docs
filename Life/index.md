@@ -1,5 +1,6 @@
 # Sections
 
+- [Garment Industry](Life/Garment%20Industry/index.md)
 - [Health](Life/Health/index.md)
 - [Life-Skills](Life/Life-Skills/index.md)
 - [Mental-Health](Life/Mental-Health/index.md)
