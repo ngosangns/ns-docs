@@ -1,4 +1,6 @@
 ## 2026-12-26
+**Creation** Technology/Tools And Utilities/Tools/Webxtract + Tools/index: note taehnkim/webxtract (MIT, npm 0.0.7), thư viện trích nội dung bài viết từ HTML. Đọc README, docs, ví dụ, một phần mã nguồn và dữ liệu benchmark, release, issue, GitHub API và npm ngày 26/12/2026, không cài, không chạy code. Số so sánh do tác giả đo; tiếng Việt chỉ có 32 trang từ 2 site.
+
 **Creation** Technology/Programming Languages/Tools/Zerolang + Tools/index: note vercel-labs/zerolang (Apache-2.0, v0.18.1), bộ công cụ để agent viết thẳng mã máy rồi kiểm tra và chạy cách ly. Đọc README, docs, ví dụ, CHANGELOG, release và GitHub API ngày 26/12/2026, không cài, không chạy code. Dự án đã đổi hướng từ ngôn ngữ lập trình sang toolchain mã máy; số đo 7 lần của ví dụ hot-loop so với baseline scalar.
 
 **Creation** Technology/Testing/Tools/React Tla + Technology/Tools And Utilities/Tools/Timeline Visualizer + hai index + một mục trong Tla Ts: note kitten/react-tla và mahlernim/google-timeline-visualizer. Đọc README, docs, một phần mã nguồn, LICENSE, GitHub API và npm ngày 26/12/2026, clone nông để đọc, không cài, không chạy code. react-tla dùng tla-ts 0.0.22 để sinh một phần model, còn kiểm tra bằng everystate. Timeline Visualizer không tải file lên, nhưng CARTO thấy vùng bản đồ, và bản web có Google Analytics và AdSense.
