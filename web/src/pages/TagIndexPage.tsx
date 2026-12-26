@@ -19,14 +19,16 @@ export function TagIndexPage(props: TagIndexPageProps) {
       navTree={props.navTree}
       activeAncestors={new Set([""])}
     >
-      <ul class="listing">
+      <ul class="listing my-4 flex list-none flex-col gap-0.5 p-0">
         <For each={props.tags}>
           {({ tag, count }) => (
             <li>
-              <a class="listing__title" href={tagHref(tag)}>
-                #{tag}
-              </a>{" "}
-              <span class="listing__count">({count})</span>
+              <a class="list-box-item listing__item" href={tagHref(tag)}>
+                <span data-slot="label" class="listing__title">
+                  #{tag}
+                </span>{" "}
+                <span class="listing__count">({count})</span>
+              </a>
             </li>
           )}
         </For>

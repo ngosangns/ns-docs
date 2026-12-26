@@ -1,4 +1,5 @@
 import { defineConfig, type Plugin, type ViteDevServer } from "vite"
+import tailwindcss from "@tailwindcss/vite"
 import solid from "vite-plugin-solid"
 import fs from "node:fs"
 import path from "node:path"
@@ -150,7 +151,7 @@ function ssgDevPlugin(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [solid({ ssr: true }), ssgDevPlugin()],
+  plugins: [solid({ ssr: true }), tailwindcss(), ssgDevPlugin()],
   server: {
     port: 8811,
     strictPort: true

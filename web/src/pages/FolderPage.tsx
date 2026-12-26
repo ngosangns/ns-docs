@@ -28,34 +28,46 @@ export function FolderPage(props: FolderPageProps) {
       crumbs={node.path ? breadcrumbSegments(node.path) : []}
     >
       <Show when={folders.length > 0}>
-        <h2>Sections</h2>
-        <ul class="listing">
+        <h2 class="mt-6 mb-2 text-xl font-semibold tracking-tight">Sections</h2>
+        <ul class="listing my-3 flex list-none flex-col gap-0.5 p-0">
           <For each={folders}>
             {folder => (
               <li>
-                <a class="listing__title" href={folderHref(folder.path)}>
-                  {folder.name}
-                </a>{" "}
-                <span class="listing__count">({countPages(folder)})</span>
+                <a
+                  class="list-box-item listing__item"
+                  href={folderHref(folder.path)}
+                >
+                  <span data-slot="label" class="listing__title">
+                    {folder.name}
+                  </span>{" "}
+                  <span class="listing__count">({countPages(folder)})</span>
+                </a>
               </li>
             )}
           </For>
         </ul>
       </Show>
       <Show when={pages.length > 0}>
-        <h2>Pages</h2>
-        <ul class="listing">
+        <h2 class="mt-6 mb-2 text-xl font-semibold tracking-tight">Pages</h2>
+        <ul class="listing my-3 flex list-none flex-col gap-0.5 p-0">
           <For each={pages}>
             {child => (
               <li>
-                <a class="listing__title" href={pageHref(child.page!.id)}>
-                  {child.page!.frontmatter.title}
+                <a
+                  class="list-box-item listing__item listing__item--page"
+                  href={pageHref(child.page!.id)}
+                >
+                  <span class="min-w-0 flex-1">
+                    <span data-slot="label" class="listing__title">
+                      {child.page!.frontmatter.title}
+                    </span>
+                    <Show when={child.page!.frontmatter.description}>
+                      <span data-slot="description" class="listing__desc">
+                        {child.page!.frontmatter.description}
+                      </span>
+                    </Show>
+                  </span>
                 </a>
-                <Show when={child.page!.frontmatter.description}>
-                  <div class="listing__desc">
-                    {child.page!.frontmatter.description}
-                  </div>
-                </Show>
               </li>
             )}
           </For>

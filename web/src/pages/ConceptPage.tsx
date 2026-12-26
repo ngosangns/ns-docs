@@ -28,7 +28,7 @@ export function ConceptPage(props: ConceptPageProps) {
       backlinks={props.backlinks}
       frontmatter={page.frontmatter}
     >
-      <article innerHTML={page.contentHtml} />
+      <article class="prose typography-prose" innerHTML={page.contentHtml} />
     </Layout>
   )
 }

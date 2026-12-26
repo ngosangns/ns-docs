@@ -20,16 +20,25 @@ export function TagPage(props: TagPageProps) {
       navTree={props.navTree}
       activeAncestors={new Set([""])}
     >
-      <ul class="listing">
+      <ul class="listing my-4 flex list-none flex-col gap-0.5 p-0">
         <For each={props.pages}>
           {page => (
             <li>
-              <a class="listing__title" href={pageHref(page.id)}>
-                {page.frontmatter.title}
+              <a
+                class="list-box-item listing__item listing__item--page"
+                href={pageHref(page.id)}
+              >
+                <span class="min-w-0 flex-1">
+                  <span data-slot="label" class="listing__title">
+                    {page.frontmatter.title}
+                  </span>
+                  <Show when={page.frontmatter.description}>
+                    <span data-slot="description" class="listing__desc">
+                      {page.frontmatter.description}
+                    </span>
+                  </Show>
+                </span>
               </a>
-              <Show when={page.frontmatter.description}>
-                <div class="listing__desc">{page.frontmatter.description}</div>
-              </Show>
             </li>
           )}
         </For>

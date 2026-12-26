@@ -6,7 +6,7 @@ export function Toc(props: { entries: TocEntry[] }) {
   return (
     <Show when={props.entries.length > 0}>
       <div class="rail-section toc">
-        <p class="toc__title">On this page</p>
+        <p class="rail-section__title">On this page</p>
         <ul>
           <For each={props.entries}>
             {entry => (

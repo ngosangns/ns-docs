@@ -8,17 +8,36 @@ export interface Crumb {
 
 export function Breadcrumbs(props: { crumbs: Crumb[] }) {
   return (
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="/">Home</a>
+    <nav
+      class="breadcrumbs mb-4 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-sm text-muted"
+      aria-label="Breadcrumb"
+    >
+      <span class="breadcrumbs__item">
+        <a class="breadcrumbs__link" href="/">
+          Home
+        </a>
+      </span>
       <For each={props.crumbs}>
         {(crumb, i) => (
           <>
-            <span class="breadcrumbs__sep">/</span>
-            {i() === props.crumbs.length - 1 ? (
-              <span>{crumb.name}</span>
-            ) : (
-              <a href={folderHref(crumb.path)}>{crumb.name}</a>
-            )}
+            <span class="breadcrumbs__separator text-muted" aria-hidden="true">
+              /
+            </span>
+            <span class="breadcrumbs__item">
+              {i() === props.crumbs.length - 1 ? (
+                <span
+                  class="breadcrumbs__link"
+                  data-current="true"
+                  aria-current="page"
+                >
+                  {crumb.name}
+                </span>
+              ) : (
+                <a class="breadcrumbs__link" href={folderHref(crumb.path)}>
+                  {crumb.name}
+                </a>
+              )}
+            </span>
           </>
         )}
       </For>

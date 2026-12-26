@@ -1,4 +1,5 @@
 import { build } from "vite"
+import tailwindcss from "@tailwindcss/vite"
 import solid from "vite-plugin-solid"
 import { fileURLToPath } from "node:url"
 import path from "node:path"
@@ -50,7 +51,7 @@ async function buildClientAssets(): Promise<{
 }> {
   await build({
     root: webRoot,
-    plugins: [solid()],
+    plugins: [solid(), tailwindcss()],
     build: {
       outDir: distDir,
       emptyOutDir: true,
@@ -77,7 +78,7 @@ async function buildClientAssets(): Promise<{
 async function buildSsrBundle(): Promise<SsrBundle> {
   await build({
     root: webRoot,
-    plugins: [solid({ ssr: true })],
+    plugins: [solid({ ssr: true }), tailwindcss()],
     build: {
       ssr: path.join(webRoot, "src/entry-server.tsx"),
       outDir: ssrOutDir,

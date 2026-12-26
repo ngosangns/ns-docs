@@ -1,0 +1,476 @@
+@import "tailwindcss" source(none);
+@import "@fontsource-variable/google-sans-flex";
+@import "@fontsource-variable/jetbrains-mono";
+@import "@heroui/styles/base" layer(base);
+@import "@heroui/styles/themes/default" layer(theme);
+@import "@heroui/styles/utilities";
+@import "@heroui/styles/variants";
+@import "@heroui/styles/components/breadcrumbs.css" layer(components);
+@import "@heroui/styles/components/button.css" layer(components);
+@import "@heroui/styles/components/chip.css" layer(components);
+@import "@heroui/styles/components/close-button.css" layer(components);
+@import "@heroui/styles/components/empty-state.css" layer(components);
+@import "@heroui/styles/components/kbd.css" layer(components);
+@import "@heroui/styles/components/list-box-item.css" layer(components);
+@import "@heroui/styles/components/search-field.css" layer(components);
+@import "@heroui/styles/components/typography.css" layer(components);
+@import "katex/dist/katex.min.css";
+@import "./palette.css";
+@import "./heroui-theme.css";
+@import "./prose.css";
+
+@source "../components";
+@source "../pages";
+@source "../islands";
+
+:root {
+  --sidebar-width: 260px;
+  --rail-width: 260px;
+  --content-max-width: 70ch;
+  --header-height: 3.5rem;
+  --sidebar-effective: clamp(160px, var(--sidebar-width), 480px);
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light dark;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(
+    --font-sans,
+    "Google Sans Flex Variable",
+    ui-sans-serif,
+    system-ui,
+    sans-serif
+  );
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background-color 200ms var(--ease-out),
+    color 200ms var(--ease-out);
+}
+
+code,
+pre,
+kbd,
+samp {
+  font-family: var(
+    --font-mono,
+    "JetBrains Mono Variable",
+    ui-monospace,
+    monospace
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Top loading bar (soft-router.ts): shown only when a navigation's fetch is slow. */
+.nav-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background: var(--accent);
+  z-index: 200;
+  opacity: 0;
+  pointer-events: none;
+}
+.nav-progress--active {
+  opacity: 1;
+  width: 70%;
+  transition:
+    width 6s cubic-bezier(0.1, 0.6, 0.4, 1),
+    opacity 150ms ease;
+}
+.nav-progress--active.nav-progress--done {
+  width: 100%;
+  transition:
+    width 150ms ease,
+    opacity 150ms ease 100ms;
+  opacity: 0;
+}
+
+/* Three-column shell: tree, note card, rail. */
+.site-shell {
+  display: grid;
+  grid-template-columns: var(--sidebar-effective) minmax(0, 1fr) var(
+      --rail-width
+    );
+  max-width: 1440px;
+  margin: 0 auto;
+  position: relative;
+  min-height: calc(100dvh - var(--header-height));
+  background: var(--background);
+}
+.site-main__inner {
+  max-width: var(--content-max-width);
+}
+
+/* Drag handle centred on the sidebar/main border. */
+.sidebar-resizer {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--sidebar-effective) - 4px);
+  width: 9px;
+  cursor: col-resize;
+  z-index: 5;
+  touch-action: none;
+  outline: none;
+}
+.sidebar-resizer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 4px;
+  width: 1px;
+  background: transparent;
+  transition: background-color 120ms var(--ease-out);
+}
+.sidebar-resizer:hover::after,
+.sidebar-resizer:focus-visible::after,
+body.sidebar-resizing .sidebar-resizer::after {
+  width: 2px;
+  background: var(--accent);
+}
+body.sidebar-resizing {
+  user-select: none;
+}
+body.sidebar-resizing,
+body.sidebar-resizing * {
+  cursor: col-resize !important;
+}
+
+@media (min-width: 961px) {
+  .site-sidebar,
+  .site-rail {
+    position: sticky;
+    top: var(--header-height);
+    height: calc(100dvh - var(--header-height));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+/* Folder tree (native details so it opens without JS and survives soft nav). */
+.folder-tree {
+  font-size: 0.875rem;
+}
+.folder-tree ul {
+  list-style: none;
+  margin: 0;
+  padding-left: 0.75rem;
+  min-width: 0;
+}
+.folder-tree > ul {
+  padding-left: 0;
+}
+.folder-tree details > ul {
+  margin-left: 0.375rem;
+  padding-left: 0.75rem;
+  border-left: 1px solid var(--border);
+}
+.folder-tree li {
+  margin: 1px 0;
+  min-width: 0;
+}
+.folder-tree details > summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 2px 0;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.folder-tree details > summary:hover {
+  color: var(--accent-text);
+}
+.folder-tree details > summary::-webkit-details-marker {
+  display: none;
+}
+/* Lucide chevron-right (ISC), inlined once so the 150 tree rows carry no SVG. */
+.folder-tree__chevron {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+  background-color: var(--muted);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+  transition: transform 120ms var(--ease-out);
+}
+.folder-tree details[open] > summary .folder-tree__chevron {
+  transform: rotate(90deg);
+}
+.folder-tree__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+  flex: 1;
+}
+.folder-tree a {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--foreground);
+  display: block;
+  padding: 2px 4px;
+  margin: 0 -4px 0 calc(1rem - 2px);
+  border-radius: 0.5rem;
+  transition:
+    color 120ms var(--ease-out),
+    background-color 120ms var(--ease-out);
+}
+.folder-tree a:hover {
+  color: var(--accent-text);
+  background: var(--default);
+  text-decoration: none;
+}
+.folder-tree a[aria-current="page"] {
+  color: var(--accent-soft-foreground);
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+.folder-tree details[data-active-path] > summary {
+  color: var(--foreground);
+}
+.folder-tree details[data-active-path] > ul {
+  border-left-color: var(--accent);
+}
+
+.site-header__title:focus-visible,
+.folder-tree a:focus-visible,
+.folder-tree details > summary:focus-visible,
+.toc a:focus-visible,
+.breadcrumbs__link:focus-visible,
+.backlinks a:focus-visible,
+.tag-chip:focus-visible,
+.prose a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 0.375rem;
+}
+
+/* Rail sections. */
+.rail-section + .rail-section {
+  margin-top: 1.5rem;
+}
+.rail-section__title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin: 0 0 0.5rem;
+}
+.toc ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.toc li {
+  margin: 0.25rem 0;
+}
+.toc a {
+  display: block;
+  color: var(--muted);
+  border-left: 2px solid transparent;
+  padding-left: 0.5rem;
+  margin-left: -0.5rem;
+  line-height: 1.4;
+  transition:
+    color 120ms var(--ease-out),
+    border-left-color 120ms var(--ease-out);
+}
+.toc a:hover {
+  color: var(--accent-text);
+}
+.toc a[aria-current="location"] {
+  color: var(--accent-text);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.tag-chip {
+  text-decoration: none;
+}
+.tag-chip:hover {
+  background: var(--accent-soft);
+  color: var(--accent-soft-foreground);
+}
+
+/* Folder and tag listings: HeroUI list-box rows with a compact shared class. */
+.listing__item {
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  color: var(--foreground);
+}
+.listing__item--page {
+  align-items: flex-start;
+}
+.listing__title {
+  min-width: 0;
+  flex: 1;
+  font-weight: 500;
+}
+.listing__desc {
+  display: block;
+  margin-top: 0.125rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.listing__count {
+  flex: none;
+  border-radius: 9999px;
+  background: var(--default);
+  padding: 0 0.5rem;
+  font-size: 0.75rem;
+  line-height: 1.25rem;
+  color: var(--muted);
+}
+
+/* Native <dialog> for search: top layer, focus trap and Escape come from the platform. */
+dialog.search-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(40rem, 92vw);
+  max-width: none;
+  max-height: 70dvh;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 1.5rem;
+  box-shadow: var(--overlay-shadow);
+  overflow: hidden;
+  color: var(--foreground);
+  background: var(--overlay);
+}
+dialog.search-dialog:not([open]) {
+  display: none;
+}
+dialog.search-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  animation: search-dialog-in 180ms var(--ease-out);
+}
+dialog.search-dialog::backdrop {
+  background: var(--backdrop);
+  animation: search-backdrop-in 180ms var(--ease-out);
+}
+@keyframes search-dialog-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(-8px);
+  }
+}
+@keyframes search-backdrop-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Phone: the sidebar becomes a drawer. */
+.nav-backdrop,
+.nav-toggle,
+.nav-toggle__close {
+  display: none;
+}
+.nav-toggle[aria-expanded="true"] .nav-toggle__open {
+  display: none;
+}
+.nav-toggle[aria-expanded="true"] .nav-toggle__close {
+  display: block;
+}
+
+@media (max-width: 1280px) {
+  .site-shell {
+    grid-template-columns: var(--sidebar-effective) minmax(0, 1fr);
+  }
+  .site-rail {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .nav-toggle {
+    display: inline-flex;
+  }
+  .search-trigger__label {
+    display: none;
+  }
+  .site-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sidebar-resizer {
+    display: none;
+  }
+  .site-sidebar {
+    position: fixed;
+    inset: var(--header-height) 0 0 0;
+    z-index: 50;
+    overflow-y: auto;
+    border-right: none;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition:
+      transform 200ms var(--ease-in-out),
+      visibility 0s linear 200ms;
+  }
+  .site-sidebar.site-sidebar--open {
+    transform: translateX(0);
+    visibility: visible;
+    transition: transform 200ms var(--ease-in-out);
+  }
+  .nav-backdrop {
+    display: block;
+    position: fixed;
+    inset: var(--header-height) 0 0 0;
+    background: rgb(0 0 0 / 0.35);
+    z-index: 40;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 200ms var(--ease-in-out),
+      visibility 0s linear 200ms;
+  }
+  .nav-backdrop.nav-backdrop--open {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 200ms var(--ease-in-out);
+  }
+  /* Without JS the drawer cannot open, so the dead toggle stays hidden. */
+  :root:not(.js) .nav-toggle {
+    display: none;
+  }
+}

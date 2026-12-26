@@ -1,3 +1,4 @@
+import ArrowLeft from "lucide-solid/icons/arrow-left"
 import type { NavNode } from "../content/types"
 import { Layout } from "../components/Layout"
 
@@ -14,10 +15,17 @@ export function NotFoundPage(props: {
       navTree={props.navTree}
       activeAncestors={new Set([""])}
     >
-      <p>The page you were looking for doesn't exist.</p>
-      <p>
-        <a href="/">Back to the home page</a>
-      </p>
+      <div class="empty-state mt-4 flex flex-col items-start gap-4 p-0">
+        <p class="text-base text-muted">
+          The page you were looking for doesn't exist.
+        </p>
+        <p>
+          <a class="button button--primary" href="/">
+            <ArrowLeft aria-hidden="true" />
+            Back to the home page
+          </a>
+        </p>
+      </div>
     </Layout>
   )
 }

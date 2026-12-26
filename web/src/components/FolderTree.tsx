@@ -35,6 +35,7 @@ function FolderTreeList(props: FolderTreeListProps) {
                 open={props.activeAncestors.has(node.path)}
               >
                 <summary title={node.name}>
+                  <span class="folder-tree__chevron" aria-hidden="true" />
                   <span class="folder-tree__label">{node.name}</span>
                 </summary>
                 <FolderTreeList

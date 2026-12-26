@@ -13,8 +13,8 @@ function currentLinks(): Map<string, HTMLAnchorElement> {
 
 function setActive(links: Map<string, HTMLAnchorElement>, id: string | null) {
   if (id === activeId) return
-  if (activeId) links.get(activeId)?.classList.remove("toc__link--active")
-  if (id) links.get(id)?.classList.add("toc__link--active")
+  if (activeId) links.get(activeId)?.removeAttribute("aria-current")
+  if (id) links.get(id)?.setAttribute("aria-current", "location")
   activeId = id
 }
 

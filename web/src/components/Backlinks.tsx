@@ -12,13 +12,18 @@ export function Backlinks(props: { entries: BacklinkEntry[] }) {
       <p class="rail-section__title">Backlinks</p>
       <Show
         when={props.entries.length > 0}
-        fallback={<p class="backlinks__empty">No pages link here yet.</p>}
+        fallback={<p class="empty-state">No pages link here yet.</p>}
       >
-        <ul>
+        <ul class="m-0 flex list-none flex-col gap-0.5 p-0 text-sm">
           <For each={props.entries}>
             {entry => (
               <li>
-                <a href={pageHref(entry.id)}>{entry.title}</a>
+                <a
+                  class="list-box-item px-2 py-1.5 text-sm leading-snug text-foreground"
+                  href={pageHref(entry.id)}
+                >
+                  {entry.title}
+                </a>
               </li>
             )}
           </For>
