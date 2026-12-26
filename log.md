@@ -1,4 +1,5 @@
 ## 2026-12-27
+**Creation** Technology/Career/Resources/Forward Deployed Engineer Roadmap + Resources/index: ghi lại PDF tiếng Việt 13 trang về lộ trình 15 bước thành FDE của Amit Shekhar (bản gốc Apache-2.0). Đọc hết PDF, đối chiếu bản gốc trên GitHub, mở thử mọi link ngày 27/12/2026; bổ sung bảng giai đoạn và ba bài mà PDF thiếu. Chưa đọc hết các bài được dẫn tới.
 **Creation** Technology/Career/Practices + Practices/index: note ôn phỏng vấn Backend Golang và Cloud — câu hỏi Go, concurrency, hiệu năng, API và dữ liệu, broker, thuật toán, Linux, Docker, networking, CDN, WAF; bốn bài system design, bảy bài thực hành, lịch ôn và câu hỏi cho người phỏng vấn. Đối chiếu tài liệu công khai, chạy thử đoạn Go, kiểm tra link ngày 27/12/2026.
 **Creation** Technology/Tools And Utilities/Tools/Atlas + Tools/index: note Atlas-OS/Atlas (GPL-3.0, 0.6.2), bộ chỉnh sửa Windows 11. Đọc README, tài liệu trên trang chủ, ghi chú phát hành và GitHub API ngày 27/12/2026, không cài, không đọc mã nguồn. Mặc định tắt VBS; muốn gỡ phải cài lại Windows.
 
