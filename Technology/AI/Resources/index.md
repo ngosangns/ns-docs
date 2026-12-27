@@ -4,6 +4,7 @@
 
 # Concepts
 
+- [20 cuốn sách AI cho năm 2027](Technology/AI/Resources/20%20AI%20Books%20For%202027.md) - Danh sách 20 cuốn sách AI do h100envy tổng hợp trên X, kèm link tải chính thức miễn phí cho 7 cuốn và nơi mua cho 13 cuốn còn lại.
 - [AI Tools And Resources](Technology/AI/Resources/AI%20Tools%20And%20Resources.md) - A large curated list of AI tools, ML/DL courses, tutorials, datasets, and miscellaneous bookmarks.
 - [claude.dev](Technology/AI/Resources/Claude%20Dev.md) - Blog kỹ thuật claude.dev của Anthropic (Anthropic, PBC) cho người xây dựng với Claude, gồm mục trên site, 16 bài trong posts.json, trang /terminal/ và điều khoản site, đã đối chiếu ngày 23/10/2026.
 - [Learning Resources](Technology/AI/Resources/Learning%20Resources.md) - Curated courses, tutorials, and articles for learning AI, machine learning, MLOps, and LLMs.
