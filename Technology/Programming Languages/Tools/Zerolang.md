@@ -3,8 +3,8 @@ area: technology
 domain: programming-languages
 type: tool
 title: zerolang
-description: "zerolang (vercel-labs/zerolang) là thử nghiệm của Vercel Labs: agent viết thẳng byte mã máy x86-64, AArch64 hoặc WebAssembly, còn lệnh `zero` kiểm tra tĩnh, chạy cách ly và test các byte đó mà không qua compiler hay assembler. Apache-2.0, v0.18.1 ngày 25/12/2026, API còn đổi nhanh."
-timestamp: "2026-12-26T00:00:00.000Z"
+description: "zerolang (vercel-labs/zerolang) là thử nghiệm của Vercel Labs: agent viết thẳng byte mã máy x86-64, AArch64 hoặc WebAssembly, còn lệnh `zero` kiểm tra tĩnh, chạy cách ly và test các byte đó mà không qua compiler hay assembler. Apache-2.0, v0.18.2 ngày 26/12/2026, API còn đổi nhanh."
+timestamp: "2026-12-27T00:00:00.000Z"
 tags:
   - technology
   - programming-languages
@@ -19,11 +19,11 @@ resource: https://github.com/vercel-labs/zerolang
 
 [zerolang](https://github.com/vercel-labs/zerolang) ([docs](https://zerolang.ai/docs)) tự giới thiệu là "toolchain cho mã máy do agent viết". Đây **không phải ngôn ngữ lập trình**: người mô tả hành vi trong `intent.md`, agent viết thẳng byte mã máy vào file `.hex`, lệnh `zero` kiểm tra và chạy các byte đó. Không có compiler, assembler hay linker cho phần chương trình.
 
-Đọc README, docs, ví dụ, CHANGELOG, release và GitHub API ngày 26/12/2026. **Chưa cài, chưa chạy gì**: mọi output và số đo dưới đây lấy từ repo.
+Đọc README, docs, ví dụ, CHANGELOG, release và GitHub API ngày 26/12/2026, xem lại bản 0.18.2 ngày 27/12/2026. **Chưa cài, chưa chạy gì**: mọi output và số đo dưới đây lấy từ repo.
 
 |           |                                                                                                                    |
 | --------- | ------------------------------------------------------------------------------------------------------------------ |
-| Phiên bản | v0.18.1, ngày 25/12/2026                                                                                           |
+| Phiên bản | v0.18.2, ngày 26/12/2026                                                                                           |
 | Giấy phép | Apache-2.0                                                                                                         |
 | Tuổi      | Repo tạo ngày 15/05/2026                                                                                           |
 | Cộng đồng | 6.074 sao, 381 fork, 19 issue và pull request đang mở (26/12/2026). Gần như toàn bộ commit của một người (`ctate`) |
@@ -32,6 +32,8 @@ resource: https://github.com/vercel-labs/zerolang
 | Độ chín   | Gắn nhãn thử nghiệm của Vercel Labs. Từ 14/12 đến 25/12/2026 ra hơn mười bản                                       |
 
 Tên repo dễ gây hiểu nhầm vì dự án đã đổi hướng. Các bản 0.1 đến 0.3 (tháng 5–6/2026) là một ngôn ngữ lập trình "graph-native" cho agent. Từ 0.10.0 (14/12/2026) nó là bộ công cụ cho mã máy viết tay, nên bài viết cũ về "ngôn ngữ Zero" không còn đúng.
+
+Bản 0.18.2 mở rộng catalog routine cho cả x86-64, AArch64 và wasm32, thêm các lệnh `zero disassemble`, `zero trace-elf`, `zero verify-elf`, `zero test --diff`, và lưu lại kết quả kiểm tra để lần sau chạy nhanh hơn.
 
 ## Vấn đề muốn giải quyết
 
@@ -105,7 +107,7 @@ Cách dùng thực tế hơn viết cả chương trình: giữ ứng dụng b�
 - Profile leaf cơ bản rất hẹp: tối đa 128 byte mã, 4096 byte input, 64 byte stack, không syscall. Chương trình lớn hơn dùng project và các profile mở rộng.
 - Chỉ nhắm ELF64 Linux (x86-64, AArch64) và WebAssembly. Lệnh project chưa nhận target wasm. Không có đích native cho macOS hay Windows.
 - Mã viết theo từng kiến trúc, không mang sang kiến trúc khác được.
-- Phần kiểm tra chỉ có nghĩa khi đi qua `zero`. Binary đã `pack` chạy thẳng trên máy thì không được sandbox. Verifier còn mới, CHANGELOG 0.18.1 vẫn đang sửa các lỗi trong verifier.
+- Phần kiểm tra chỉ có nghĩa khi đi qua `zero`. Binary đã `pack` chạy thẳng trên máy thì không được sandbox. Verifier còn mới, riêng bản 0.18.2 ghi đã sửa 24 lỗi bảo mật ở verifier, sandbox và phần WASI.
 - Repo có định nghĩa bốn "gate" benchmark đo tỷ lệ agent viết đúng và chi phí, nhưng **không công bố kết quả nào**. Chưa có số liệu cho thấy cách làm này rẻ hơn hay đúng hơn việc để agent viết C hay Rust.
 - `install.sh` tải về rồi pipe thẳng vào shell. Script có kiểm SHA-256 của binary, nhưng nên đọc trước hoặc ghim `ZEROLANG_VERSION`.
 
