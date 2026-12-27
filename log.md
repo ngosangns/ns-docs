@@ -1,4 +1,5 @@
 ## 2026-12-28
+**Creation** Technology/IoT/Tools/Smart Glasses Projects + OpenIPC FPV + Tools/index: note aisraelov/Wearables-Telescope, BasedHardware/omi, RR-CREATOR/GLARE và video MarioFPV về camera OpenIPC 120fps. Đọc README, một phần tài liệu, mô tả video và GitHub API ngày 28/12/2026, không lắp, không chạy, không xem hình video.
 **Creation** Technology/AI/Resources/AI Courses And Cookbooks + Resources/index: note tám repo khoá học và cookbook AI (Anthropic, OpenAI, Google Cloud, Hugging Face, Microsoft, Karpathy). Đọc README, danh sách thư mục và GitHub API ngày 28/12/2026, không chạy ví dụ. prompt-eng-interactive-tutorial đã ngừng bảo trì.
 
 ## 2026-12-27
