@@ -53,10 +53,10 @@ npm run notes:orphaned
 npm run web:setup          # one-time: install the site's build dependencies
 npm run web:build          # build static site into web/dist
 npm run web:serve          # serve locally, live-reload on note edits
-npm run web:deploy         # build and deploy to Cloudflare Pages by hand
+npm run web:deploy         # build and deploy to Cloudflare Workers by hand
 ```
 
-Every push to `main` builds and deploys the site to <https://ngosangns-knowledge-base.pages.dev> through `.github/workflows/deploy.yml`.
+Every push to `main` builds and deploys the site to <https://docs.gnas.dev> through `.github/workflows/deploy.yml`.
 
 ## Conventions
 

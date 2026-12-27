@@ -22,7 +22,7 @@ const { parseFrontmatter } = require("./okf-core")
 
 const ROOT = process.cwd()
 const OUT_DIR = path.join(ROOT, ".publication")
-const SITE_BASE = "https://ngosangns-knowledge-base.pages.dev"
+const SITE_BASE = "https://docs.gnas.dev"
 
 const DOCS_KEEP = new Set(["see also", "sources", "source", "nguồn", "references", "further reading", "liên kết"])
 

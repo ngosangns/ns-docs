@@ -1,6 +1,6 @@
 import type { Page } from "./types"
 
-export const SITE_BASE_URL = "https://ngosangns-knowledge-base.pages.dev"
+export const SITE_BASE_URL = "https://docs.gnas.dev"
 export const SITE_TITLE = "ngosangns Knowledge Base"
 
 function xmlEscape(s: string): string {

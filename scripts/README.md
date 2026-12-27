@@ -173,7 +173,7 @@ use), so the site's link resolution never drifts from those tools. See
 | `web:setup`  | One-time: install the site's build dependencies (`web/package.json`). |
 | `web:build`  | Build the static site into `web/dist`.                                |
 | `web:serve`  | Serve locally, on-demand rendering with live-reload on note edits.    |
-| `web:deploy` | Build and deploy `web/dist` to Cloudflare Pages.                      |
+| `web:deploy` | Build and deploy `web/dist` to Cloudflare Workers.                      |
 
 ## Testing
 

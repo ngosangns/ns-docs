@@ -1,5 +1,5 @@
 {
-  "name": "ngosangns-knowledge-base",
+  "name": "ns-docs",
   "version": "1.0.0",
   "description": "Personal knowledge base workspace",
   "scripts": {
@@ -25,7 +25,7 @@
     "web:setup": "cd web && env -u npm_config_allow_scripts npm install",
     "web:build": "cd web && npm run build",
     "web:serve": "cd web && npm run dev",
-    "web:deploy": "npm run web:build && wrangler pages deploy web/dist --project-name ngosangns-knowledge-base",
+    "web:deploy": "npm run web:build && wrangler deploy",
     "export": "node scripts/export.js",
     "publish:audit": "node scripts/publish-audit.js",
     "publish:build": "node scripts/publish-build.js",

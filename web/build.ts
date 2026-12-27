@@ -94,7 +94,7 @@ async function buildSsrBundle(): Promise<SsrBundle> {
   return import(path.join(ssrOutDir, "entry-server.js"))
 }
 
-// Cloudflare Pages rejects any single deployed file over 25 MiB.
+// Cloudflare Workers rejects any single deployed file over 25 MiB.
 const MAX_ATTACHMENT_BYTES = 25 * 1024 * 1024
 
 async function copyAttachments(attachments: string[]): Promise<string[]> {
@@ -259,7 +259,7 @@ async function main() {
     `  Attachments copied: ${graph.attachments.length - skippedAttachments.length}/${graph.attachments.length}`
   )
   if (skippedAttachments.length > 0) {
-    console.log(`  Skipped (over 25 MiB, Cloudflare Pages limit):`)
+    console.log(`  Skipped (over 25 MiB, Cloudflare Workers limit):`)
     for (const rel of skippedAttachments) console.log(`    - ${rel}`)
   }
   console.log(`  Frontmatter parse errors: ${graph.parseErrors.length}`)

@@ -17,6 +17,6 @@ tasks:
       - npm run web:serve
 
   web:deploy:
-    desc: Build and deploy the site to Cloudflare Pages
+    desc: Build and deploy the site to Cloudflare Workers
     cmds:
       - npm run web:deploy

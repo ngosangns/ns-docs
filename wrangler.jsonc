@@ -1,6 +1,14 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "ngosangns-knowledge-base",
+  "name": "ns-docs",
   "compatibility_date": "2026-05-10",
-  "pages_build_output_dir": "web/dist"
+  // docs.gnas.dev is the only address: no workers.dev and no preview URLs.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "docs.gnas.dev", "custom_domain": true }],
+  "assets": {
+    "directory": "web/dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
 }

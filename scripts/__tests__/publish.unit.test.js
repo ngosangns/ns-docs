@@ -142,7 +142,7 @@ test("autolinkBareUrls leaves existing links and code alone", () => {
 test("absolutizeLinks prefixes only bundle-relative targets", () => {
   const body = "[a](/Technology/A B) [b](https://x.example) [c](#anchor)"
   const out = absolutizeLinks(body)
-  assert.match(out, /\(https:\/\/ngosangns-knowledge-base\.pages\.dev\/Technology\/A%20B\)/)
+  assert.match(out, /\(https:\/\/docs\.gnas\.dev\/Technology\/A%20B\)/)
   assert.match(out, /\(https:\/\/x\.example\)/)
   assert.match(out, /\(#anchor\)/)
 })
