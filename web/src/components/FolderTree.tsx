@@ -1,6 +1,12 @@
 import { For } from "solid-js"
 import type { NavNode } from "../content/types"
-import { pageHref } from "../lib/routes"
+import { folderHref, pageHref } from "../lib/routes"
+
+// Large archives show as one link to their folder page. The tree is part of
+// every page, so listing hundreds of posts here would double the site's weight.
+const COMPACT_FOLDERS: ReadonlySet<string> = new Set([
+  "Life/Garment Industry/Hung Can Posts"
+])
 
 interface FolderTreeListProps {
   nodes: NavNode[]
@@ -23,6 +29,18 @@ function FolderTreeList(props: FolderTreeListProps) {
                 }
               >
                 {node.page.frontmatter.title}
+              </a>
+            </li>
+          ) : COMPACT_FOLDERS.has(node.path) ? (
+            <li>
+              <a
+                href={folderHref(node.path)}
+                title={node.name}
+                aria-current={
+                  props.activeAncestors.has(node.path) ? "page" : undefined
+                }
+              >
+                {node.name}
               </a>
             </li>
           ) : (
