@@ -1,3 +1,6 @@
+## 2026-12-28
+**Creation** Technology/AI/Resources/AI Courses And Cookbooks + Resources/index: note tám repo khoá học và cookbook AI (Anthropic, OpenAI, Google Cloud, Hugging Face, Microsoft, Karpathy). Đọc README, danh sách thư mục và GitHub API ngày 28/12/2026, không chạy ví dụ. prompt-eng-interactive-tutorial đã ngừng bảo trì.
+
 ## 2026-12-27
 **Creation** Technology/System Design/Tools/Mypay + Tools/index: viết lại bài giới thiệu NamHuynh208/Mypay-qr-payment-checker (Apache-2.0, v0.2.3), công cụ tự chạy để xác nhận chuyển khoản VietQR. Đối chiếu README, tài liệu, nhật ký thay đổi, issue và GitHub API ngày 27/12/2026, không cài, không thử tiền thật. Số đo và nhận định pháp lý là của tác giả.
 **Creation** Technology/AI/Tools/Runtime/Emree + Runtime/index: note viettranx/emree-app (Apache-2.0, v0.1.1), app desktop chạy AI trên máy cho người làm văn phòng, có tiếng Việt. Đọc README, tài liệu, danh mục model, script cài, một phần mã nguồn và GitHub API ngày 27/12/2026, không cài, không chạy. Chưa đo lưu lượng mạng hay chất lượng model.
