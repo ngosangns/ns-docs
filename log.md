@@ -1,4 +1,5 @@
 ## 2026-12-28
+**Creation** Technology/AI/Tools/Memory/Dewee Memory + Memory/index: tóm tắt bài của zuey.me (28/10/2026) về kiến trúc trí nhớ của Dewee. Chỉ đọc bài ngày 28/12/2026, không kiểm mã nguồn, không chạy. Số liệu là của tác giả.
 **Creation** Technology/AI/Tools/TinyASR + Technology/Frontend/Tools/Tahoe UI + hai index: note TelegramMessenger/TinyASR (GPL-3.0) và bravohenry/tahoeui (MIT). Đọc model card, README và GitHub API ngày 28/12/2026, không cài, không chạy. Số đo nhận dạng là của tác giả.
 **Creation** Technology/AI/Tools/Agents/Infinitary + Agents/index: note infinitary-labs/infinitary-apps (MIT, v0.8.23-alpha.288), app điều phối coding agent. Đọc README và GitHub API ngày 28/12/2026, không cài, không chạy.
 **Creation** Technology/Backend And Database/Tools/Valkey + Technology/Frontend/Tools/PixiJS, OpenDesign + hai index: note valkey-io/valkey (BSD-3-Clause, 9.2.2), pixijs/pixijs (MIT, v8.24.0) và nexu-io/open-design (Apache-2.0, 0.27.4). Đọc README, giấy phép Valkey và GitHub API ngày 28/12/2026, không chạy.
