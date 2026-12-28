@@ -1,4 +1,5 @@
 ## 2026-12-28
+**Creation** Ghi chú loạt bài từ cuộc bàn kỹ thuật: Laravel Octane 10k RPS; HLS từ Google Drive; lộ trình system design 26 điểm; puzzle quảng cáo top 4/worst 1; giao dịch phân tán microservices; combo máy chủ tại nhà, mạng hai WAN và firewall, hộp SSD USB và SSD cũ; đồng bộ file hai chiều; tóm tắt talk Chrome DevTools DevFest 2024; kết hợp hoạt chất skincare
 **Creation** Technology/AI/Tools/Memory/Dewee Memory + Memory/index: tóm tắt bài của zuey.me (28/10/2026) về kiến trúc trí nhớ của Dewee. Chỉ đọc bài ngày 28/12/2026, không kiểm mã nguồn, không chạy. Số liệu là của tác giả.
 **Creation** Technology/AI/Tools/TinyASR + Technology/Frontend/Tools/Tahoe UI + hai index: note TelegramMessenger/TinyASR (GPL-3.0) và bravohenry/tahoeui (MIT). Đọc model card, README và GitHub API ngày 28/12/2026, không cài, không chạy. Số đo nhận dạng là của tác giả.
 **Creation** Technology/AI/Tools/Agents/Infinitary + Agents/index: note infinitary-labs/infinitary-apps (MIT, v0.8.23-alpha.288), app điều phối coding agent. Đọc README và GitHub API ngày 28/12/2026, không cài, không chạy.
