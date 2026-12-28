@@ -1,4 +1,5 @@
 ## 2026-12-28
+**Creation** Technology/IoT/Tools/Loa Ting + Tools/index: note tinggg.app, loa thông minh ESP32-S3 đọc tiền chuyển khoản. Đọc trang chủ, tài liệu, đặt hàng, quyền riêng tư và repo phát hành ngày 28/12/2026, không mua, không nạp firmware. Mã nguồn đóng; máy chủ nhận nội dung thông báo ngân hàng.
 **Creation** Technology/Frontend/Tools/Motion UI 200Lab + Tools/index: note motion-ui.200lab.io, thư viện thông số chuyển động giao diện của 200Lab. Đọc trang chủ, một trang pattern, sitemap ngày 28/12/2026, không đăng nhập, không dùng MCP. Số bản ghi là của trang.
 **Creation** Technology/AI/Tools/Agents/Shorts Kit + Agents/index: note howznguyen/shorts-kit (MIT, v2.2.0), bộ skill và thư viện Remotion làm video ngắn. Đọc README, giấy phép Remotion và GitHub API ngày 28/12/2026, không cài, không chạy. Số lượt xem là của tác giả.
 **Creation** Technology/Tools And Utilities/Tools/Native Screen + Tools/index: note maitrungduc1410/NativeScreen (MIT, v1.0.14), app quay màn hình và dựng video demo cho macOS, Windows, có MCP. Đọc README và GitHub API ngày 28/12/2026, không cài, không chạy.

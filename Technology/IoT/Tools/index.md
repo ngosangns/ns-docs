@@ -6,3 +6,4 @@
 - [OpenHaystack](Technology/IoT/Tools/OpenHaystack.md) - OpenHaystack (seemoo-lab/openhaystack, AGPL-3.0) is a TU Darmstadt research framework for tracking your own Bluetooth devices through Apple's Find My network. The macOS app is old.
 - [Dự án kính thông minh mã nguồn mở](Technology/IoT/Tools/Smart%20Glasses%20Projects.md) - Ba dự án kính thông minh tự làm (Project Telescope, omi và omiGlass, GLARE), so sánh phần cứng, giấy phép, tình trạng và điểm cần lưu ý.
 - [OpenIPC FPV](Technology/IoT/Tools/OpenIPC%20FPV.md) - Hệ truyền hình FPV số giá rẻ dùng camera IP chạy firmware mở OpenIPC, ghi từ video của MarioFPV giới thiệu camera SSC338Q-IMX415 120fps.
+- [Loa Ting](Technology/IoT/Tools/Loa%20Ting.md) - Loa Ting (tinggg.app) là loa thông minh để bàn trên ESP32-S3 của Việt Nam, đọc tiền chuyển khoản; firmware miễn phí, mã nguồn đóng.
