@@ -399,6 +399,9 @@ dialog.search-dialog::backdrop {
     opacity: 0;
   }
 }
+.search-result--active {
+  background: var(--default);
+}
 
 /* Phone: the sidebar becomes a drawer. */
 .nav-backdrop,

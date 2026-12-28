@@ -5,12 +5,14 @@ import X from "lucide-solid/icons/x"
 import type MiniSearch from "minisearch"
 import { SEARCH_INDEX_OPTIONS, type SearchDoc } from "../lib/search-schema"
 
-// Only fields declared in SEARCH_INDEX_OPTIONS.storeFields (plus id/score)
-// actually come back from MiniSearch#search - not the full SearchDoc.
-type SearchResult = Pick<SearchDoc, "title" | "description" | "route"> & {
-  id: string
-  score: number
+interface SearchResult {
+  title: string
+  description: string
+  route: string
 }
+
+const MAX_RESULTS = 20
+const DEBOUNCE_MS = 80
 
 let indexPromise: Promise<MiniSearch<SearchDoc>> | null = null
 
@@ -18,10 +20,18 @@ function loadIndex(): Promise<MiniSearch<SearchDoc>> {
   if (!indexPromise) {
     indexPromise = Promise.all([
       import("minisearch").then(m => m.default),
-      fetch("/search-index.json").then(r => r.text())
-    ]).then(([MiniSearch, json]) =>
-      MiniSearch.loadJSON<SearchDoc>(json, SEARCH_INDEX_OPTIONS)
-    )
+      fetch("/search-index.json").then(r => {
+        if (!r.ok) throw new Error(`Search index fetch failed: ${r.status}`)
+        return r.text()
+      })
+    ])
+      .then(([MiniSearch, json]) =>
+        MiniSearch.loadJSON<SearchDoc>(json, SEARCH_INDEX_OPTIONS)
+      )
+      .catch(err => {
+        indexPromise = null
+        throw err
+      })
   }
   return indexPromise
 }
@@ -31,51 +41,173 @@ export function SearchOverlay(props: { triggerId: string }) {
   const [query, setQuery] = createSignal("")
   const [results, setResults] = createSignal<SearchResult[]>([])
   const [loading, setLoading] = createSignal(false)
+  const [error, setError] = createSignal(false)
+  const [activeIndex, setActiveIndex] = createSignal(-1)
   let inputRef: HTMLInputElement | undefined
   let dialogRef: HTMLDialogElement | undefined
+  let listRef: HTMLUListElement | undefined
+  let ready = false
+  let requestSeq = 0
+  let debounceTimer: number | undefined
+
+  const prepare = () =>
+    loadIndex().then(index => {
+      ready = true
+      return index
+    })
+
+  const clearDebounce = () => {
+    if (debounceTimer !== undefined) {
+      clearTimeout(debounceTimer)
+      debounceTimer = undefined
+    }
+  }
 
   const reset = () => {
+    clearDebounce()
+    requestSeq++
     setQuery("")
     setResults([])
+    setActiveIndex(-1)
     setLoading(false)
+    setError(false)
   }
+
+  const runQuery = async (q: string) => {
+    setQuery(q)
+    setActiveIndex(-1)
+    if (q.trim() === "") {
+      requestSeq++
+      setResults([])
+      setError(false)
+      return
+    }
+    const seq = ++requestSeq
+    try {
+      const index = await loadIndex()
+      if (seq !== requestSeq) return
+      let hits = index.search(q)
+      const terms = q.trim().split(/\s+/)
+      if (hits.length === 0 && terms.every(term => term.length >= 3)) {
+        hits = index.search(q, {
+          combineWith: "AND",
+          prefix: true,
+          fuzzy: 0.2
+        })
+      }
+      hits = hits.slice(0, MAX_RESULTS)
+      setResults(
+        hits.map(hit => ({
+          title: String(hit.title ?? ""),
+          description: String(hit.description ?? ""),
+          route: String(hit.route ?? "")
+        }))
+      )
+      setError(false)
+    } catch {
+      if (seq !== requestSeq) return
+      setResults([])
+      setError(true)
+    }
+  }
+
   const open = () => {
     if (isOpen()) return
     setIsOpen(true)
-    setLoading(true)
-    loadIndex().then(() => setLoading(false))
+    setError(false)
     dialogRef?.showModal()
     queueMicrotask(() => inputRef?.focus())
+    if (ready) return
+    setLoading(true)
+    prepare()
+      .then(() => {
+        setLoading(false)
+        if (query().trim() !== "") void runQuery(query())
+      })
+      .catch(() => {
+        setLoading(false)
+        setError(true)
+      })
   }
+
   const close = () => {
     setIsOpen(false)
     reset()
     if (dialogRef?.open) dialogRef.close()
   }
-  const clear = () => {
-    setQuery("")
-    setResults([])
-    inputRef?.focus()
-  }
+
   const onDialogClose = () => {
     setIsOpen(false)
     reset()
   }
 
-  const runQuery = async (q: string) => {
-    setQuery(q)
-    if (q.trim() === "") {
-      setResults([])
+  const clear = () => {
+    clearDebounce()
+    requestSeq++
+    setQuery("")
+    setResults([])
+    setActiveIndex(-1)
+    setError(false)
+    inputRef?.focus()
+  }
+
+  const onInput = (value: string) => {
+    setQuery(value)
+    clearDebounce()
+    if (value.trim() === "") {
+      void runQuery("")
       return
     }
-    const index = await loadIndex()
-    const hits = index.search(q).slice(0, 20) as unknown as SearchResult[]
-    setResults(hits)
+    debounceTimer = window.setTimeout(() => {
+      debounceTimer = undefined
+      void runQuery(value)
+    }, DEBOUNCE_MS)
+  }
+
+  const moveActive = (delta: number) => {
+    const count = results().length
+    if (count === 0) return
+    const prev = activeIndex()
+    const next =
+      prev < 0 ? (delta > 0 ? 0 : count - 1) : (prev + delta + count) % count
+    setActiveIndex(next)
+    queueMicrotask(() => {
+      listRef
+        ?.querySelector<HTMLElement>(`[data-result-index="${next}"]`)
+        ?.scrollIntoView({ block: "nearest" })
+    })
+  }
+
+  const onInputKeydown = (e: KeyboardEvent) => {
+    if (e.key === "ArrowDown") {
+      e.preventDefault()
+      moveActive(1)
+      return
+    }
+    if (e.key === "ArrowUp") {
+      e.preventDefault()
+      moveActive(-1)
+      return
+    }
+    if (e.key === "Enter" && activeIndex() >= 0) {
+      e.preventDefault()
+      listRef
+        ?.querySelector<HTMLAnchorElement>(
+          `[data-result-index="${activeIndex()}"]`
+        )
+        ?.click()
+    }
   }
 
   onMount(() => {
     const trigger = document.getElementById(props.triggerId)
+    const warm = () => {
+      void prepare().catch(() => {})
+    }
     trigger?.addEventListener("click", open)
+    trigger?.addEventListener("pointerenter", warm)
+    trigger?.addEventListener("pointerdown", warm)
+    trigger?.addEventListener("focus", warm)
     dialogRef?.addEventListener("close", onDialogClose)
 
     const onKeydown = (e: KeyboardEvent) => {
@@ -101,7 +233,11 @@ export function SearchOverlay(props: { triggerId: string }) {
     }
     document.addEventListener("keydown", onKeydown)
     onCleanup(() => {
+      clearDebounce()
       trigger?.removeEventListener("click", open)
+      trigger?.removeEventListener("pointerenter", warm)
+      trigger?.removeEventListener("pointerdown", warm)
+      trigger?.removeEventListener("focus", warm)
       dialogRef?.removeEventListener("close", onDialogClose)
       document.removeEventListener("keydown", onKeydown)
     })
@@ -133,7 +269,8 @@ export function SearchOverlay(props: { triggerId: string }) {
               autocomplete="off"
               spellcheck={false}
               value={query()}
-              onInput={e => runQuery(e.currentTarget.value)}
+              onInput={e => onInput(e.currentTarget.value)}
+              onKeyDown={onInputKeydown}
             />
             <Show when={query().trim() !== ""}>
               <button
@@ -165,19 +302,38 @@ export function SearchOverlay(props: { triggerId: string }) {
           Loading index…
         </p>
       </Show>
-      <Show
-        when={!loading() && query().trim() !== "" && results().length === 0}
-      >
-        <p class="empty-state px-4 py-3">No results.</p>
+      <Show when={!loading() && error()}>
+        <p class="empty-state px-4 py-3" role="alert">
+          Search is unavailable.
+        </p>
       </Show>
-      <ul class="search-results m-0 min-h-0 flex-1 list-none overflow-y-auto p-2">
+      <Show
+        when={
+          !loading() &&
+          !error() &&
+          query().trim() !== "" &&
+          results().length === 0
+        }
+      >
+        <p class="empty-state px-4 py-3" role="status">
+          No results.
+        </p>
+      </Show>
+      <ul
+        ref={listRef}
+        class="search-results m-0 min-h-0 flex-1 list-none overflow-y-auto p-2"
+      >
         <For each={results()}>
-          {result => (
+          {(result, i) => (
             <li>
               <a
-                class="list-box-item flex-col items-start gap-0.5 px-3 py-2 text-foreground"
+                class={`list-box-item search-result flex-col items-start gap-0.5 px-3 py-2 text-foreground${
+                  activeIndex() === i() ? " search-result--active" : ""
+                }`}
+                data-result-index={i()}
                 href={result.route}
                 onClick={close}
+                onPointerMove={() => setActiveIndex(i())}
               >
                 <span data-slot="label" class="font-medium">
                   {result.title}

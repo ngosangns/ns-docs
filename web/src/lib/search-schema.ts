@@ -33,7 +33,8 @@ export const SEARCH_INDEX_OPTIONS: ConstructorParameters<
   },
   searchOptions: {
     boost: { title: 4, description: 2, tags: 2, body: 1 },
-    prefix: true,
-    fuzzy: 0.2
+    combineWith: "AND",
+    prefix: false,
+    fuzzy: false
   }
 }
