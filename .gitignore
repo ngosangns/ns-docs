@@ -22,3 +22,8 @@ web/*.tsbuildinfo
 # Publication projections (generated)
 .publication/
 .reports/
+
+# DeepTutor workspace artifacts (ns-docs is registered as a DeepTutor content workspace)
+outputs/
+.deeptutor/
+chat/attachments/
