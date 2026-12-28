@@ -1,3 +1,8 @@
 # Concepts
 
+- [AI Frontend Testing Research](inbox/AI%20Frontend%20Testing%20Research.md) - Khảo sát ngày 26/12/2026 về cách người làm thật đang dùng AI để test và đánh giá frontend React/Next.js: browser agent, Playwright test, visual regression, vision critique, Figma, accessibility, review code, rubric và quy trình gọn.
+- [Explaining Laravel Octane 10k RPS](inbox/Explaining%20Laravel%20Octane%2010k%20RPS.md) - Giải thích bài toán 10k req/s với Laravel Octane trên 8 máy 4 core: ngân sách CPU, giới hạn worker đồng bộ, kết nối và query DB, NDB, Redis, cache URL, đăng nhập bcrypt, đo lường và cách trả lời khách hàng.
 - [Inbox Links](inbox/Inbox%20Links.md) - Captured resource links waiting to be triaged
+- [Viclass Worker Wait Time Review](inbox/Viclass%20Worker%20Wait%20Time%20Review.md) - Tổng hợp vì sao worker chờ lâu (23–28/12/2026): thời gian chờ chủ, đĩa đầy, hàng chờ khoá build, cache Nx, thời gian build/test thật, kiến trúc điều phối job đề xuất, chi phí đổi máy và các thay đổi công cụ build.
+- [Vietnam Fashion Brand Research](inbox/Vietnam%20Fashion%20Brand%20Research.md) - Khảo sát 9 thương hiệu thời trang và in ấn Việt Nam (5S, Badass, DirtyCoins, Paradox, Luôn Vui Tươi, Áo Vớ Vẩn, Goldbroo, In Vải 3D T&T, YODY): mô hình, kênh bán, AI, số liệu Shopee, thuế hộ kinh doanh 2026 và lộ trình 90 ngày.
+- [VNPAY Cloud Backend Golang Interview](inbox/VNPAY%20Cloud%20Backend%20Golang%20Interview.md) - Bộ câu hỏi và câu trả lời dự đoán cho vị trí Backend Golang tại VNPAY Cloud: kinh nghiệm Viclass/Troodonlabs, dự án Go cá nhân, Go concurrency, API dữ liệu, broker, Linux/Docker, CDN/WAF, bốn bài system design và câu hỏi cho team.
