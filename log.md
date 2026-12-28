@@ -1,4 +1,6 @@
 ## 2026-12-28
+**Creation** Technology/Backend And Database/Tools/Valkey + Technology/Frontend/Tools/PixiJS, OpenDesign + hai index: note valkey-io/valkey (BSD-3-Clause, 9.2.2), pixijs/pixijs (MIT, v8.24.0) và nexu-io/open-design (Apache-2.0, 0.27.4). Đọc README, giấy phép Valkey và GitHub API ngày 28/12/2026, không chạy.
+**Update** Technology/AI/Tools/Agents/Zeron: lên v0.3.39, giao diện desktop chuyển từ gpui sang zgx. Đọc README, ARCHITECTURE.md và GitHub API ngày 28/12/2026, không cài.
 **Creation** Technology/IoT/Tools/Loa Ting + Tools/index: note tinggg.app, loa thông minh ESP32-S3 đọc tiền chuyển khoản. Đọc trang chủ, tài liệu, đặt hàng, quyền riêng tư và repo phát hành ngày 28/12/2026, không mua, không nạp firmware. Mã nguồn đóng; máy chủ nhận nội dung thông báo ngân hàng.
 **Creation** Technology/Frontend/Tools/Motion UI 200Lab + Tools/index: note motion-ui.200lab.io, thư viện thông số chuyển động giao diện của 200Lab. Đọc trang chủ, một trang pattern, sitemap ngày 28/12/2026, không đăng nhập, không dùng MCP. Số bản ghi là của trang.
 **Creation** Technology/AI/Tools/Agents/Shorts Kit + Agents/index: note howznguyen/shorts-kit (MIT, v2.2.0), bộ skill và thư viện Remotion làm video ngắn. Đọc README, giấy phép Remotion và GitHub API ngày 28/12/2026, không cài, không chạy. Số lượt xem là của tác giả.
