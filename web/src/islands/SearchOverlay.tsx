@@ -111,7 +111,7 @@ export function SearchOverlay(props: { triggerId: string }) {
     <dialog
       ref={dialogRef}
       class="search-dialog"
-      aria-label="Search the knowledge base"
+      aria-label="Search ns-docs"
       onClick={e => {
         if (e.target === dialogRef) close()
       }}
@@ -128,8 +128,8 @@ export function SearchOverlay(props: { triggerId: string }) {
               ref={inputRef}
               class="search-field__input"
               type="search"
-              placeholder="Search the knowledge base…"
-              aria-label="Search the knowledge base"
+              placeholder="Search ns-docs…"
+              aria-label="Search ns-docs"
               autocomplete="off"
               spellcheck={false}
               value={query()}

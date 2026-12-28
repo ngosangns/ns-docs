@@ -109,7 +109,7 @@ export function Layout(props: LayoutProps) {
             class="site-header__title min-w-0 font-semibold leading-tight text-foreground no-underline hover:text-foreground"
             href="/"
           >
-            ngosangns Knowledge Base
+            ns-docs
           </a>
           <div class="flex-1" />
           <button

@@ -15,7 +15,7 @@ export function FolderPage(props: FolderPageProps) {
   const { node } = props
   const folders = node.children.filter(c => !c.page)
   const pages = node.children.filter(c => c.page)
-  const title = node.name || "ngosangns Knowledge Base"
+  const title = node.name || "ns-docs"
 
   return (
     <Layout

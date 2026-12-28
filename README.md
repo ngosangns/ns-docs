@@ -1,4 +1,4 @@
-# ngosangns Knowledge Base
+# ns-docs
 
 A personal knowledge base organized as an **Open Knowledge Format (OKF) v0.1 Knowledge Bundle**. Each non-reserved markdown file is a **Concept** (YAML frontmatter + body, with a required `type`); every directory has an `index.md` for navigation; the bundle root keeps a `log.md` change history; and internal cross-links use bundle-relative form (`/Concept_Id`).
 
