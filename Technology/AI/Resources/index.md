@@ -10,4 +10,5 @@
 - [Learning Resources](Technology/AI/Resources/Learning%20Resources.md) - Curated courses, tutorials, and articles for learning AI, machine learning, MLOps, and LLMs.
 - [Khoá học và cookbook AI trên GitHub](Technology/AI/Resources/AI%20Courses%20And%20Cookbooks.md) - Tám repo GitHub để học và tra cứu khi làm ứng dụng AI, từ mạng nơ-ron viết tay đến agent, kèm giấy phép, tình trạng cập nhật và thứ tự học gợi ý.
 - [LLM Learning Resources](Technology/AI/Resources/LLM%20Learning%20Resources.md) - Curated links for learning LLMs, covering prompt engineering, RAG, fine-tuning, LangChain, and model internals.
+- [Mười sáu repo agent AI trên GitHub](Technology/AI/Resources/AI%20Agent%20Repos%202026.md) - Mười sáu repo agent AI chia bốn nhóm (điều phối đa agent, coding agent, trí nhớ và suy luận, công cụ và quan sát): việc chính, giấy phép, ngôn ngữ, tình trạng bảo trì và các repo đã đổi tên hoặc chuyển nhà, kiểm tra ngày 29/12/2026.
 - [Resources Notes](Technology/AI/Resources/Resources%20Notes.md) - Pointers to Vast.ai GPU rental and the Awesome Vietnamese NLP resource list.
