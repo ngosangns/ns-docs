@@ -1,5 +1,6 @@
 import type { Page, NavNode } from "../content/types"
 import { Layout } from "../components/Layout"
+import { MobileToc } from "../components/Toc"
 import type { BacklinkEntry } from "../components/Backlinks"
 import { breadcrumbSegments } from "../lib/routes"
 import { ancestorPaths } from "../content/nav"
@@ -28,6 +29,7 @@ export function ConceptPage(props: ConceptPageProps) {
       backlinks={props.backlinks}
       frontmatter={page.frontmatter}
     >
+      <MobileToc entries={page.toc} />
       <article class="prose typography-prose" innerHTML={page.contentHtml} />
     </Layout>
   )

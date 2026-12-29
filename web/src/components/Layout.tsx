@@ -10,6 +10,7 @@ import { Toc } from "./Toc"
 import { Backlinks, type BacklinkEntry } from "./Backlinks"
 import { Breadcrumbs, type Crumb } from "./Breadcrumbs"
 import { TagList } from "./TagChip"
+import { contentsHref } from "../lib/routes"
 
 export interface LayoutProps {
   title: string
@@ -19,6 +20,7 @@ export interface LayoutProps {
   navTree: NavNode
   activeAncestors: ReadonlySet<string>
   activeId?: string
+  currentPage?: "contents"
   crumbs?: Crumb[]
   toc?: TocEntry[]
   backlinks?: BacklinkEntry[]
@@ -112,6 +114,13 @@ export function Layout(props: LayoutProps) {
             ns-docs
           </a>
           <div class="flex-1" />
+          <a
+            class="site-header__link button button--ghost button--sm"
+            href={contentsHref()}
+            aria-current={props.currentPage === "contents" ? "page" : undefined}
+          >
+            Contents
+          </a>
           <button
             id="search-trigger"
             type="button"

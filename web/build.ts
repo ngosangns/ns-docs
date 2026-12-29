@@ -17,6 +17,7 @@ import type { ConceptPageProps } from "./src/pages/ConceptPage"
 import type { FolderPageProps } from "./src/pages/FolderPage"
 import type { TagIndexPageProps } from "./src/pages/TagIndexPage"
 import type { TagPageProps } from "./src/pages/TagPage"
+import type { ContentsPageProps } from "./src/pages/ContentsPage"
 
 const webRoot = path.dirname(fileURLToPath(import.meta.url))
 const repoRoot = path.resolve(webRoot, "..")
@@ -28,6 +29,7 @@ interface SsrBundle {
   renderFolderPage: (props: FolderPageProps) => string
   renderTagIndexPage: (props: TagIndexPageProps) => string
   renderTagPage: (props: TagPageProps) => string
+  renderContentsPage: (props: ContentsPageProps) => string
   renderNotFoundPage: (props: {
     navTree: NavNode
     cssHref: string
@@ -208,6 +210,18 @@ async function main() {
     } catch (err) {
       fail(`tags/${tag}`, err)
     }
+  }
+
+  // Site-wide contents page
+  try {
+    const html = ssrBundle.renderContentsPage({
+      navTree: graph.navTree,
+      cssHref,
+      jsHref
+    })
+    await writeHtml(path.join(distDir, "contents", "index.html"), html)
+  } catch (err) {
+    fail("contents", err)
   }
 
   // 404

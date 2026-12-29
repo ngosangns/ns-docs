@@ -17,6 +17,7 @@
 .prose h6 {
   margin: 2rem 0 0.75rem;
   line-height: 1.3;
+  scroll-margin-top: calc(var(--header-height) + 1rem);
 }
 .prose h2 {
   font-size: 1.5rem;

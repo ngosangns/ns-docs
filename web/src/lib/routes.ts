@@ -12,6 +12,10 @@ export function tagIndexHref(): string {
   return "/tags"
 }
 
+export function contentsHref(): string {
+  return "/contents"
+}
+
 export function tagHref(tag: string): string {
   return "/tags/" + encodeURIComponent(tag)
 }

@@ -1,7 +1,4 @@
-import {
-  initSidebarPersistence,
-  syncFolderTree
-} from "./sidebar-persistence"
+import { initSidebarPersistence, syncFolderTree } from "./sidebar-persistence"
 import { initSidebarResizer } from "./sidebar-resizer"
 import { refreshTocScrollspy } from "./toc-scrollspy"
 import { closeMobileNavIfOpen } from "./mobile-nav-drawer"
@@ -101,8 +98,17 @@ function finishProgress() {
   )
 }
 
-function applyPage(entry: PageEntry) {
+function updateHeaderCurrent(url: string) {
+  const link = document.querySelector<HTMLAnchorElement>(".site-header__link")
+  if (!link) return
+  const pathname = new URL(url, location.href).pathname.replace(/\/+$/, "")
+  if (pathname === "/contents") link.setAttribute("aria-current", "page")
+  else link.removeAttribute("aria-current")
+}
+
+function applyPage(entry: PageEntry, url: string) {
   document.title = entry.title
+  updateHeaderCurrent(url)
 
   let descTag = document.querySelector('meta[name="description"]')
   if (entry.description) {
@@ -187,7 +193,7 @@ async function swapTo(
   if (token !== activeNavToken) return
 
   closeMobileNavIfOpen()
-  applyPage(entry)
+  applyPage(entry, url)
   // Link clicks never re-centre the sidebar: the clicked item is already
   // where the user left it. History navigation gets the reveal because
   // nothing else shows where the restored page lives in the tree.
@@ -257,6 +263,10 @@ export function initSoftRouter() {
 
   window.addEventListener("popstate", e => {
     const state = e.state as HistoryState | null
-    swapTo(location.href, state?.scrollY ?? 0, true)
+    // Clicking an in-page outline link pushes a history entry with a null
+    // state and fires popstate; the browser scrolls the fragment itself, so
+    // swapping the page here would reset the scroll to the top.
+    if (state == null) return
+    swapTo(location.href, state.scrollY, true)
   })
 }

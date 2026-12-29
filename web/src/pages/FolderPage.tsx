@@ -1,7 +1,12 @@
 import { For, Show } from "solid-js"
 import type { NavNode } from "../content/types"
 import { Layout } from "../components/Layout"
-import { breadcrumbSegments, folderHref, pageHref } from "../lib/routes"
+import {
+  breadcrumbSegments,
+  contentsHref,
+  folderHref,
+  pageHref
+} from "../lib/routes"
 import { ancestorPathsInclusive, countPages } from "../content/nav"
 
 export interface FolderPageProps {
@@ -27,6 +32,15 @@ export function FolderPage(props: FolderPageProps) {
       activeAncestors={new Set(ancestorPathsInclusive(node.path))}
       crumbs={node.path ? breadcrumbSegments(node.path) : []}
     >
+      <Show when={node.path === ""}>
+        <p class="mt-3 text-sm text-muted">
+          Browse all {countPages(props.navTree)} notes by folder on the{" "}
+          <a class="text-accent hover:underline" href={contentsHref()}>
+            Contents
+          </a>{" "}
+          page.
+        </p>
+      </Show>
       <Show when={folders.length > 0}>
         <h2 class="mt-6 mb-2 text-xl font-semibold tracking-tight">Sections</h2>
         <ul class="listing my-3 flex list-none flex-col gap-0.5 p-0">

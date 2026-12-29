@@ -12,6 +12,7 @@ import {
   renderFolderPage,
   renderTagIndexPage,
   renderTagPage,
+  renderContentsPage,
   renderNotFoundPage
 } from "../entry-server"
 import type { Page, SiteGraph } from "../content/types"
@@ -54,6 +55,10 @@ export async function handleRequest(
   }
 
   const trimmed = pathname.replace(/^\/+|\/+$/g, "")
+
+  if (trimmed === "contents") {
+    return html(renderContentsPage({ navTree: graph.navTree, ...DEV_ASSETS }))
+  }
 
   if (trimmed === "tags") {
     const tags = [...graph.tagIndex.entries()]
