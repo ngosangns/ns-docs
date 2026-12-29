@@ -3,7 +3,7 @@ area: life
 domain: garment-industry
 type: resource
 title: Hưng Cận viết về nghề may
-description: "Tổng hợp 551 bài đáng đọc của Hưng Cận, kỹ sư IE gần 20 năm trong ngành may, chia theo chủ đề."
+description: "Tổng hợp 560 bài đáng đọc của Hưng Cận, kỹ sư IE gần 20 năm trong ngành may, chia theo chủ đề."
 timestamp: "2026-12-27T00:00:00.000Z"
 tags:
   - life
@@ -16,7 +16,7 @@ resource: https://www.facebook.com/HungndLean
 
 [Hưng Cận](https://www.facebook.com/HungndLean) làm IE, sản xuất và có lúc tuyển dụng trong các nhà máy may, gần 20 năm trong nghề. Trang của tác giả giải thích công việc trong xưởng cho người mới: đo thời gian, chia chuyền, kiểm hàng, đi đơn với buyer, xin việc.
 
-Note này giữ nguyên văn và hình của 551 bài về ngành may, công việc, tuyển dụng và suy ngẫm, chọn từ 1433 bài đọc được ngày 27/12/2026 (15/05/2015 đến 25/12/2026). Mỗi bài dài có một trang riêng; bài dưới 300 ký tự gom theo chủ đề. Không giữ bài bán khoá học, tin tuyển dụng đã hết hạn, chuyện riêng, tiếng Anh ngoài nghề và bài không có nội dung. Bài dạng video chỉ có lời và ảnh bìa. Chữ và hình thuộc về tác giả; cuối mỗi bài có đường dẫn bài gốc.
+Note này giữ nguyên văn và hình của 560 bài về ngành may, công việc, tuyển dụng và suy ngẫm, chọn từ 1433 bài đọc được ngày 27/12/2026 và 9 bài mới đọc ngày 30/12/2026 (15/05/2015 đến 29/12/2026). Mỗi bài dài có một trang riêng; bài dưới 300 ký tự gom theo chủ đề. Không giữ bài bán khoá học, tin tuyển dụng đã hết hạn, chuyện riêng, tiếng Anh ngoài nghề và bài không có nội dung. Bài dạng video chỉ có lời và ảnh bìa. Chữ và hình thuộc về tác giả; cuối mỗi bài có đường dẫn bài gốc.
 
 Đây là kinh nghiệm của một người, phần lớn ở nhà máy FDI làm hàng xuất khẩu. Nhiều con số là ví dụ. Trước khi dùng cho đơn hàng thật, đối chiếu với tiêu chuẩn của buyer.
 
@@ -25,14 +25,14 @@ Note này giữ nguyên văn và hình của 551 bài về ngành may, công vi�
 | Trang                                                                                   | Nội dung                                                            | Số bài |
 | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ------ |
 | [Năng suất và IE](/Life/Garment%20Industry/Industrial%20Engineering.md)                 | SAM, takt time, cân bằng chuyền, đo thời gian, hiệu suất            | 37     |
-| [Kiểm soát chất lượng](/Life/Garment%20Industry/Quality%20Control.md)                   | QC, QA, AQL, DHU, lỗi nghiêm trọng, hàng tái chế                    | 38     |
-| [Lean, kế hoạch và chi phí](/Life/Garment%20Industry/Lean%20And%20Planning.md)          | 5S, WIP, lead time, giao hàng đúng hạn, lãng phí, chi phí           | 35     |
-| [Đơn hàng, buyer và xuất hàng](/Life/Garment%20Industry/Merchandising.md)               | merchandiser, buyer, FOB, CMT, họp trước sản xuất, đóng gói         | 23     |
-| [Kỹ thuật may và cắt](/Life/Garment%20Industry/Sewing%20And%20Cutting.md)               | đường may, máy và đồ gá, rập, tech pack, nhà cắt                    | 38     |
-| [Vật liệu và lịch sử trang phục](/Life/Garment%20Industry/Materials%20And%20History.md) | sợi, vải, lông cừu, lông vũ, quần áo kỹ thuật, nguồn gốc trang phục | 24     |
-| [Nghề nghiệp và tuyển dụng](/Life/Garment%20Industry/Garment%20Careers.md)              | CV, phỏng vấn, chọn việc, thăng tiến trong nhà máy may              | 138    |
+| [Kiểm soát chất lượng](/Life/Garment%20Industry/Quality%20Control.md)                   | QC, QA, AQL, DHU, lỗi nghiêm trọng, hàng tái chế                    | 40     |
+| [Lean, kế hoạch và chi phí](/Life/Garment%20Industry/Lean%20And%20Planning.md)          | 5S, WIP, lead time, giao hàng đúng hạn, lãng phí, chi phí           | 36     |
+| [Đơn hàng, buyer và xuất hàng](/Life/Garment%20Industry/Merchandising.md)               | merchandiser, buyer, FOB, CMT, họp trước sản xuất, đóng gói         | 24     |
+| [Kỹ thuật may và cắt](/Life/Garment%20Industry/Sewing%20And%20Cutting.md)               | đường may, máy và đồ gá, rập, tech pack, nhà cắt                    | 40     |
+| [Vật liệu và lịch sử trang phục](/Life/Garment%20Industry/Materials%20And%20History.md) | sợi, vải, lông cừu, lông vũ, quần áo kỹ thuật, nguồn gốc trang phục | 25     |
+| [Nghề nghiệp và tuyển dụng](/Life/Garment%20Industry/Garment%20Careers.md)              | CV, phỏng vấn, chọn việc, thăng tiến trong nhà máy may              | 139    |
 | [Quản lý và đào tạo](/Life/Garment%20Industry/Factory%20Leadership.md)                  | tổ trưởng, quản đốc, đào tạo công nhân, giữ người                   | 29     |
-| [Tiếng Anh ngành may](/Life/Garment%20Industry/Garment%20English.md)                    | từ dễ nhầm, cách học và dùng tiếng Anh trong xưởng                  | 71     |
+| [Tiếng Anh ngành may](/Life/Garment%20Industry/Garment%20English.md)                    | từ dễ nhầm, cách học và dùng tiếng Anh trong xưởng                  | 72     |
 | [Suy ngẫm](/Life/Garment%20Industry/Reflections.md)                                     | chuyện đời và cách nghĩ                                             | 118    |
 | [Thuật ngữ ngành may](/Life/Garment%20Industry/Garment%20Glossary.md)                   | tiếng Anh trong xưởng, giải nghĩa ngắn                              |        |
 
@@ -40,6 +40,15 @@ Note này giữ nguyên văn và hình của 551 bài về ngành may, công vi�
 
 ### 2026
 
+- 29/12 [Truyện ngắn kinh dị số 4: gửi nhầm bảng giá thành nội bộ](https://www.facebook.com/HungndLean/posts/pfbid02jsQddhekCkLseryGPYc5KZ2cCFs777NNZEBWGtoSTo3Uo1rbS1KyxaxZf1epAP56l) · Nghề nghiệp và tuyển dụng
+- 29/12 [Chia vốn màu áo ngực theo ba nhóm và tính vòng quay tiền](https://www.facebook.com/HungndLean/posts/pfbid02TSfC3dLu7N3hxvjGoytdMNQZQcVGgW6bG6BPJwMWKQSPoWfMvvjSH3tQs53NJsUEl) · Đơn hàng, buyer và xuất hàng
+- 28/12 [Truyện ngắn kinh dị tập 3: bỏ xả vải 24 giờ, thân áo co ngắn 4 phân](https://www.facebook.com/HungndLean/posts/pfbid0wTpFbWpBmTZZUVv3APNB5vkgGBtQ4YRkcSfWnzmmWMAiP8EEaRDo2FwQ5pW6gSYHl) · Kỹ thuật may và cắt
+- 28/12 [Vì sao xưởng may lãi mỏng vẫn mở xưởng lớn](https://www.facebook.com/HungndLean/posts/pfbid0z6voitbKBX39c7Nyd4Y4BS3PwQkSFbj6hC8YtYfN5PJSb8vkJFjBrwjBYipmSpAel) · Lean, kế hoạch và chi phí
+- 28/12 [Vải chống thấm thoáng khí: màng ePTFE và giới hạn của lớp DWR](https://www.facebook.com/HungndLean/posts/pfbid037D5xxY4bRDveZfYdtG7M5ZdhrWiUhhv8hG1FiZNeYMgK7EbumRykSvfrexvdfoZZl) · Vật liệu và lịch sử trang phục
+- 28/12 [Truyện ngắn kinh dị lạnh sống lưng 3: quét mã UPC ra sai sản phẩm](https://www.facebook.com/HungndLean/posts/pfbid031ZEjn8MATE3vMAXgobkJMWsTfTzNCe9yr5GkKRCwA5kJScegwfCSEx8bwTugnGGnl) · Kiểm soát chất lượng
+- 27/12 [Tiếng Anh ngành may phần 2: cái cớ em bận lắm và thiên kiến hiện tại](https://www.facebook.com/HungndLean/posts/pfbid05ax1vHHC2Sw9UBeyVaZYoVgaMA2mrpCwccWeXrTBuKrPyF4Fao3k8bkpCfyJ6QFYl) · Tiếng Anh ngành may
+- 27/12 [Vì sao sơ mi cao cấp bỏ túi ngực](https://www.facebook.com/HungndLean/posts/pfbid0Z9MAeXadeNVRVztBq44qfhCk2uBqxtKyyMfH5dutrWZoUMjYXrWAUCFcK69RGuMGl) · Kỹ thuật may và cắt
+- 27/12 [Truyện ngắn kinh dị 2: in nhầm chữ Angel thành Angle](https://www.facebook.com/HungndLean/posts/pfbid0pFYNKmTZnxoW7RTDFn5eEwsRWEDTsBugR1BmGvMtBA9NxnAhLPNJEffNacjfGrrSl) · Kiểm soát chất lượng
 - 25/12 [Từ cà sa Cẩm Lan suy ngẫm về lòng tham trong nghề](/Life/Garment%20Industry/Hung%20Can%20Posts/Reflections/2026-12-25%20Tu%20Ca%20Sa%20Cam%20Lan%20Suy%20Ngam%20Ve%20Long%20Tham%20Trong%20Nghe.md) · Suy ngẫm
 - 24/12 [Vì sao bút mực nhiệt ủi mất mà lạnh lại hiện](/Life/Garment%20Industry/Hung%20Can%20Posts/Quality%20Control/2026-12-24%20Vi%20Sao%20But%20Muc%20Nhiet%20Ui%20Mat%20Ma%20Lanh%20Lai%20Hien.md) · Kiểm soát chất lượng
 - 23/12 [Câu hỏi điểm yếu trong phỏng vấn và cách hỏi thật hơn](/Life/Garment%20Industry/Hung%20Can%20Posts/Garment%20Careers/2026-12-23%20Cau%20Hoi%20Diem%20Yeu%20Trong%20Phong%20Van%20Va%20Cach%20Hoi%20That%20Hon.md) · Nghề nghiệp và tuyển dụng

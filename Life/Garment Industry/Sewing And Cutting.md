@@ -3,7 +3,7 @@ area: life
 domain: garment-industry
 type: resource
 title: Kỹ thuật may và cắt
-description: "Tóm tắt 34 bài của Hưng Cận về đường may, máy và đồ gá, rập, tech pack, nhà cắt."
+description: "Tóm tắt 36 bài của Hưng Cận về đường may, máy và đồ gá, rập, tech pack, nhà cắt."
 timestamp: "2026-12-27T00:00:00.000Z"
 tags:
   - life
@@ -14,7 +14,7 @@ resource: https://www.facebook.com/HungndLean
 
 # Kỹ thuật may và cắt
 
-Tóm tắt 34 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [3 bài ngắn](/Life/Garment%20Industry/Hung%20Can%20Posts/Sewing%20And%20Cutting/Short%20Posts.md) ở trang riêng. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
+Tóm tắt 36 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [3 bài ngắn](/Life/Garment%20Industry/Hung%20Can%20Posts/Sewing%20And%20Cutting/Short%20Posts.md) ở trang riêng. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
 
 Nhóm bài kỹ thuật của tác giả xoay quanh việc hiểu đúng công cụ, hồ sơ và thông số trước khi may: gọi đúng tên cữ gá và đường may, đọc đủ techpack cùng đơn vị đo, giữ an toàn và kiểm soát sai số ngay từ bàn cắt. Nhiều tham số chỉ có ý nghĩa khi gắn với loại máy, loại vải và điều kiện vận hành thật.
 
@@ -51,6 +51,25 @@ Nhóm bài kỹ thuật của tác giả xoay quanh việc hiểu đúng công c
 - Robot 1.2 giây so với gần 4 giây, chi phí gấp 5 lần lương thợ và công thức lỗ khuyết cộng 2 mm là ví dụ kinh nghiệm ([18/11](/Life/Garment%20Industry/Hung%20Can%20Posts/Sewing%20And%20Cutting/2026-11-18%20Vi%20Sao%20Robot%20Hinh%20Nguoi%20Chua%20Thay%20Duoc%20Tho%20May.md), [05/11](/Life/Garment%20Industry/Hung%20Can%20Posts/Sewing%20And%20Cutting/2026-11-05%20Don%20Vi%20Ligne%20Va%20Cach%20Tinh%20Kich%20Co%20Cuc%20Lo%20Khuyet.md)).
 
 ## Bài năm 2026
+
+### Truyện ngắn kinh dị tập 3: bỏ xả vải 24 giờ, thân áo co ngắn 4 phân
+
+[28/12/2026](https://www.facebook.com/HungndLean/posts/pfbid0wTpFbWpBmTZZUVv3APNB5vkgGBtQ4YRkcSfWnzmmWMAiP8EEaRDo2FwQ5pW6gSYHl). Đơn hàng áo tập gym gấp đến mức sếp bảo bỏ bước xả vải nghỉ hai mươi bốn tiếng, bung cuộn ra là cắt ngay cho kịp tiến độ. Cả xưởng mừng vì chạy trước kế hoạch một ngày, nhưng sáng hôm sau gỡ bó bán thành phẩm ra thì từng miếng thân áo đều co ngắn hơn rập giấy đúng bốn phân. Câu chuyện nhắc rằng bỏ thời gian thư giãn vải để chạy nhanh có thể trả giá bằng cả lô hàng.
+
+- Bỏ bước xả vải 24 giờ trước khi cắt có thể làm thân áo co ngắn hơn rập 4 phân.
+
+### Vì sao sơ mi cao cấp bỏ túi ngực
+
+[27/12/2026](https://www.facebook.com/HungndLean/posts/pfbid0Z9MAeXadeNVRVztBq44qfhCk2uBqxtKyyMfH5dutrWZoUMjYXrWAUCFcK69RGuMGl). Bài viết giải thích vì sao nhiều chiếc sơ mi cao cấp không có túi ngực, và đó không phải do hãng ăn bớt vải. Sơ mi vốn là đồ mặc lót bên trong áo ghi-lê và áo khoác, túi ngực chỉ được đắp thêm từ thập niên 1960 cho tiện dắt bút hay bao thuốc. Với thợ may đo cổ điển, thân trước là mặt tiền nên để túi lên dễ kéo xệ vải và hỏng phom. Từ góc độ xưởng, may túi trên vải hai sợi mảnh rất dễ nhăn đường may, hằn bóng chân vịt, lệch canh sợi hoặc lệch kẻ caro, nên bỏ chi tiết thừa là cách giữ chất lượng.
+
+- Sơ mi xưa mặc lót trong waistcoat và áo khoác; hàng cúc dọc thân phổ biến sau bằng sáng chế năm 1871 của Brown, Davies & Co và sau Thế chiến I.
+- Túi ngực chỉ thêm vào thập niên 1960 khi hệ thống sưởi phát triển và đàn ông bỏ bớt áo khoác.
+- Vải Two-ply (Doppio Ritorto) mảnh và đanh: lực kéo răng cưa lệch nửa nhịp là miệng túi nhăn tít, ủi hơi dễ hằn vệt bóng chân vịt.
+- Túi cắt lệch canh sợi (Off-grain) sẽ bị trọng lực kéo vặn xéo mảng ngực khi mặc.
+- Hàng sọc hoặc caro phải khớp bước kẻ (Pattern Matching) tuyệt đối; tháo chỉ trên vải chi số cao dễ toác lỗ kim và bỏ cả thân trước.
+- Quan điểm của tác giả: hàng phổ thông nhồi thêm chi tiết để khách thấy lời, còn hàng cao cấp dám bỏ thứ thừa để giữ thứ cốt lõi.
+
+**Lưu ý:** Mốc lịch sử túi ngực thập niên 1960 và bằng sáng chế hàng cúc năm 1871 là phần tóm tắt của tác giả, nên kiểm chứng thêm khi dùng cho nội dung thương hiệu.
 
 ### Vì sao máy cắt tự động phải phủ lớp nilon lên bàn vải
 

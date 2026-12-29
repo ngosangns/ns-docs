@@ -3,7 +3,7 @@ area: life
 domain: garment-industry
 type: resource
 title: Vật liệu và lịch sử trang phục
-description: "Tóm tắt 23 bài của Hưng Cận về sợi, vải, lông cừu, lông vũ, quần áo kỹ thuật, nguồn gốc trang phục."
+description: "Tóm tắt 24 bài của Hưng Cận về sợi, vải, lông cừu, lông vũ, quần áo kỹ thuật, nguồn gốc trang phục."
 timestamp: "2026-12-27T00:00:00.000Z"
 tags:
   - life
@@ -14,7 +14,7 @@ resource: https://www.facebook.com/HungndLean
 
 # Vật liệu và lịch sử trang phục
 
-Tóm tắt 23 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [1 bài ngắn](/Life/Garment%20Industry/Hung%20Can%20Posts/Materials%20And%20History/Short%20Posts.md) ở trang riêng. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
+Tóm tắt 24 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [1 bài ngắn](/Life/Garment%20Industry/Hung%20Can%20Posts/Materials%20And%20History/Short%20Posts.md) ở trang riêng. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
 
 Tác giả tin rằng hiểu sợi, độ co, cấu trúc dệt và nguồn gốc tên gọi giúp người làm xưởng chọn đúng vải; nhóm bài này xen kẽ giải mã kỹ thuật với lịch sử trang phục.
 
@@ -49,6 +49,19 @@ Tác giả tin rằng hiểu sợi, độ co, cấu trúc dệt và nguồn gố
 - Số 800 FP nhẹ hơn 30% và mác 90/10 hay 80/20 chỉ là mức tham khảo ([02/11](/Life/Garment%20Industry/Hung%20Can%20Posts/Materials%20And%20History/2026-11-02%20Phan%20Biet%20Down%20Va%20Feather%20Hieu%20Dung%20Fill%20Power.md)); quy ước cup khác nhau giữa các hãng ([21/11](/Life/Garment%20Industry/Hung%20Can%20Posts/Materials%20And%20History/2026-11-21%20Cach%20Quy%20Doi%20Cup%20Ao%20Nguc%20Va%20Nguyen%20Ly%20Nang%20Do.md)).
 
 ## Bài năm 2026
+
+### Vải chống thấm thoáng khí: màng ePTFE và giới hạn của lớp DWR
+
+[28/12/2026](https://www.facebook.com/HungndLean/posts/pfbid037D5xxY4bRDveZfYdtG7M5ZdhrWiUhhv8hG1FiZNeYMgK7EbumRykSvfrexvdfoZZl). Bài viết kể cách vật liệu chống thấm thoáng khí ra đời từ năm 1969 khi Bob Gore kéo giãn thanh PTFE và tạo ra màng ePTFE có hàng tỷ lỗ siêu nhỏ trên mỗi cm². Nhờ sức căng bề mặt, hạt mưa bị chặn còn hơi mồ hôi lọt qua nếu có chênh lệch áp suất hơi, nhưng màng mỏng dễ rách và tắc nên phải bọc trong kết cấu cán ghép ba lớp. Tác giả cũng chỉ ra điểm yếu của lớp DWR ngoài cùng: khi bị bẩn hoặc mòn, vải bị wetting out làm mất chênh áp suất và áo lại bí như nồi hấp. Cách giữ là vệ sinh đúng, sấy nhẹ làm DWR hồi lại, tái phủ khi cần và mở khóa thoát khí dưới nách khi trời quá ẩm.
+
+- Nước mưa bị chặn bởi sức căng bề mặt, còn hơi mồ hôi lọt qua màng ePTFE vì phân tử nhỏ hơn lỗ màng nhiều.
+- Màng ePTFE chỉ thoát ẩm khi có chênh lệch áp suất hơi giữa trong và ngoài áo; mất chênh lệch là áo ngừng thở.
+- Cấu trúc 3-Layer Laminate gồm màng ePTFE phủ PU kỵ dầu ở giữa, lớp vải lưới hoặc tricot lót trong và Nylon Ripstop phủ DWR ở ngoài.
+- Các đường may phải ép Seam Taping chống thấm; lệch nhiệt hoặc bong keo sau vài mùa giặt có thể làm hỏng áo.
+- Khi DWR mòn hoặc dính bùn đất, hiện tượng Wetting Out khiến nước loang phẳng và ngăn hơi thoát, dù màng bên trong vẫn nguyên.
+- Nên giặt bằng dung dịch chuyên dụng, sấy nhiệt nhẹ để DWR hồi phục, xịt tái phủ khi nước hết lăn và mở Pit Zips khi độ ẩm 95–100%.
+
+**Lưu ý:** Con số khoảng 1,4 tỷ lỗ rỗng mỗi cm² là ví dụ minh họa của tác giả, nên đối chiếu thông số nhà sản xuất.
 
 ### Vải áo giữ nhiệt hoạt động như thế nào
 

@@ -3,7 +3,7 @@ area: life
 domain: garment-industry
 type: resource
 title: Tiếng Anh ngành may
-description: "Tóm tắt 58 bài của Hưng Cận về từ dễ nhầm, cách học và dùng tiếng Anh trong xưởng."
+description: "Tóm tắt 59 bài của Hưng Cận về từ dễ nhầm, cách học và dùng tiếng Anh trong xưởng."
 timestamp: "2026-12-27T00:00:00.000Z"
 tags:
   - life
@@ -14,7 +14,7 @@ resource: https://www.facebook.com/HungndLean
 
 # Tiếng Anh ngành may
 
-Tóm tắt 58 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [13 bài ngắn](/Life/Garment%20Industry/Hung%20Can%20Posts/Garment%20English/Short%20Posts.md) ở trang riêng. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
+Tóm tắt 59 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [13 bài ngắn](/Life/Garment%20Industry/Hung%20Can%20Posts/Garment%20English/Short%20Posts.md) ở trang riêng. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
 
 Tác giả cho rằng tiếng Anh ngành may trước hết là công cụ xử lý sự vụ và gọi đúng thuật ngữ, không phải bộ sưu tập từ vựng. Người học nên đi từ tình huống thật trên chuyền, rồi tập diễn đạt nguyên nhân gốc và phương án xử lý thay vì học thuộc lòng.
 
@@ -47,6 +47,19 @@ Tác giả cho rằng tiếng Anh ngành may trước hết là công cụ xử 
 - Mức lương gấp 2–3 lần khi biết tiếng Anh ở FDI là quan sát của tác giả ([12/11](/Life/Garment%20Industry/Hung%20Can%20Posts/Garment%20English/2026-11-12%20Vi%20Sao%20QC%20Leader%20Van%20Can%20Hoc%20Tieng%20Anh.md)). Cách gọi thùa khuy và đính bọ bị xem là sai nhưng đã quen dùng, còn chuyện ghép tên máy là suy đoán ([31/10](/Life/Garment%20Industry/Hung%20Can%20Posts/Garment%20English/2026-10-31%20Phan%20Biet%20Thua%20Khuyet%20Va%20Dinh%20Cuc.md), [31/10](/Life/Garment%20Industry/Hung%20Can%20Posts/Garment%20English/2026-10-31%20Di%20Bo%20Hay%20Dinh%20Bo%20Hieu%20Dung%20Ve%20Bar%20Tack.md)).
 
 ## Bài năm 2026
+
+### Tiếng Anh ngành may phần 2: cái cớ em bận lắm và thiên kiến hiện tại
+
+[27/12/2026](https://www.facebook.com/HungndLean/posts/pfbid05ax1vHHC2Sw9UBeyVaZYoVgaMA2mrpCwccWeXrTBuKrPyF4Fao3k8bkpCfyJ6QFYl). Phần hai của loạt bài học tiếng Anh ngành may nói về cái cớ quen thuộc sau vài ngày mới quyết tâm: bận quá nên để tuần sau học. Tác giả gọi đó là sự hợp lý hóa kết hợp thiên kiến hiện tại: não ưu tiên phần thưởng ngay trước mắt như lướt video, xem drama, chơi game và tránh cảm giác khó chịu khi phải nói tiếng Anh. So sánh với việc khách gửi email báo lỗi hàng loạt, không ai dám nói bận mà sẽ thức đêm xử lý, cho thấy lý do thật là việc học chưa bị xem là sống còn. Tác giả gợi ý một khung 20 phút gắn với công việc hằng ngày để biến việc học thành phản xạ và hẹn sang phần sau.
+
+- Sau khi xóa 50GB tài liệu, chỉ 3 ngày sau là cái cớ bận quá để tuần sau học quay lại.
+- Ví dụ thời gian trên điện thoại: 2 tiếng lướt video ngắn, 1 tiếng xem drama, nửa tiếng chơi game hoặc tám chuyện vẫn có dù nói bận.
+- Não coi việc rặn tiếng Anh là mối đe dọa và phản ứng chạy trốn; nó ngụy trang bằng lý do cao cả là bận việc công ty.
+- Thiên kiến hiện tại thắng vì phần thưởng trốn học đến ngay, còn cái giá như mất cơ hội lương gấp đôi nằm tận 2 năm sau.
+- Nếu khách báo lô 10.000 cái lỗi đường may, đòi CAPA và dọa chargeback, không ai nói bận để sang tuần; việc học tiếng Anh chưa được xếp vào mức sống còn.
+- Gợi ý trong bài: không cần bỏ việc để có 8 tiếng học mỗi ngày, chỉ cần thiết kế khung 20 phút gắn với công việc hằng ngày.
+
+**Lưu ý:** Các con số 50GB, 20 phút và mốc 2 năm là ví dụ minh họa của tác giả, không kèm nguồn nghiên cứu.
 
 ### Vì sao lưu nhiều từ vựng tiếng Anh ngành may vẫn không nói được
 

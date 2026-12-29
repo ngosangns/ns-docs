@@ -3,7 +3,7 @@ area: life
 domain: garment-industry
 type: resource
 title: Lean, kế hoạch và chi phí
-description: "Tóm tắt 35 bài của Hưng Cận về 5S, WIP, lead time, giao hàng đúng hạn, lãng phí, chi phí."
+description: "Tóm tắt 36 bài của Hưng Cận về 5S, WIP, lead time, giao hàng đúng hạn, lãng phí, chi phí."
 timestamp: "2026-12-27T00:00:00.000Z"
 tags:
   - life
@@ -14,7 +14,7 @@ resource: https://www.facebook.com/HungndLean
 
 # Lean, kế hoạch và chi phí
 
-Tóm tắt 35 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
+Tóm tắt 36 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
 
 Tác giả cho rằng năng suất xưởng may nằm ở dòng chảy và kỷ luật: lead time bị kéo bởi nguyên phụ liệu, WIP cao che điểm nghẽn, còn tăng ca thường xuyên chỉ là lấp lỗi hệ thống.
 
@@ -51,6 +51,18 @@ Tác giả cho rằng năng suất xưởng may nằm ở dòng chảy và kỷ 
 - Hoàn vốn 5,7 năm chưa tính năng suất tăng hay giảm hàng lỗi ([04/11](/Life/Garment%20Industry/Hung%20Can%20Posts/Lean%20And%20Planning/2026-11-04%20Bai%20Toan%20ROI%20Khi%20Dau%20Tu%20May%20Tu%20Dong%20Hoa.md)); khoảng đệm 3–5 ngày và ngưỡng 35cm chỉ là ví dụ ([08/11](/Life/Garment%20Industry/Hung%20Can%20Posts/Lean%20And%20Planning/2026-11-08%20Buffer%20Ba%20Lop%20Dem%20Can%20Co%20Trong%20San%20Xuat%20May.md), [08/10](/Life/Garment%20Industry/Hung%20Can%20Posts/Lean%20And%20Planning/2026-10-08%20Nam%20Chu%20S%20Cua%205S%20Va%20Y%20Nghia%20Ky%20Thuat%20That%20Su.md)).
 
 ## Bài năm 2026
+
+### Vì sao xưởng may lãi mỏng vẫn mở xưởng lớn
+
+[28/12/2026](https://www.facebook.com/HungndLean/posts/pfbid0z6voitbKBX39c7Nyd4Y4BS3PwQkSFbj6hC8YtYfN5PJSb8vkJFjBrwjBYipmSpAel). Bài viết trả lời câu hỏi vì sao doanh nghiệp may có biên lợi nhuận ròng mỏng vẫn xây nhà xưởng khổng lồ. Tác giả giải thích bằng tư duy nguyên bản: đại công xưởng không phải tiệm may đo mà là cỗ máy chạy bằng dòng chảy liên tục, nhờ đòn bẩy chi phí cố định và vòng quay tiền để tối đa hóa lợi nhuận đóng góp trên mỗi phút chuyền khả dụng. Thay vì vơ mọi đơn giá CM cao, planner và IE tối ưu cơ cấu đơn hàng: phần lớn công suất dành cho đơn cơ bản SAM ngắn, ổn định, còn đơn thời trang phức tạp được nhốt vào chuyền phản ứng nhanh. Bài học cho planner là phải bảo vệ nhịp dòng chảy thay vì chỉ nhìn đơn giá.
+
+- Biên lợi nhuận ròng doanh nghiệp may gia công thường chỉ quanh 3% - 7%; ví dụ 4% trên 100 tỷ là 4 tỷ, còn 4% trên 1 tỷ USD là 40 triệu USD.
+- Mục tiêu của đại xưởng là tối đa hóa lợi nhuận đóng góp trên mỗi phút chuyền khả dụng (Contribution Margin per Available Standard Minute).
+- Nên dành 70% - 80% công suất cho đơn Core/Basic có SAM ngắn khoảng dưới 15-20 phút/sản phẩm, sản lượng lớn, hiệu suất chuyền thường 75% - 85%+; giữ 20% - 30% cho đơn thời trang phức tạp.
+- Đơn phức tạp trải đều có thể làm changeover kéo dài, hiệu suất tụt từ 75% xuống còn 40%; nên gom vào quick-response lines hoặc chuyền mẫu với thợ đa năng và lương cứng cao.
+- Tăng ca/đổi mã nhiều và sự cố làm xói mòn lợi thế đòn bẩy chi phí cố định; câu hỏi kiểm tra là với đơn giá đó kim may cắm xuống vải được bao nhiêu phút mỗi ngày.
+
+**Lưu ý:** Các con số biên lợi nhuận 3% - 7% và tỷ lệ 70% - 80% hay 20% - 30% là ước lượng, ví dụ của tác giả; cần đối chiếu báo cáo từng doanh nghiệp.
 
 ### Chỉ số OEE và các lỗ rò năng lực trong xưởng may
 

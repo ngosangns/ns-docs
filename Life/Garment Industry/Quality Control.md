@@ -3,7 +3,7 @@ area: life
 domain: garment-industry
 type: resource
 title: Kiểm soát chất lượng
-description: "Tóm tắt 37 bài của Hưng Cận về QC, QA, AQL, DHU, lỗi nghiêm trọng, hàng tái chế."
+description: "Tóm tắt 39 bài của Hưng Cận về QC, QA, AQL, DHU, lỗi nghiêm trọng, hàng tái chế."
 timestamp: "2026-12-27T00:00:00.000Z"
 tags:
   - life
@@ -14,7 +14,7 @@ resource: https://www.facebook.com/HungndLean
 
 # Kiểm soát chất lượng
 
-Tóm tắt 37 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
+Tóm tắt 39 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
 
 Chất lượng phải được tạo ngay tại công đoạn chứ không sinh ra ở khâu kiểm cuối: QC chỉ chặn lỗi, còn QA phải đặt chuẩn và truy nguyên nhân gốc.
 
@@ -49,6 +49,18 @@ Chất lượng phải được tạo ngay tại công đoạn chứ không sinh
 - Thưởng theo RFT cũng cần tránh nguy cơ thợ giấu lỗi để giữ chỉ số ([06/11](/Life/Garment%20Industry/Hung%20Can%20Posts/Quality%20Control/2026-11-06%20Cai%20Bay%20KPI%20Khien%20Cong%20Nhan%20Giau%20Loi.md)).
 
 ## Bài năm 2026
+
+### Truyện ngắn kinh dị lạnh sống lưng 3: quét mã UPC ra sai sản phẩm
+
+[28/12/2026](https://www.facebook.com/HungndLean/posts/pfbid031ZEjn8MATE3vMAXgobkJMWsTfTzNCe9yr5GkKRCwA5kJScegwfCSEx8bwTugnGGnl). Mười nghìn chiếc áo dạ mùa đông đã qua Final Inspection, đủ hangtag, kín UPC barcode và xếp pallet chờ đóng container. Đêm trước ETD, tác giả tiện tay quét thử một mã trên chiếc áo treo góc phòng thì màn hình báo là Men’s Boxer Shorts giá 9.99 USD. Câu chuyện nhắc rằng hồ sơ giấy và mắt thường đều có thể bỏ sót lỗi mã vạch, nên phải quét thử trước khi đóng seal.
+
+- 10.000 áo dạ mùa đông đã qua Final Inspection, đủ hangtag và UPC barcode vẫn có thể bị gắn nhầm mã sản phẩm; cần quét thử mã trước ETD.
+
+### Truyện ngắn kinh dị 2: in nhầm chữ Angel thành Angle
+
+[27/12/2026](https://www.facebook.com/HungndLean/posts/pfbid0pFYNKmTZnxoW7RTDFn5eEwsRWEDTsBugR1BmGvMtBA9NxnAhLPNJEffNacjfGrrSl). Mười lăm nghìn chiếc áo hoodie in chữ phát quang trước ngực vừa từ nhà in về xưởng với nét mực sắc lẹm, cả xưởng đều khen đẹp. Đến khi một bạn intern đi ngang, đọc lẩm nhẩm rồi hỏi khách muốn in chữ Angel thiên thần hay Angle góc vuông. Câu chuyện nhắc rằng lỗi chính tả nhỏ trong file in có thể đi thẳng ra hàng loạt nếu không ai đọc kỹ trước khi sản xuất.
+
+- 15.000 áo hoodie in chữ phát quang có thể dính lỗi đánh vần Angel thành Angle nếu không kiểm tra file in trước khi chạy hàng loạt.
 
 ### Vì sao bút mực nhiệt ủi mất mà lạnh lại hiện
 

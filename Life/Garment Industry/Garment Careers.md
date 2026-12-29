@@ -3,7 +3,7 @@ area: life
 domain: garment-industry
 type: resource
 title: Nghề nghiệp và tuyển dụng
-description: "Tóm tắt 90 bài của Hưng Cận về CV, phỏng vấn, chọn việc, thăng tiến trong nhà máy may."
+description: "Tóm tắt 91 bài của Hưng Cận về CV, phỏng vấn, chọn việc, thăng tiến trong nhà máy may."
 timestamp: "2026-12-27T00:00:00.000Z"
 tags:
   - life
@@ -14,7 +14,7 @@ resource: https://www.facebook.com/HungndLean
 
 # Nghề nghiệp và tuyển dụng
 
-Tóm tắt 90 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [15 bài ngắn](/Life/Garment%20Industry/Hung%20Can%20Posts/Garment%20Careers/Short%20Posts.md) ở trang riêng. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
+Tóm tắt 91 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [15 bài ngắn](/Life/Garment%20Industry/Hung%20Can%20Posts/Garment%20Careers/Short%20Posts.md) ở trang riêng. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
 
 Tác giả cho rằng ngành may đang thanh lọc: gia công phổ thông co lại, còn người kỹ thuật sâu, biết điều phối và chịu xuống xưởng tích lũy thực chiến vẫn có chỗ.
 
@@ -46,6 +46,13 @@ Tác giả cho rằng ngành may đang thanh lọc: gia công phổ thông co l�
 - Kịch bản tuyển dụng ảo, mốc 1–2 năm lên tổ trưởng và chuyện mất 5–7 năm thực tế là kinh nghiệm cá nhân ([18/11](/Life/Garment%20Industry/Hung%20Can%20Posts/Garment%20Careers/2026-11-18%20Vi%20Sao%20Nop%20Nhieu%20CV%20Vao%20Nha%20May%20FDI%20Van%20Im%20Lang.md), [15/12](/Life/Garment%20Industry/Hung%20Can%20Posts/Garment%20Careers/2026-12-15%20Sinh%20Vien%20Nganh%20May%20Co%20Nen%20Lam%20Cong%20Nhan%20Roi%20Thi%20Len%20To%20Truong.md), [24/09](/Life/Garment%20Industry/Hung%20Can%20Posts/Garment%20Careers/2026-09-24%20Khoang%20Cach%20Giua%20Truong%20Lop%20Va%20Xuong%20May.md)).
 
 ## Bài năm 2026
+
+### Truyện ngắn kinh dị số 4: gửi nhầm bảng giá thành nội bộ
+
+[29/12/2026](https://www.facebook.com/HungndLean/posts/pfbid02jsQddhekCkLseryGPYc5KZ2cCFs777NNZEBWGtoSTo3Uo1rbS1KyxaxZf1epAP56l). Sau ba tuần đàm phán căng thẳng, mức giá chỉ nhích thêm 0,15 USD mỗi chiếc và cả phòng mừng như thoát án treo. Khi mở mục Đã gửi để kiểm lại, tệp Excel đính kèm vẫn là bảng tính giá thành nội bộ gốc, để lộ cả cột giá gia công lẫn biên lợi nhuận cho phía buyer. Bài học là phải kiểm tra kỹ tệp đính kèm và thông tin nội bộ trước khi bấm gửi.
+
+- Ba tuần đàm phán chỉ nhích được 0,15 USD mỗi chiếc.
+- Tệp đính kèm gửi nhầm là bảng tính giá thành nội bộ có cả giá gia công và biên lợi nhuận.
 
 ### Câu hỏi điểm yếu trong phỏng vấn và cách hỏi thật hơn
 

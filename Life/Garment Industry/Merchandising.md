@@ -3,7 +3,7 @@ area: life
 domain: garment-industry
 type: resource
 title: Đơn hàng, buyer và xuất hàng
-description: "Tóm tắt 22 bài của Hưng Cận về merchandiser, buyer, FOB, CMT, họp trước sản xuất, đóng gói."
+description: "Tóm tắt 23 bài của Hưng Cận về merchandiser, buyer, FOB, CMT, họp trước sản xuất, đóng gói."
 timestamp: "2026-12-27T00:00:00.000Z"
 tags:
   - life
@@ -14,7 +14,7 @@ resource: https://www.facebook.com/HungndLean
 
 # Đơn hàng, buyer và xuất hàng
 
-Tóm tắt 22 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
+Tóm tắt 23 bài Facebook công khai của [Hưng Cận](https://www.facebook.com/HungndLean). Bấm vào ngày để đọc nguyên văn và xem hình. Lời tóm tắt là của note này; con số là của tác giả, chưa đo lại. [Trang tổng quan](/Life/Garment%20Industry/Hung%20Can.md).
 
 Merchandiser là người giữ giao diện giữa buyer, xưởng và hải quan: sai một điều khoản hay mốc thời gian có thể nuốt sạch lãi.
 
@@ -51,6 +51,19 @@ Merchandiser là người giữ giao diện giữa buyer, xưởng và hải qua
 - Nguồn gốc deadline từ trại tù binh không phải giải thích duy nhất ([15/11](/Life/Garment%20Industry/Hung%20Can%20Posts/Merchandising/2026-11-15%20Deadline%20Ex%20Factory%20Date%20Va%20Closing%20Time.md)); hao hụt 88% xuống 76% cho thấy báo giá giảng đường thường lạc quan ([11/12](/Life/Garment%20Industry/Hung%20Can%20Posts/Merchandising/2026-12-11%20Nhung%20Chi%20Phi%20An%20Khien%20Bao%20Gia%20FOB%20Don%20Hang%20Thuc%20Te%20Lo.md)).
 
 ## Bài năm 2026
+
+### Chia vốn màu áo ngực theo ba nhóm và tính vòng quay tiền
+
+[29/12/2026](https://www.facebook.com/HungndLean/posts/pfbid02TSfC3dLu7N3hxvjGoytdMNQZQcVGgW6bG6BPJwMWKQSPoWfMvvjSH3tQs53NJsUEl). Bài viết giải thích vì sao một chiếc áo ngực ít màu nhưng lại kéo theo bài toán dòng tiền phức tạp: thêm màu là nhân mã, nhân dải size và áp lực MOQ cho từng loại nguyên phụ liệu. Tác giả chia vốn màu thành ba rổ gồm nhóm nền Core/NOS bán quanh năm, nhóm theo mùa và nhóm điểm nhấn mùa vụ chỉ có hạn dùng. Qua ví dụ số giả định, bài chỉ ra GMROI còn phụ thuộc tốc độ quay vòng: hàng Core được phép trễ, còn hàng dịp lễ mà trễ là mất biên lợi nhuận. Cuối bài là ba thứ xưởng phải canh khi sản xuất màu mới: lịch tiến độ, độ bền màu và cơ cấu size.
+
+- Ba nhóm màu: Core/NOS như Nude và Đen bán quanh năm không được đứt size; Seasonal Colors hết là dừng; Event/Hero Color như Đỏ chỉ bán đúng dịp.
+- Ví dụ giả định: mỗi màu 1.000 áo, giá vốn 100.000đ, giá bán 250.000đ, tốn 100 triệu tiền hàng; Đen bán nguyên giá lãi gộp 150 triệu, Đỏ bán 600 áo nguyên giá và xả 400 áo nửa giá còn lãi gộp 100 triệu.
+- GMROI của Đen là 1,5 đồng lãi trên 1 đồng vốn, của Đỏ là 1 đồng; nếu Đỏ bán kịp 900 áo nguyên giá và chỉ xả 100 áo thì lãi gộp lên 137,5 triệu.
+- Ba thứ cần canh: lịch tiến độ vì hàng Đỏ trễ dễ phải đi air-freight; độ bền màu, lab-dip và metamerism giữa ren poly với dây vai nylon; size curve vì size biên bán chậm.
+- Theo dõi bằng bảng ba cột Màu, Bán trong tuần, Còn tồn kèm hạn chót ghi bút đỏ cho từng màu.
+- Tỷ lệ chia rổ nên lấy từ doanh số 12 tháng qua của chính mình thay vì chép tỷ lệ của người khác.
+
+**Lưu ý:** Các số 1.000 áo, giá vốn 100.000đ, giá bán 250.000đ là ví dụ giả định của tác giả; GMROI thực tế tính trên tồn kho bình quân.
 
 ### Những chi phí ẩn khiến báo giá FOB đơn hàng thực tế lỗ
 
