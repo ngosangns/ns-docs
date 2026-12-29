@@ -1,6 +1,7 @@
 # Concepts
 
 - [Atlas](Technology/Tools%20And%20Utilities/Tools/Atlas.md) - Atlas (Atlas-OS/Atlas, GPL-3.0, 0.6.2) là bộ chỉnh sửa Windows 11 mã nguồn mở: giảm telemetry, tiến trình nền và ứng dụng cài sẵn, cài qua app Atlas Manager trên Windows sạch. Mặc định tắt VBS và chế độ tiết kiệm điện; muốn gỡ phải cài lại Windows.
+- [Cap](Technology/Tools%20And%20Utilities/Tools/Cap.md) - Cap (CapSoftware/Cap, AGPL-3.0 cho phần lớn mã, crate camera MIT) là app quay màn hình mã nguồn mở thay Loom: Instant, Studio, Screenshot, Cap Notes và CLI/MCP; bản desktop miễn phí cho dùng cá nhân, Desktop License $29/năm hoặc $58 một lần, Pro $12/người/tháng; kiểm tra 30/12/2026.
 - [Deterministic Avatars](Technology/Tools%20And%20Utilities/Tools/Deterministic%20Avatars.md) - RoboHash, DiceBear, and Peek turn a string into a stable avatar. RoboHash composites licensed artwork over HTTP or Python, published DiceBear is 10.7 with 61 styles while 11 is still a release candidate, and Peek is a small MIT SVG face with an optional React 19 component.
 - [Developer Tools And Environments](Technology/Tools%20And%20Utilities/Tools/Developer%20Tools%20And%20Environments.md) - Local dev environment managers, benchmarks, debugging, monitoring and other software development tools.
 - [Diagram Tools](Technology/Tools%20And%20Utilities/Tools/Diagram%20Tools.md) - Crow's foot notation reference and a list of tools for drawing architecture and database diagrams.

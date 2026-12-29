@@ -1,4 +1,5 @@
 ## 2026-12-30
+**Creation** Technology/Tools And Utilities/Tools/Cap + Tools/index: note CapSoftware/Cap (AGPL-3.0 cho phần lớn mã, họ crate cap-camera* và scap-* MIT; release v0.7.1), app quay màn hình mã nguồn mở thay Loom với Instant/Studio/Screenshot, Cap Notes không cần bot, desktop macOS/Windows/Linux, Chrome extension, CLI/MCP và self-host bằng Docker Compose. Đọc cap.so (trang chủ, pricing, download, self-hosting, about), GitHub API, README và LICENSE ngày 30/12/2026; chưa tải app hay chạy thử. Trang cap.so/docs timeout nên chưa đọc hướng dẫn self-host chi tiết; giá và chứng nhận theo trang, chưa kiểm toán độc lập.
 **Update** Life/Garment Industry: thêm 9 bài mới của Hưng Cận từ 27/12 đến 29/12/2026 vào Hung Can Posts cùng 7 ảnh trong Attachments/hung-can, nâng tổng lên 560 bài. Đọc trang Facebook Hưng Cận ngày 30/12/2026, giữ nguyên văn và cập nhật các trang chủ đề, mục lục, bảng thuật ngữ lên 350 mục. Không có bài mới nào bị loại theo bộ lọc; bỏ qua một bài trùng và một bài cùng ngày 25/12 cũ hơn bài mới nhất đã có.
 
 ## 2026-12-29
