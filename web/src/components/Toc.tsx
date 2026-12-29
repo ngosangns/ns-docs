@@ -34,7 +34,7 @@ export function Toc(props: { entries: TocEntry[] }) {
 export function MobileToc(props: { entries: TocEntry[] }) {
   return (
     <Show when={props.entries.length > 0}>
-      <details class="mobile-toc toc">
+      <details class="mobile-toc toc" open>
         <summary class="mobile-toc__summary">
           <span class="folder-tree__chevron" aria-hidden="true" />
           <span class="mobile-toc__label">On this page</span>

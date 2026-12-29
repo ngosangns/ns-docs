@@ -9,6 +9,7 @@ import { initSidebarResizer } from "./islands/sidebar-resizer"
 import { initTocScrollspy } from "./islands/toc-scrollspy"
 import { initMobileNavDrawer } from "./islands/mobile-nav-drawer"
 import { initSoftRouter } from "./islands/soft-router"
+import { initRandomNote } from "./islands/random-note"
 import { scrollActiveIntoView } from "./islands/sidebar-scroll"
 
 initDarkModeToggle()
@@ -18,6 +19,7 @@ initSidebarResizer()
 initTocScrollspy()
 initMobileNavDrawer()
 initSoftRouter()
+initRandomNote()
 scrollActiveIntoView()
 
 const searchRoot = document.getElementById("search-root")

@@ -4,6 +4,7 @@ import type { NavNode, TocEntry, PageFrontmatter } from "../content/types"
 import Menu from "lucide-solid/icons/menu"
 import Search from "lucide-solid/icons/search"
 import SunMoon from "lucide-solid/icons/sun-moon"
+import Dices from "lucide-solid/icons/dices"
 import X from "lucide-solid/icons/x"
 import { FolderTree } from "./FolderTree"
 import { Toc } from "./Toc"
@@ -130,6 +131,15 @@ export function Layout(props: LayoutProps) {
             <Search aria-hidden="true" />
             <span class="search-trigger__label">Search</span>
             <kbd class="kbd kbd--light h-5 px-1.5 text-xs">/</kbd>
+          </button>
+          <button
+            id="random-note"
+            type="button"
+            class="button button--ghost button--icon-only"
+            aria-label="Open a random note"
+            title="Open a random note"
+          >
+            <Dices aria-hidden="true" />
           </button>
           <button
             id="theme-toggle"

@@ -7,6 +7,7 @@ import fs from "node:fs/promises"
 import { loadSiteGraph } from "./src/content/site-graph"
 import { collectFolderNodes } from "./src/content/nav"
 import { buildSearchIndexJson } from "./src/content/search-index"
+import { RANDOM_NOTES_PATH, randomNoteRoutes } from "./src/content/random-notes"
 import {
   buildSitemapXml,
   buildRssXml,
@@ -239,6 +240,11 @@ async function main() {
   await fs.writeFile(
     path.join(distDir, "search-index.json"),
     buildSearchIndexJson(graph.pages),
+    "utf-8"
+  )
+  await fs.writeFile(
+    path.join(distDir, RANDOM_NOTES_PATH.replace(/^\//, "")),
+    JSON.stringify(randomNoteRoutes(graph.pages)),
     "utf-8"
   )
   await fs.writeFile(

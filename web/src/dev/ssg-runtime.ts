@@ -6,6 +6,7 @@
 // everything correctly, same as a real request would.
 import { loadSiteGraph } from "../content/site-graph"
 import { buildSearchIndexJson } from "../content/search-index"
+import { RANDOM_NOTES_PATH, randomNoteRoutes } from "../content/random-notes"
 import { findNode } from "../content/nav"
 import {
   renderConceptPage,
@@ -51,6 +52,14 @@ export async function handleRequest(
       status: 200,
       contentType: "application/json",
       body: buildSearchIndexJson(graph.pages)
+    }
+  }
+
+  if (pathname === RANDOM_NOTES_PATH) {
+    return {
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify(randomNoteRoutes(graph.pages))
     }
   }
 

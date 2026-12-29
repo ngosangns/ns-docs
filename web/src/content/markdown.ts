@@ -195,6 +195,199 @@ function remarkStripLeadingH1() {
   }
 }
 
+function normalizeHeadingText(text: string): string {
+  return text.replace(/\s+/g, " ").trim()
+}
+
+function truncateTocText(text: string, maxLength: number): string {
+  const normalized = normalizeHeadingText(text)
+  if (normalized.length <= maxLength) return normalized
+  const cut = normalized.slice(0, maxLength - 1)
+  const lastSpace = cut.lastIndexOf(" ")
+  const base = lastSpace > maxLength * 0.5 ? cut.slice(0, lastSpace) : cut
+  return base.trimEnd() + "…"
+}
+
+function collectElementIds(tree: HastRoot): Set<string> {
+  const ids = new Set<string>()
+  visit(tree, "element", (node: HastElement) => {
+    const id = node.properties?.id
+    if (typeof id === "string" && id !== "") ids.add(id)
+  })
+  return ids
+}
+
+interface FallbackIdState {
+  ids: Set<string>
+  next: number
+}
+
+function assignFallbackId(node: HastElement, state: FallbackIdState): string {
+  let id = ""
+  do {
+    state.next++
+    id = `toc-section-${state.next}`
+  } while (state.ids.has(id))
+  state.ids.add(id)
+  node.properties = { ...(node.properties ?? {}), id }
+  return id
+}
+
+function leadingStrongText(node: HastElement): string | null {
+  for (const child of node.children) {
+    if (child.type === "text") {
+      if (child.value.trim() === "") continue
+      return null
+    }
+    if (child.type !== "element") continue
+    if (child.tagName !== "strong" && child.tagName !== "b") return null
+    const text = normalizeHeadingText(hastToString(child))
+    if (text.length < 2 || text.length > 140) return null
+    if (text.endsWith(":")) return null
+    return text
+  }
+  return null
+}
+
+function isMetadataLine(text: string): boolean {
+  return (
+    /^[^.!?]{1,40},\s*\d{1,2}\/\d{1,2}\/\d{4}\./.test(text) ||
+    /^Chủ đề:/i.test(text)
+  )
+}
+
+function looksLikeStandaloneHeading(text: string): boolean {
+  if (text.length < 4 || text.length > 90) return false
+  if (/[.!?]$/.test(text)) return false
+  if (/[,;:]$/.test(text)) return false
+  const letters = text.replace(/[^\p{L}]/gu, "")
+  if (letters.length < 3) return false
+  return true
+}
+
+function isUppercaseHeading(text: string): boolean {
+  if (text.length < 4 || text.length > 120) return false
+  const letters = text.replace(/[^\p{L}]/gu, "")
+  if (letters.length < 4) return false
+  const upper = letters.replace(/[^\p{Ll}]/gu, "")
+  return upper.length / letters.length >= 0.8
+}
+
+function firstSentence(text: string): string {
+  const match = /^(.{1,160}?[.!?…])(?:\s|$)/u.exec(text)
+  return match ? match[1] : text
+}
+
+/**
+ * Notes often have no markdown `##` headings at all (prose posts with bold
+ * lead lines, numbered lists, or plain paragraphs). When the heading scan
+ * finds nothing, derive a readable outline from the rendered blocks and
+ * attach stable ids to the chosen elements so the TOC links still scroll.
+ */
+function collectFallbackToc(tree: HastRoot, toc: TocEntry[]) {
+  const blocks = tree.children.filter(
+    (child): child is HastElement => child.type === "element"
+  )
+  const state: FallbackIdState = { ids: collectElementIds(tree), next: 0 }
+
+  const boldEntries: { node: HastElement; text: string }[] = []
+  for (const block of blocks) {
+    if (block.tagName !== "p") continue
+    const strong = leadingStrongText(block)
+    if (strong)
+      boldEntries.push({ node: block, text: truncateTocText(strong, 90) })
+  }
+  if (boldEntries.length > 0) {
+    for (const entry of boldEntries) {
+      toc.push({
+        id: assignFallbackId(entry.node, state),
+        text: entry.text,
+        depth: 2
+      })
+    }
+    return
+  }
+
+  const orderedEntries: { node: HastElement; text: string }[] = []
+  visit(tree, "element", (node: HastElement) => {
+    if (node.tagName !== "ol") return
+    for (const item of node.children) {
+      if (item.type !== "element" || item.tagName !== "li") continue
+      const text = truncateTocText(hastToString(item), 90)
+      if (text.length >= 2) orderedEntries.push({ node: item, text })
+    }
+  })
+  if (orderedEntries.length > 0 && orderedEntries.length <= 60) {
+    for (const entry of orderedEntries) {
+      toc.push({
+        id: assignFallbackId(entry.node, state),
+        text: entry.text,
+        depth: 2
+      })
+    }
+    return
+  }
+
+  const paragraphs = blocks.filter(block => {
+    if (block.tagName !== "p") return false
+    const text = normalizeHeadingText(hastToString(block))
+    return text.length >= 2 && !isMetadataLine(text)
+  })
+
+  const standalone = paragraphs.filter(block =>
+    looksLikeStandaloneHeading(normalizeHeadingText(hastToString(block)))
+  )
+  const uppercase = paragraphs.filter(block =>
+    isUppercaseHeading(normalizeHeadingText(hastToString(block)))
+  )
+  const headingLike =
+    uppercase.length >= 2 ? uppercase : standalone.length >= 2 ? standalone : []
+
+  const chosen =
+    headingLike.length > 0 ? headingLike.slice(0, 20) : paragraphs.slice(0, 16)
+
+  for (const block of chosen) {
+    const raw = normalizeHeadingText(hastToString(block))
+    const text = truncateTocText(
+      headingLike.length > 0 ? raw : firstSentence(raw),
+      76
+    )
+    if (text.length < 2) continue
+    toc.push({
+      id: assignFallbackId(block, state),
+      text,
+      depth: 2
+    })
+  }
+
+  for (const block of blocks) {
+    if (block.tagName === "ul") {
+      const items = block.children.filter(
+        child => child.type === "element" && child.tagName === "li"
+      )
+      if (items.length < 3) continue
+      toc.push({
+        id: assignFallbackId(block, state),
+        text: "List",
+        depth: 2
+      })
+      break
+    }
+    if (block.tagName === "table") {
+      toc.push({
+        id: assignFallbackId(block, state),
+        text: "Table",
+        depth: 2
+      })
+      break
+    }
+  }
+
+  if (toc.length === 0) {
+    toc.push({ id: "note-top", text: "Full note", depth: 2 })
+  }
+}
+
 function rehypeCollectToc(toc: TocEntry[]) {
   return (tree: HastRoot) => {
     visit(tree, "element", (node: HastElement) => {
@@ -204,6 +397,7 @@ function rehypeCollectToc(toc: TocEntry[]) {
       if (typeof id !== "string" || id === "") return
       toc.push({ id, text: hastToString(node), depth: Number(match[1]) })
     })
+    if (toc.length === 0) collectFallbackToc(tree, toc)
   }
 }
 

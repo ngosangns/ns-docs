@@ -173,7 +173,7 @@ async function swapTo(
   url: string,
   restoreScrollY: number | null,
   revealActive = false
-) {
+): Promise<boolean> {
   const token = ++activeNavToken
   startProgress()
 
@@ -184,13 +184,13 @@ async function swapTo(
     console.error(err)
     finishProgress()
     if (token === activeNavToken) location.href = url
-    return
+    return false
   }
   finishProgress()
 
   // A newer navigation started (and possibly already finished) while this
   // fetch was in flight - drop this one instead of clobbering the page.
-  if (token !== activeNavToken) return
+  if (token !== activeNavToken) return false
 
   closeMobileNavIfOpen()
   applyPage(entry, url)
@@ -199,6 +199,15 @@ async function swapTo(
   // nothing else shows where the restored page lives in the tree.
   if (revealActive) scrollActiveIntoView()
   scrollFor(url, restoreScrollY)
+  return true
+}
+
+export async function navigateTo(url: string) {
+  history.replaceState({ scrollY: window.scrollY } satisfies HistoryState, "")
+  const applied = await swapTo(url, null)
+  if (applied) {
+    history.pushState({ scrollY: 0 } satisfies HistoryState, "", url)
+  }
 }
 
 function isSamePage(url: string): boolean {
@@ -248,10 +257,7 @@ export function initSoftRouter() {
     }
 
     e.preventDefault()
-    history.replaceState({ scrollY: window.scrollY } satisfies HistoryState, "")
-    swapTo(link.href, null).then(() => {
-      history.pushState({ scrollY: 0 } satisfies HistoryState, "", link.href)
-    })
+    void navigateTo(link.href)
   })
 
   document.body.addEventListener("mouseover", e => {

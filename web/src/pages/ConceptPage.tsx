@@ -30,7 +30,11 @@ export function ConceptPage(props: ConceptPageProps) {
       frontmatter={page.frontmatter}
     >
       <MobileToc entries={page.toc} />
-      <article class="prose typography-prose" innerHTML={page.contentHtml} />
+      <article
+        id="note-top"
+        class="prose typography-prose"
+        innerHTML={page.contentHtml}
+      />
     </Layout>
   )
 }
