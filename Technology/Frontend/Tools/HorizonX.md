@@ -3,8 +3,8 @@ area: technology
 domain: frontend
 type: tool
 title: HorizonX
-description: "HorizonX (horizonx.so) is a subscription library of UI kits, templates, Figma files, textures, shaders, mockups and configurable components for vibe coders. Plans run from $24.99 a month and include a commercial license."
-timestamp: "2026-12-22T00:00:00.000Z"
+description: "HorizonX (horizonx.so) là library trả phí gồm UI kit, template, Figma, texture, shader, mockup và component cấu hình được cho vibe coder; giá đăng ký từ $24,99/tháng, có commercial license."
+timestamp: "2026-12-29T00:00:00.000Z"
 tags:
   - technology
   - frontend
@@ -17,20 +17,20 @@ resource: https://horizonx.so/
 
 # HorizonX
 
-HorizonX describes itself as "the premium UI & code library for the vibecoding era". Checked on 22 December 2026 with the home page and the pricing page. This check did not subscribe or download any asset. No source repository was linked, so this is a closed commercial product.
+HorizonX tự giới thiệu là "premium UI & code library for the vibecoding era". Kiểm lần đầu 22/12/2026 qua trang chủ và pricing; kiểm lại 29/12/2026 thì horizonx.so trả Cloudflare error 522 (origin timeout), nên các số liệu dưới đây là từ lần kiểm 22/12/2026 và **chưa xác minh lại**. Không subscribe, không tải asset. Không có repo công khai, là sản phẩm thương mại đóng.
 
 ## Facts
 
 | Item     | Observed                                                                                                                                                                                                                                |
 | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Site     | https://horizonx.so/ (pricing at /pricing). X account: @HorizonxSo.                                                                                                                                                                     |
-| Contents | Library (UI kits, components, templates, icons, 3D models), Tools (configurable interactive components exported as code), Textures, Shaders, Mockups, Cursors, Game Assets, 3D Environments (three.js) and an MCP and Figma integration |
-| Plans    | Starter $24.99 per month (5 premium downloads), Pro $39.99 per month (12 premium downloads), Max $99.99 per month (25 premium downloads). Daily standard download limits and monthly editor export limits apply.                        |
-| Yearly   | Yearly billing is shown as 50% off. A "Cyber Week" banner showed Starter at $149.90 a year, struck-through $299.88.                                                                                                                     |
-| License  | The pricing page lists a commercial license on the plans. Read the terms before client work.                                                                                                                                            |
-| Claims   | 22,500+ creators, 20,800+ downloads and a 5.0 Gumroad rating. These were not verified.                                                                                                                                                  |
+| Site     | https://horizonx.so/ (pricing ở `/pricing`), X @HorizonxSo. 29/12/2026: HTTP 522.                                                                                                                                                       |
+| Contents | Library (UI kit, component, template, icon, 3D model), Tools (component tương tác cấu hình được export ra code), Textures, Shaders, Mockups, Cursors, Game Assets, 3D Environments (three.js), MCP và tích hợp Figma.                    |
+| Plans    | Starter $24,99/tháng (5 premium download), Pro $39,99/tháng (12), Max $99,99/tháng (25); có giới hạn download/ngày và export editor/tháng.                                                                                             |
+| Yearly   | Thanh toán năm hiện giảm 50%; banner Cyber Week hiện Starter $149,90/năm (giá gạch $299,88).                                                                                                                                            |
+| License  | Pricing ghi commercial license cho các gói; đọc terms trước khi làm client work.                                                                                                                                                        |
+| Claims   | 22.500+ creator, 20.800+ download và 5.0 rating Gumroad – chưa kiểm.                                                                                                                                                                    |
 
 ## Notes
 
-- Promotional prices change. The figures above are from 22 December 2026.
-- Related free or open options: [Motion UI Component Libraries](/Technology/Frontend/Tools/Motion UI Component Libraries), [Libraries.dev](/Technology/Frontend/Tools/Libraries.dev).
+- Giá khuyến mại thay đổi; số trên là của ngày 22/12/2026. Trong catalog hiện chỉ có record nguồn (không có item) vì site không tải được.
+- Related free/open: [Motion UI Component Libraries](/Technology/Frontend/Tools/Motion%20UI%20Component%20Libraries), [Libraries.dev](/Technology/Frontend/Tools/Libraries.dev).
