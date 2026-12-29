@@ -20,7 +20,7 @@ resource: https://treg.to/
 
 ## Vì sao có
 
-Các tool agent cần cho việc thật thường nằm sau gói đăng ký đắt (Semrush $139/tháng, Moz $99/tháng, Crunchbase $99/tháng, Apollo $59/chỗ), sau bước đăng ký, hoặc không có API công khai (chỉ mời, đối tác, phải qua duyệt app). treg giữ các tài khoản đó và tính từng phần xu của một lệnh gọi. Catalog nhóm theo việc endpoint làm: theo dõi từ khoá và thứ hạng, backlink, hiển thị trên AI, xu hướng, đăng mạng xã hội, làm giàu dữ liệu người/công ty, quảng cáo, scraping, ảnh/video/giọng nói, đo lường.
+Các tool agent cần cho việc thật thường nằm sau gói đăng ký đắt (Semrush \$139/tháng, Moz \$99/tháng, Crunchbase \$99/tháng, Apollo \$59/chỗ), sau bước đăng ký, hoặc không có API công khai (chỉ mời, đối tác, phải qua duyệt app). treg giữ các tài khoản đó và tính từng phần xu của một lệnh gọi. Catalog nhóm theo việc endpoint làm: theo dõi từ khoá và thứ hạng, backlink, hiển thị trên AI, xu hướng, đăng mạng xã hội, làm giàu dữ liệu người/công ty, quảng cáo, scraping, ảnh/video/giọng nói, đo lường.
 
 ## Hai nửa, một token
 
@@ -74,13 +74,13 @@ Một token team (agent token hoặc API key dashboard) mang team của nó; v�
 
 ## Giá — kiểm tra 30/12/2026
 
-| Gói           | Chi tiết                                                                                                                                                                                                                                                                                                                       |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Free          | Miễn phí mãi mãi, không cần thẻ: chỉ endpoint API miễn phí; tối đa 350 lệnh miễn phí/ngày, 50 lệnh/giờ; kết nối tài khoản của mình miễn phí (Search Console, Analytics, Google Ads, Meta Ads, LinkedIn, …); **$1 credit** lúc đăng ký để thử tool trả phí; key/tool riêng không bị tính; mời cả team; giá hiện trước mỗi lệnh. |
-| Pay-as-you-go | **0% markup**, tính theo giá của từng provider từ số dư trả trước; toàn bộ catalog 4.500+ tool, không giới hạn/ngày; ngân sách và chặn chi theo khách, agent, thành viên hoặc lệnh; thống kê theo tag để billing lại; auto top-up tuỳ chọn; không phí ghế, không tối thiểu tháng.                                              |
-| Enterprise    | Báo giá riêng: giá provider cộng phí nền tảng tháng; giới hạn phục vụ cao hơn theo thoả thuận; hard budget chặn trước mỗi lệnh; SSO và Directory Sync; hoá đơn tháng; liên hệ riêng và SLA.                                                                                                                                    |
+| Gói           | Chi tiết                                                                                                                                                                                                                                                                                                                        |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Free          | Miễn phí mãi mãi, không cần thẻ: chỉ endpoint API miễn phí; tối đa 350 lệnh miễn phí/ngày, 50 lệnh/giờ; kết nối tài khoản của mình miễn phí (Search Console, Analytics, Google Ads, Meta Ads, LinkedIn, …); **\$1 credit** lúc đăng ký để thử tool trả phí; key/tool riêng không bị tính; mời cả team; giá hiện trước mỗi lệnh. |
+| Pay-as-you-go | **0% markup**, tính theo giá của từng provider từ số dư trả trước; toàn bộ catalog 4.500+ tool, không giới hạn/ngày; ngân sách và chặn chi theo khách, agent, thành viên hoặc lệnh; thống kê theo tag để billing lại; auto top-up tuỳ chọn; không phí ghế, không tối thiểu tháng.                                               |
+| Enterprise    | Báo giá riêng: giá provider cộng phí nền tảng tháng; giới hạn phục vụ cao hơn theo thoả thuận; hard budget chặn trước mỗi lệnh; SSO và Directory Sync; hoá đơn tháng; liên hệ riêng và SLA.                                                                                                                                     |
 
-Từng endpoint có giá riêng trong catalog: gọi thô là một khoản tính, còn một dòng kết quả thường cần nhiều lệnh và bộ lọc trượt; tool tính theo lần thành công thì trượt tính $0, còn tính theo lệnh thì vẫn tính. Các ví dụ giá ghi ngày 02/11/2026 (Douyin từ $0,001/lần thành công, người & liên hệ từ $0,00038/kết quả, …) chưa kiểm lại.
+Từng endpoint có giá riêng trong catalog: gọi thô là một khoản tính, còn một dòng kết quả thường cần nhiều lệnh và bộ lọc trượt; tool tính theo lần thành công thì trượt tính \$0, còn tính theo lệnh thì vẫn tính. Các ví dụ giá ghi ngày 02/11/2026 (Douyin từ \$0,001/lần thành công, người & liên hệ từ \$0,00038/kết quả, …) chưa kiểm lại.
 
 ## Team
 
