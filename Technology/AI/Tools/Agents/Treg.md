@@ -3,8 +3,8 @@ area: technology
 domain: agent-infrastructure
 type: tool
 title: Treg
-description: treg is an open-source tool catalog and credential-injecting proxy for AI agents — one token for 4,000+ priced API endpoints across 121 providers, plus a team's own keys, CLIs and skills, with $1 free credit and 0% markup.
-timestamp: "2026-11-02T00:00:00.000Z"
+description: "treg (superdesigndev/treg, Apache-2.0 kèm Additional Terms) là catalog công cụ và proxy chèn credential cho agent AI: một token gọi 4.500+ tool API được niêm giá cùng key, CLI, skill của team; gói Free 350 lệnh/ngày, $1 credit, 0% markup; kiểm tra lại 30/12/2026."
+timestamp: "2026-12-30T00:00:00.000Z"
 tags:
   - technology
   - agent-infrastructure
@@ -16,102 +16,100 @@ resource: https://treg.to/
 
 # Treg
 
-[treg](https://treg.to/) calls itself "OpenRouter for agent tools" — one base URL and one token so an agent can search 4,000+ tools across 121 providers by the job it needs done, read the price, call one, and relay the answer. Repo: [superdesigndev/treg](https://github.com/superdesigndev/treg). Checked 2026-11-02 on the landing page, [/pricing](https://treg.to/pricing), [/llms.txt](https://treg.to/llms.txt), the README, the LICENSE and the GitHub API. Not installed, no account created, no endpoint called.
+[treg](https://treg.to/) tự gọi là "OpenRouter cho tool của agent" — một base URL và một token để agent tìm 4.500+ tool theo việc cần làm, đọc giá, gọi tool và nhận kết quả. Repo: [superdesigndev/treg](https://github.com/superdesigndev/treg) của Superdesign Dev Pty Ltd. Kiểm tra lại ngày 30/12/2026 trên [/pricing](https://treg.to/pricing), README, `LICENSE`, `pyproject.toml`, `/llms.txt` và GitHub API; chưa cài CLI, chưa tạo tài khoản, chưa gọi endpoint hay dựng thử.
 
-## Why it exists
+## Vì sao có
 
-The tools real agent work needs sit behind subscriptions nobody buys for one run (Semrush $139/mo, Moz $99/mo, Crunchbase $99/mo, Apollo $59/seat), behind signup walls, or behind no public API at all (invite-only, partner-only, app review). treg holds those accounts and bills a fraction of a cent per call. Categories are grouped by what endpoints do: keyword and rank, backlinks and authority, AI visibility, trending and discovery, publishing to socials, people and company enrichment, ads management and creative, measurement, scraping, and image/video/voice generation.
+Các tool agent cần cho việc thật thường nằm sau gói đăng ký đắt (Semrush $139/tháng, Moz $99/tháng, Crunchbase $99/tháng, Apollo $59/chỗ), sau bước đăng ký, hoặc không có API công khai (chỉ mời, đối tác, phải qua duyệt app). treg giữ các tài khoản đó và tính từng phần xu của một lệnh gọi. Catalog nhóm theo việc endpoint làm: theo dõi từ khoá và thứ hạng, backlink, hiển thị trên AI, xu hướng, đăng mạng xã hội, làm giàu dữ liệu người/công ty, quảng cáo, scraping, ảnh/video/giọng nói, đo lường.
 
-## Two halves, one token
+## Hai nửa, một token
 
-- **The catalog** — curated endpoints sold by treg. When the team has no key for that provider, treg serves the call on a verified free public route if one exists, otherwise on treg's own account, billed to the team's prepaid balance.
-- **Your own tools** — an API account, a teammate's OAuth connection, a vendor CLI (`stripe`, `gh`, `vercel`, …), or a `SKILL.md`. The credential stays on the server; every teammate's agent can call it. The team's own key always wins over treg's and those calls are never metered. One exception: an X connection made through treg's own X app is billed per call, because X bills the app owner.
+- **Catalog** — endpoint được tuyển chọn do treg bán. Khi team không có key cho provider đó, treg phục vụ bằng route công khai miễn phí nếu có, nếu không thì bằng tài khoản của treg, trừ vào số dư trả trước của team.
+- **Tool của bạn** — tài khoản API, kết nối OAuth của đồng đội, CLI nhà cung cấp (`stripe`, `gh`, `vercel`, …) hoặc `SKILL.md`. Credential ở trên server; agent của mọi thành viên gọi được. Key của team luôn thắng key của treg và các lệnh đó không bị tính tiền. Ngoại lệ: kết nối X tạo qua app X của treg bị tính theo lệnh vì X tính chủ app.
 
-Vocabulary: a **tool** is an upstream `base_url` plus one or more secret **bindings** (an endpoint), or a vendor CLI. A **skill/bundle** is a `SKILL.md` recipe plus its secrets and tool(s), registered together.
+Từ vựng: **tool** là `base_url` upstream cộng một hay nhiều binding secret (một endpoint), hoặc CLI nhà cung cấp. **Skill/bundle** là recipe `SKILL.md` cùng secret và tool, đăng ký chung một lần.
 
-The design rule is explicit: the proxy **relays, never models** the upstream, and **injects auth server-side** — method, path, query and body reach the provider unchanged and the answer comes back verbatim. That is why it survives upstream API changes and why the caller never holds a key.
+Nguyên tắc thiết kế: proxy **chuyển tiếp, không xử lý nội dung** và **chèn auth ở server** — method, path, query và body đến provider nguyên vẹn, câu trả lời trả lại nguyên văn. Nhờ vậy qua được thay đổi API upstream và người gọi không giữ key.
 
-## Setup, by where the agent runs
+## Cài và dùng
 
-- **Hosted assistant** (ChatGPT, claude.ai, including code sandboxes): install nothing. Add `https://treg.to/mcp/` as a custom connector and finish the OAuth consent, choosing which team pays.
-- **Local coding agent** (Claude Code, Cursor, Codex, opencode): installer puts in the CLI and the treg skill for every agent it detects.
-- **Sandboxed agent** with restricted egress: if `https://treg.to` is blocked (proxy 403 on CONNECT, DNS failure, timeout), that is an egress allowlist; the documented options are the MCP connector, install on a machine with normal access, or an admin allowlisting the host on port 443.
+- **Assistant hosted** (ChatGPT, claude.ai, kể cả sandbox code): không cần cài. Thêm `https://treg.to/mcp/` làm custom connector rồi đồng ý OAuth, chọn team trả tiền. URL `/mcp/v2/` cũ giờ trỏ cùng server; cần nối lại ở `/mcp/` và kiểm tra team bằng `balance`. Tên tool `catalog_call_read` / `catalog_call_write` đã thay bằng `call` cùng tham số.
+- **Coding agent local** (Claude Code, Cursor, Codex, OpenCode): installer đặt CLI và skill treg cho từng agent nó thấy; cũng có plugin Claude Code (`/plugin marketplace add superdesigndev/treg`, `/plugin install treg@treg`), marketplace MiniMax và `npx skills add superdesigndev/treg`.
+- **Agent bị giới hạn mạng ra**: nếu `https://treg.to` bị chặn (proxy 403 khi CONNECT, lỗi DNS, timeout) thì đó là allowlist egress; cách trong tài liệu là dùng connector MCP, cài trên máy có mạng bình thường, hoặc nhờ admin mở host cổng 443.
 
 ```bash
 curl -fsSL https://treg.to/install.sh | sh
-curl -fsSL https://treg.to/install.sh | sh -s -- --token <token>   # no browser
-treg login          # GitHub, Google or emailed code; --email for the code
-treg                # account, team, balance, own tools, next commands
-treg scan           # read-only preview of keys/skills/CLIs that upload would register
-treg upload         # register approved ones (encrypted server-side, idempotent)
+curl -fsSL https://treg.to/install.sh | sh -s -- --token <token>   # không cần trình duyệt
+treg login          # GitHub, Google hoặc mã gửi email; --email để nhận mã
+treg                 # tài khoản, team, số dư, tool riêng, lệnh tiếp theo
+treg scan           # xem trước không ghi: key, skill, CLI mà upload sẽ đăng ký
+treg upload         # đăng ký những mục đã duyệt (mã hoá phía server, idempotent)
 ```
 
-Also ships as a Claude Code plugin (`/plugin marketplace add superdesigndev/treg`, `/plugin install treg@treg`) and as skills via `npx skills add superdesigndev/treg`. `install.sh` installs only the `treg` skill and lists the others: `web-access`, `lead-signals`, `recruit`, `make-ugc`, and the opt-in `jev-memory` / `rea-growth`. The agent entry point is `/llms.txt`; the operating guide is `/skill.md`.
+`install.sh` chỉ cài skill `treg` và liệt kê các skill khác: `web-access`, `lead-signals`, `recruit`, `make-ugc`, cùng hai skill opt-in `jev-memory`, `rea-growth`. Entry point cho agent là `/llms.txt`; hướng dẫn vận hành là `/skill.md`.
 
-## The loop: search, read, call
+## Vòng lặp: tìm, đọc, gọi
 
 ```bash
-treg catalog search "backlinks for a domain"   # tools that do the job, with prices
-treg catalog get <id>                          # params, price, reliability, a ready call line
-treg call <id> --query key=value               # or --data '{...}' for a JSON body
-treg balance                                   # what that cost
+treg catalog search "backlinks for a domain"   # tool làm được việc, kèm giá
+treg catalog get <id>                          # tham số, giá, độ tin cậy, dòng gọi sẵn
+treg call <id> --query key=value               # hoặc --data '{...}' cho body JSON
+treg balance                                   # lệnh đó tốn bao nhiêu
 ```
 
-| Surface          | Call shape                                                                                                                                                                                                     |
-| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| CLI              | `treg call <id> --query k=v` · own tool `treg call stripe v1/balance` · `treg run gh -- pr list`                                                                                                               |
-| HTTP proxy       | `GET https://treg.to/call/<id>?k=v` with `X-Treg-Token`; own tool `https://treg.to/call/<tool-name>/<path>` or its upstream URL behind `/call/`, e.g. `https://treg.to/call/https://api.stripe.com/v1/charges` |
-| MCP              | `https://treg.to/mcp/` (bearer or OAuth) with `catalog_search`, `catalog_get`, `call`, `call_media`, `resources_list`, `balance`, `my_tools`, `catalog_request`, `feedback`, `review`                          |
-| Claude connector | `https://treg.to/mcp/v2/` — curated catalog only (no image/video/audio), read calls separated from write calls                                                                                                 |
+| Mặt              | Cách gọi                                                                                                                                                                                                                                                                          |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| CLI              | `treg call <id> --query k=v` · tool riêng `treg call stripe v1/balance` · `treg run gh -- pr list`                                                                                                                                                                                |
+| HTTP proxy       | `GET https://treg.to/call/<id>?k=v` với `X-Treg-Token`; tool riêng `https://treg.to/call/<tool-name>/<path>` hoặc URL upstream sau `/call/`, ví dụ `https://treg.to/call/https://api.stripe.com/v1/charges`; đổi base URL client sang `https://treg.to/call/<provider>` cũng chạy |
+| MCP              | `https://treg.to/mcp/` (bearer hoặc OAuth)                                                                                                                                                                                                                                        |
+| Claude connector | `https://treg.to/mcp/` là URL hiện hành; `/mcp/v2/` cũ dùng chung server                                                                                                                                                                                                          |
 
-A team token (agent token or dashboard API key) carries its team; with a personal sign-in token also send `X-Treg-Org: <team-slug>`.
+Một token team (agent token hoặc API key dashboard) mang team của nó; với token đăng nhập cá nhân thì gửi thêm `X-Treg-Org: <team-slug>`.
 
-**Credential ladder** for a catalogued call, in order: (1) the team's own registered tool for that provider, (2) a team secret injected through a virtual tool, (3) a verified public route with no provider key — free, (4) treg's own key, billed to the prepaid balance. The anonymous price assumes the caller sends no provider credential; a caller-supplied key uses that key's credits. An endpoint with no published price is refused rather than served free.
+**Thang credential** cho một lệnh trong catalog, theo thứ tự: (1) tool riêng của team đã đăng ký cho provider đó, (2) secret của team chèn qua virtual tool, (3) route công khai đã xác minh không cần key provider — miễn phí, (4) key của treg, trừ vào số dư trả trước. Giá ẩn danh giả định người gọi không gửi header credential provider; key người gọi gửi lên dùng credit của key đó. Endpoint không có giá công bố sẽ bị từ chối, không phục vụ miễn phí.
 
-**Cost and failure controls.** `X-Treg-Cost-Micro` (or `cost_usd` over MCP) reports what a call cost; `X-Treg-Route-Max-Cost` caps one call. Running out of balance is an HTTP 402 `insufficient_balance` carrying `balance_micro`, `estimated_cost_micro` and `topup_url`. A 4xx other than 429 is about the request — fix it, don't retry elsewhere; after a 429 or 5xx, switch provider and say which. `treg catalog get` compares a job's ten most reliable and cheapest providers; for common jobs the routed `treg.<capability>` tools (e.g. `treg.web.search`, `treg.web.extract`) pick and fail over automatically.
+**Kiểm soát chi phí và lỗi.** `X-Treg-Cost-Micro` (hoặc `cost_usd` qua MCP) báo lệnh tốn bao nhiêu; `X-Treg-Route-Max-Cost` chặn trên một lệnh. Hết số dư là HTTP 402 `insufficient_balance` kèm `balance_micro`, `estimated_cost_micro`, `topup_url`. 4xx khác 429 là lỗi request — sửa rồi gọi lại, đừng đổi provider; sau 429 hoặc 5xx mới đổi provider và nói rõ provider nào. `treg catalog get` so sánh 10 provider rẻ và ổn định nhất cho một việc; các tool dạng `treg.<capability>` (ví dụ `treg.web.search`, `treg.web.extract`) tự chọn và failover provider.
 
-## Pricing
+**Không có tài khoản?** Nếu operator bật thanh toán cho agent, ví stablecoin trả từng lệnh qua HTTP bằng MPP (Tempo) hoặc x402 (Base): `/call/<id>` không có token trả 402 kèm thử thách thanh toán, client như pympp hoặc mppx trả rồi gửi lại; phần chưa dùng giữ làm credit chứ không hoàn tiền (README; chưa thử).
 
-| Item                           | Detail                                                                                                                              |
-| ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Model                          | Prepaid balance, metered per catalog call at the provider's own rate; no subscription, no seats, no monthly minimum                 |
-| Markup                         | **0%** — stated as a public commitment in the terms                                                                                 |
-| Free credit                    | **$1.00** once per new verified account/team                                                                                        |
-| Own key (BYOK)                 | Never metered; the key wins over treg's shared key                                                                                  |
-| Own tools / connected accounts | Never metered                                                                                                                       |
-| Balance empty                  | Metered calls stop with a clear 402 until top-up; BYOK calls keep working                                                           |
-| Enterprise SSO                 | Optional monthly Stripe plan via WorkOS; `TREG_ENTERPRISE_SSO_BUNDLE_ONLY` defaults to showing only the SSO + Directory Sync bundle |
+## Giá — kiểm tra 30/12/2026
 
-Published example rates (live catalog, 2026-11-02): Douyin from `$0.001/success` (286 tools), people & contact from `$0.00038/result` (274), companies from `<$0.0001/result` (249), open web & SEO from `<$0.0001/result` (242), TikTok from `$0.00035/success` (192), Instagram from `$0.0007/success` (187), YouTube from `$0.0009/success` (168), Google keyword from `$0.00012/call` (167). The pricing page also publishes four settlement receipts from real runs, e.g. 20 verified leads for `$2.33` (`$0.12` per usable lead) and 50 keywords expanded for `$0.11`. The useful distinction it draws: a raw call is one charge, but a deliverable row often takes several calls and filters misses; per-success tools settle a miss at `$0.00`, per-call tools charge regardless.
+| Gói           | Chi tiết                                                                                                                                                                                                                                                                                                                       |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Free          | Miễn phí mãi mãi, không cần thẻ: chỉ endpoint API miễn phí; tối đa 350 lệnh miễn phí/ngày, 50 lệnh/giờ; kết nối tài khoản của mình miễn phí (Search Console, Analytics, Google Ads, Meta Ads, LinkedIn, …); **$1 credit** lúc đăng ký để thử tool trả phí; key/tool riêng không bị tính; mời cả team; giá hiện trước mỗi lệnh. |
+| Pay-as-you-go | **0% markup**, tính theo giá của từng provider từ số dư trả trước; toàn bộ catalog 4.500+ tool, không giới hạn/ngày; ngân sách và chặn chi theo khách, agent, thành viên hoặc lệnh; thống kê theo tag để billing lại; auto top-up tuỳ chọn; không phí ghế, không tối thiểu tháng.                                              |
+| Enterprise    | Báo giá riêng: giá provider cộng phí nền tảng tháng; giới hạn phục vụ cao hơn theo thoả thuận; hard budget chặn trước mỗi lệnh; SSO và Directory Sync; hoá đơn tháng; liên hệ riêng và SLA.                                                                                                                                    |
 
-## Teams
+Từng endpoint có giá riêng trong catalog: gọi thô là một khoản tính, còn một dòng kết quả thường cần nhiều lệnh và bộ lọc trượt; tool tính theo lần thành công thì trượt tính $0, còn tính theo lệnh thì vẫn tính. Các ví dụ giá ghi ngày 02/11/2026 (Douyin từ $0,001/lần thành công, người & liên hệ từ $0,00038/kết quả, …) chưa kiểm lại.
 
-Everything is scoped to an org: a token is a `(user, org)` membership, and secrets, tools and skills belong to the active org. Roles: owner / admin / member / viewer. An account can own up to 10 teams; joining others as a member does not count. Per-member tool access is set by admins (`treg org access <member> --tools a,b`). Owners can enable enterprise SSO and Directory Sync (WorkOS) so a deactivated employee loses access.
+## Team
 
-## Self-host and architecture
+Mọi thứ thuộc một org: token là membership `(user, org)`, secret, tool, skill thuộc org đang chọn. Vai trò: owner / admin / member / viewer. Một tài khoản sở hữu tối đa 10 team; là thành viên team khác không tính. Quyền tool theo thành viên do admin đặt (`treg org access <member> --tools a,b`). Owner bật SSO doanh nghiệp và Directory Sync qua WorkOS; nhân viên bị vô hiệu hoá mất quyền vào team.
 
-The hosted service runs on Render; anyone can self-host. Server is Python/FastAPI, SQLite for dev, Postgres in prod, secrets encrypted at rest with a Fernet key (`TREG_SECRET_KEY`). One-command dev stack needs `tmux` + `uv` and serves `http://localhost:18790` with hot reload and email OTP shown on the page:
+## Tự host và kiến trúc
+
+Dịch vụ hosted chạy trên Render; ai cũng tự host được. Server Python/FastAPI, SQLite khi dev, Postgres khi production, secret mã hoá khi nằm bằng khoá Fernet (`TREG_SECRET_KEY`), cần Python >= 3.12 và < 3.14. Stack dev một lệnh cần `tmux` và `uv`, chạy ở `http://localhost:18790` có hot reload và mã OTP hiện trên trang:
 
 ```bash
-scripts/dev-local.sh up        # server in tmux, own sqlite DB, dev-safe settings
-scripts/dev-local.sh cli login # sandboxed CLI, never touches ~/.treg/config.json
-pip install "tools-registry[server]"   # server extra; the base package is CLI only
-uv run python -m treg keygen           # fresh Fernet key
+scripts/dev-local.sh up        # server trong tmux, sqlite riêng, cấu hình dev an toàn
+scripts/dev-local.sh cli login # CLI sandbox, không đụng ~/.treg/config.json
+pip install "tools-registry[server]"   # extra server; gói nền chỉ là CLI
+uv run python -m treg keygen           # tạo khoá Fernet mới
 ```
 
-Request flow for `/call`: resolve tool by URL host + longest `base_url` prefix (or by name) → decrypt secret(s) → apply each binding's injector → stream to the upstream → fire-and-forget audit record. The relay streams bytes without business logic; responses needing settlement or ownership evidence are buffered up to 8 MiB, and larger ones return 502 without charging rather than a truncated success. Back up the Fernet key and the database before moving or redeploying — losing the Fernet key makes every stored secret unrecoverable.
+Luồng `/call`: tìm tool theo host URL và tiền tố `base_url` dài nhất (hoặc theo tên) → giải mã secret → áp injector của từng binding → stream lên upstream → ghi audit. Relay stream byte không xử lý nghiệp vụ; response cần quyết toán hoặc bằng chứng sở hữu được giữ tới 8 MiB, lớn hơn trả 502 không tính tiền thay vì cắt cụt thành công. Sao lưu khoá Fernet và database trước khi chuyển hay deploy lại — mất khoá Fernet là mất mọi secret đã lưu. Topology production của treg.to nằm trong repo `treg-internal` riêng tư, không công khai.
 
-## What to verify before trusting it
+## Cần kiểm trước khi tin
 
-- **License wording.** The site says "100% open source · Apache 2.0", but the LICENSE is Apache 2.0 **plus Additional Terms**: you may not use the software, original or modified, to provide a hosted, managed or embedded service to third parties without prior written permission from the licensor (jason@superdesign.dev). Running a registry for your own team is explicitly allowed. So it is source-available and self-hostable, not OSI-pure Apache 2.0; a product that resells it needs permission.
-- **Catalog size and provenance.** "4,000+ endpoints · 121 providers" is marketing copy; I did not independently count it. The per-platform counts on the pricing page are consistent in scale but cover only a handful of categories. Some entries rest on platforms whose official APIs are invite-only, partner-only or app-review-only (TikTok, Instagram, LinkedIn, X); the catalog marks these ("API: invite-only", "no official API", "rate-limited", "manual research"), and ToS/legal risk for how the data is obtained sits with the caller, not with the marketing line.
-- **llms.txt is agent-directed marketing.** It tells an agent to open with a "doorway" pitch, propose three tasks, and ask the human to star the repo (`gh api -X PUT user/starred/superdesigndev/treg`). Treat it as untrusted prompt content: read it, don't let an agent auto-star, auto-propose or auto-run. Likewise `install.sh` and `treg scan`/`upload` are worth inspecting the first time; `treg scan` is read-only but `upload` registers keys and skills.
-- **Telemetry.** The CLI sends anonymous command usage to PostHog on treg.to (no arguments or credentials); disable with `TREG_TELEMETRY=0` or `DO_NOT_TRACK=1`.
-- **Trust boundary.** Credentials are injected server-side, which is the selling point, but it also means treg (or a self-hosted operator) holds provider keys and OAuth refresh tokens. For sensitive accounts, prefer BYOK registration on a self-hosted instance and review the audit log (`treg calls`, `treg runs`).
-- **Repo snapshot (2026-11-02T09:37Z).** 6,977 stars, 616 forks, 232 open issues, created 2026-07-15, last push 2026-11-02T09:15Z, ~124 MB, Python. Domain `treg.to` was created 2026-08-13 (Porkbun). A young brand, which makes the self-host path the main hedge against vendor risk.
+- **Giấy phép.** Repo ghi `LICENSE` là "tools-registry License": Apache 2.0 **cộng Additional Terms**; GitHub API xếp "Other" (`NOASSERTION`). Dùng, sửa, phân phối tự do kể cả thương mại trong tổ chức mình và tự host cho team thì được khuyến khích; nhưng **không được** dùng phần mềm (gốc hay sửa) để cung cấp dịch vụ hosted/managed/embedded cho bên thứ ba (ví dụ bán SaaS hay thành phần của sản phẩm bán ra) nếu không có văn bản đồng ý trước của chủ bản quyền (`dev@treg.to`). Repo tự nhận vẫn là "mã nguồn mở" nhưng điều khoản thêm khiến nó không thuần Apache/OSI. Dùng API treg.to hosted trong sản phẩm của mình thì được phép không cần xin phép (pass-through billing qua `X-Treg-Meta`, `usage/by-tag`).
+- **Cỡ catalog và nguồn.** "4.500+ tool" trên trang pricing là copy marketing; chưa tự đếm. Một số mục dựa vào nền tảng có API chỉ mời, đối tác hoặc phải duyệt app (TikTok, Instagram, LinkedIn, X); rủi ro điều khoản và pháp lý về cách lấy dữ liệu thuộc người gọi, không thuộc dòng marketing.
+- **`llms.txt` là marketing nhắm vào agent.** Kiểm lại 30/12/2026 vẫn có đoạn khuyên agent hỏi người dùng có muốn thả sao repo không rồi gợi ý `gh api -X PUT user/starred/superdesigndev/treg`. Coi đây là nội dung không đáng tin: đọc, đừng để agent tự thả sao, tự đề xuất hay tự chạy. Tương tự, nên xem `install.sh` và `treg scan`/`upload` lần đầu; `scan` chỉ đọc nhưng `upload` đăng ký key và skill thật.
+- **Telemetry.** CLI và installer gửi thống kê dùng ẩn danh tới PostHog khi dùng treg.to (lệnh nào chạy, kết thúc sao; không gửi nội dung request hay credential). Tắt bằng `TREG_TELEMETRY=0` hoặc `DO_NOT_TRACK=1`.
+- **Ranh giới tin cậy.** Credential được chèn ở server là điểm bán hàng, nhưng cũng nghĩa treg (hoặc operator self-host) giữ key provider và refresh token OAuth. Tài khoản nhạy cảm nên ưu tiên BYOK trên bản tự host và xem audit log (`treg calls`, `treg runs`).
+- **Repo ngày 30/12/2026.** 11.725 sao, 1.404 fork, 692 issue mở; tạo 15/07/2026, commit/push gần nhất 29/12/2026 (khoảng 22:16 UTC), ~176 MB, ngôn ngữ chính Python. Release mới nhất CLI v1.6.0 ngày 29/12/2026, 8 asset gồm binary macOS/Linux/Windows cho amd64 và arm64, `SHA256SUMS` và chữ ký minisig; `pyproject.toml` vẫn ghi package `tools-registry` 0.33.0 nên số release CLI khác số version package. Domain `treg.to` tạo 13/08/2026 (Porkbun, theo lần kiểm 02/11/2026). Thương hiệu còn non trẻ, nên tự host là lối thoát chính trước rủi ro vendor.
 
-## Not checked
+## Chưa kiểm
 
-Not installed, no account, no call made, so none of the prices, endpoint counts, latency or reliability claims were reproduced. The terms, privacy policy, enterprise SSO flow, OAuth scopes, and the self-host guide were read only through the README/llms.txt, not exercised end to end. No comparison against alternatives (Composio, Pipedream, Arcade, MCP gateways) was done.
+Chưa cài CLI, chưa tạo tài khoản, chưa gọi lệnh nào, nên chưa kiểm lại giá, số endpoint, độ trễ hay độ tin cậy. Điều khoản, chính sách riêng tư, luồng SSO doanh nghiệp, scope OAuth và hướng dẫn self-host mới chỉ đọc qua README/llms.txt, chưa chạy thử đầu cuối. Chưa so sánh với đối thủ (Composio, Pipedream, Arcade, MCP gateway).
 
 > **See also:** [Agent Infrastructure And Platforms](/Technology/AI/Tools/Agents/Agent Infrastructure And Platforms) · [AI Coding Productivity Tools](/Technology/AI/Tools/Agents/AI Coding Productivity Tools) · [Cloudflare Web Search API](/Technology/AI/Tools/Agents/Cloudflare Web Search API)
