@@ -53,4 +53,5 @@ Release archives with `SHA256SUMS` are on [GitHub Releases](https://github.com/l
 ## Related
 
 - [OpenMausBot](/Technology/AI/Tools/Agents/OpenMausBot)
+- [Awesome Skydive Alternatives](/Technology/AI/Tools/Agents/Awesome%20Skydive%20Alternatives)
 - [AXTree Accessibility Tree](/Technology/AI/Tools/Agents/AXTree Accessibility Tree)

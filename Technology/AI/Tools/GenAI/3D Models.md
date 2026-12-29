@@ -54,4 +54,8 @@ An "AI-native" CAD: parametric models are written in JavaScript (`*.forge.js`) i
 
 ForgeCAD keeps the model in a JavaScript file so an agent can edit it like source code. param creates sliders, and union or subtract combine primitives. fillet and patterns shape the part, while lib.bolt and lib.nut add real helical threads. sdf.gyroid builds lattices. The CLI runs deterministic checks and writes a report before export to STEP, STL, or 3MF.
 
+### text-to-cad
+
+[text-to-cad](/Technology/AI/Tools/GenAI/Text%20To%20CAD) is an MIT plugin and skill set for coding agents: the agent writes a Python model with `build123d` and `OpenCASCADE`, runs it, and gets STEP, STL, 3MF, GLB or DXF output plus optional manufacturing, stress, PCB, drawing and render checks. Checked 30 December 2026; the repo is active and the install script was not run.
+
 > **See also:** [SUAPP AI](/Technology/AI/Tools/GenAI/SUAPP AI) · [Image Generation](/Technology/AI/Tools/GenAI/Image Generation) · [Video Generation](/Technology/AI/Tools/GenAI/Video Generation) · [Content And Multimedia Tools](/Technology/AI/Tools/GenAI/Content And Multimedia Tools)
