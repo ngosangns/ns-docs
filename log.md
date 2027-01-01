@@ -1,4 +1,5 @@
 ## 2027-01-02
+**Creation** Technology/Security/Tools/Zero Wire + Tools/index: ghi radar.cloudflare.com/zero-wire (hub lỗ hổng của Cloudflare Radar). Đọc trang briefings (trang 1 trong 20), ô tìm kiếm, liên kết feed và các tag ngày 02/01/2027, không đăng ký feed, không đọc trang CVE chi tiết hay phần "Cloudflare coverage"; không kiểm chứng thời điểm ra mắt và dữ liệu lưu lượng từ kết quả tìm kiếm.
 **Creation** .synca/local/skills/note-and-push + link trong .claude, .cursor, .devin, .grok, .kiro, .opencode: skill "note nội dung vào và commit push" — ghi nội dung thành note theo quy ước vault, thêm vào index của folder và log.md, rồi commit và push.
 **Creation** Technology/Programming Languages/Tools/{LaraCart, LaraDumps App} + Technology/AI/Tools/Agents/Cloudflare Computer + các index: ghi lukepolo/laracart (MIT, gói giỏ hàng Laravel), laradumps/app (MIT, app Electron nhận dump cho LaraDumps) và cloudflare/computer (MIT, file ảo bền vững trong Durable Object cho agent). Đọc README, LICENSE, cấu hình, CI, mã nguồn chính và GitHub API ngày 02/01/2027, không cài, không chạy. Số sao và phiên bản là tại thời điểm đọc.
 
