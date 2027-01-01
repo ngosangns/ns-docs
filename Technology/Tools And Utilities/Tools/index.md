@@ -1,6 +1,7 @@
 # Concepts
 
 - [Atlas](Technology/Tools%20And%20Utilities/Tools/Atlas.md) - Atlas (Atlas-OS/Atlas, GPL-3.0, 0.6.2) là bộ chỉnh sửa Windows 11 mã nguồn mở: giảm telemetry, tiến trình nền và ứng dụng cài sẵn, cài qua app Atlas Manager trên Windows sạch. Mặc định tắt VBS và chế độ tiết kiệm điện; muốn gỡ phải cài lại Windows.
+- [Calendly](Technology/Tools%20And%20Utilities/Tools/Calendly.md) - Calendly là dịch vụ đặt lịch họp: gửi link để người khác tự chọn giờ trống; có gói miễn phí, gói trả phí từ $10/người/tháng.
 - [Cap](Technology/Tools%20And%20Utilities/Tools/Cap.md) - Cap (CapSoftware/Cap, AGPL-3.0 cho phần lớn mã, crate camera MIT) là app quay màn hình mã nguồn mở thay Loom: Instant, Studio, Screenshot, Cap Notes và CLI/MCP; bản desktop miễn phí cho dùng cá nhân, Desktop License $29/năm hoặc $58 một lần, Pro $12/người/tháng; kiểm tra 30/12/2026.
 - [DarkRoom](Technology/Tools%20And%20Utilities/Tools/DarkRoom.md) - DarkRoom (Nhatkhongbuon/DarkRoom-app) là app chỉnh màu ảnh cho Android 8+ và Windows 10/11, mở được RAW, chạy trên máy, miễn phí và không thương mại; repo chỉ có bản cài .apk/.msi và script model AI, không có mã nguồn app; kiểm tra 30/12/2026.
 - [Deterministic Avatars](Technology/Tools%20And%20Utilities/Tools/Deterministic%20Avatars.md) - RoboHash, DiceBear, and Peek turn a string into a stable avatar. RoboHash composites licensed artwork over HTTP or Python, published DiceBear is 10.7 with 61 styles while 11 is still a release candidate, and Peek is a small MIT SVG face with an optional React 19 component.

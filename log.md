@@ -1,3 +1,6 @@
+## 2027-01-01
+**Creation** Technology/Tools And Utilities/Tools/Calendly + Technology/AI/Tools/Higgsfield + các index: ghi calendly.com và higgsfield.ai. Đọc trang chủ và trang giá ngày 01/01/2027, chưa đăng ký, chưa dùng thử; giá Higgsfield chưa ghi.
+
 ## 2026-12-31
 **Creation** Technology/Frontend/Tools/Anime Meadow + Tools/index: note andrewtdiz/anime-meadow (MIT), cảnh đồng cỏ anime dựng bằng mã trên Clay Engine (engine độc quyền). Đọc README, LICENSE, một phần mã nguồn, GitHub API và trang Clay Engine ngày 31/12/2026, không cài, không chạy. Tốc độ là số của tác giả.
 
