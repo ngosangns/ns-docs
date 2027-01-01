@@ -1,4 +1,5 @@
 ## 2027-01-02
+**Creation** .synca/local/skills/note-and-push + link trong .claude, .cursor, .devin, .grok, .kiro, .opencode: skill "note nội dung vào và commit push" — ghi nội dung thành note theo quy ước vault, thêm vào index của folder và log.md, rồi commit và push.
 **Creation** Technology/Programming Languages/Tools/{LaraCart, LaraDumps App} + Technology/AI/Tools/Agents/Cloudflare Computer + các index: ghi lukepolo/laracart (MIT, gói giỏ hàng Laravel), laradumps/app (MIT, app Electron nhận dump cho LaraDumps) và cloudflare/computer (MIT, file ảo bền vững trong Durable Object cho agent). Đọc README, LICENSE, cấu hình, CI, mã nguồn chính và GitHub API ngày 02/01/2027, không cài, không chạy. Số sao và phiên bản là tại thời điểm đọc.
 
 ## 2027-01-01
