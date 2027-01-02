@@ -17,7 +17,7 @@ resource: https://github.com/cloudflare/kitesurf
 
 [Kitesurf](https://github.com/cloudflare/kitesurf) is an experimental browser engine from Cloudflare. It parses HTML, applies CSS, runs page JavaScript and renders screenshots without Chrome or a browser container. It speaks the [Chrome DevTools Protocol (CDP)](https://chromedevtools.github.io/devtools-protocol/), so CDP clients such as Puppeteer and Playwright can connect to it.
 
-Read on 02/01/2027: the README, `AGENTS.md`, and the GitHub metadata (Apache-2.0 license, TypeScript as the main language, about 3,400 stars, last push 01/01/2027). Not installed, built, run or tested.
+Read on 02/01/2027: the README, `AGENTS.md`, `package.json`, `Cargo.toml`, `packages/engine/wrangler.jsonc` and the GitHub metadata (Apache-2.0 license, TypeScript as the main language, created 30/09/2026, about 3,400 stars, last push 01/01/2027, no GitHub release). The Rust and TypeScript engine source was not read. Not installed, built, run or tested. The project site is [kitesurf.dev](https://kitesurf.dev/), not checked.
 
 ## What it needs
 
@@ -30,6 +30,12 @@ Read on 02/01/2027: the README, `AGENTS.md`, and the GitHub metadata (Apache-2.0
 - Parsing, layout and painting come from Blitz, CSS from Stylo, and page JavaScript runs in Boa inside WebAssembly.
 - Each CDP WebSocket session runs in one engine Worker, and each page runs its scripts in its own sub-isolate.
 - `pnpm run dev` builds the WebAssembly and bundles with Bazel, then starts `wrangler dev` on `127.0.0.1:8787`.
+
+## Deploying
+
+- `pnpm run deploy` uploads it to your Cloudflare account. The engine has no authentication of its own and the `workers.dev` URL is public by default, so the README says to put Cloudflare Access or another authentication layer in front of it.
+- Each `Page.navigate` loads a fresh page worker and stops the previous one. A browser session lasts as long as its CDP WebSocket, and nothing persists across connections.
+- Code evaluation (`Runtime.evaluate`, `eval`, `new Function`) runs on Boa on Cloudflare. The Docker image defaults to native V8 evaluation, so a test can pass there and fail on Cloudflare.
 
 ## Limits
 
