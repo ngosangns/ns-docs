@@ -1,4 +1,5 @@
 ## 2027-01-02
+**Update** Technology/Tools And Utilities/Tools/Leech: v0.1.14 (update retry and Homebrew tap refresh), how it scans, the folder re-scan before Trash and how Mac updates work. Read the release notes, README, `scan.blood`, `updates.blood` and `updates.m` on 02/01/2027; not installed or run.
 **Creation** Technology/Tools And Utilities/Tools/Leech + Tools/index: noted cyriltovena/leech (MIT, v0.1.13), a native disk explorer written in Blood. Read the README, parts of the source and the GitHub API on 02/01/2027; not installed, built or run.
 **Update** Technology/Testing/Tools/Kitesurf: added deployment without built-in authentication, page isolation and the Boa/V8 difference, after reading the README, AGENTS.md, package.json, Cargo.toml and wrangler.jsonc on 02/01/2027; not installed or run.
 **Creation** Technology/Testing/Tools/Kitesurf + Tools/index: ghi cloudflare/kitesurf (Apache-2.0, trình duyệt thử nghiệm chạy trên Cloudflare Workers, nói CDP). Đọc README, AGENTS.md và metadata GitHub ngày 02/01/2027; không cài, không build, không chạy, không kiểm tra chi phí Workers Paid hay bộ test của dự án.
